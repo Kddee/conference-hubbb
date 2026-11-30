@@ -338,6 +338,22 @@ const conferenceData = {
       country: "Nigeria 🇳🇬",
       image: "/speakers/dr-maigari-haruna-bello.jpg",
       category: "Keynote Speaker"
+    },
+    {
+      name: "Dr. Gauthier Emmanuel Vinée, MD",
+      designation: "Anesthesiologist",
+      organization: "Clinique ELSAN Sainte Odile, Haguenau",
+      country: "France 🇫🇷",
+      image: "/speakers/dr-gauthier-emmanuel-vinee.jpg",
+      category: "Keynote Speaker"
+    },
+    {
+      name: "Cyril Jamelot",
+      designation: "Managing Director",
+      organization: "Cecydi Communication Agency",
+      country: "France 🇫🇷",
+      image: "/speakers/cyril-jamelot.png",
+      category: "Keynote Speaker"
     }
   ],
 };
