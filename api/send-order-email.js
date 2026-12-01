@@ -21,6 +21,8 @@ const BOOK_PDF_MAP = {
   "artificial-intelligence-for-scalable-distributed-systems": "artificial-intelligence-for-scalable-distributed-systems.pdf",
   "mechai-nexus-convergence-of-ai-robotics": "mechai-nexus-convergence-of-ai-robotics.pdf",
   "enterprise-generative-ai-and-autonomous-agents": "enterprise-generative-ai-and-autonomous-agents.pdf",
+  "architecting-enterprise-risk-intelligence": "architecting-enterprise-risk-intelligence.pdf",
+  "artificial-intelligence-and-computer-vision-concepts-and-applications": "artificial-intelligence-and-computer-vision-concepts-and-applications.pdf",
 };
 
 async function parseBody(req) {

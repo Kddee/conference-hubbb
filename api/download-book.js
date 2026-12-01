@@ -79,6 +79,14 @@ const BOOK_PDF_MAP = {
     file: "enterprise-generative-ai-and-autonomous-agents.pdf",
     title: "Enterprise-Generative-AI-and-Autonomous-Agents.pdf",
   },
+  "architecting-enterprise-risk-intelligence": {
+    file: "architecting-enterprise-risk-intelligence.pdf",
+    title: "Architecting-Enterprise-Risk-Intelligence.pdf",
+  },
+  "artificial-intelligence-and-computer-vision-concepts-and-applications": {
+    file: "artificial-intelligence-and-computer-vision-concepts-and-applications.pdf",
+    title: "Artificial-Intelligence-and-Computer-Vision-Concepts-and-Applications.pdf",
+  },
 };
 
 // Rate limiting state: max 15 downloads per 5 minutes per token / IP
