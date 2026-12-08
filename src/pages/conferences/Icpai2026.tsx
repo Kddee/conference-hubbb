@@ -354,6 +354,14 @@ const conferenceData = {
       country: "France 🇫🇷",
       image: "/speakers/cyril-jamelot.png",
       category: "Keynote Speaker"
+    },
+    {
+      name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
+      designation: "Dean, Research & Postgraduate Management (JPPS)",
+      organization: "University College TATI (UC TATI)",
+      country: "Malaysia 🇲🇾",
+      image: "/speakers/dr-noor-suhana.jpg",
+      category: "Invited Speaker"
     }
   ],
 };

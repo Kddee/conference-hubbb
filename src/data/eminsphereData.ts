@@ -246,6 +246,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         university: "Cecydi Communication Agency, France",
         image: "/speakers/cyril-jamelot.png",
         category: "Keynote Speaker"
+      },
+      {
+        name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
+        designation: "Dean, Research & Postgraduate Management (JPPS)",
+        university: "University College TATI (UC TATI), Malaysia",
+        image: "/speakers/dr-noor-suhana.jpg",
+        category: "Invited Speaker"
       }
     ],
     milestones: [
