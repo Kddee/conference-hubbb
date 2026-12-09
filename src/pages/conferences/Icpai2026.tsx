@@ -394,6 +394,22 @@ const conferenceData = {
       country: "Armenia 🇦🇲",
       image: "/speakers/alesa-durgaryan.jpg",
       category: "Keynote Speaker"
+    },
+    {
+      name: "Krittagan Charlie Dhoppupa",
+      designation: "Associate Professor, Muban Chombueng Rajabhat University | Faculty of Education",
+      organization: "Specialist in Education, Curriculum and Instructional Development, Outcome-Based Education (OBE), and Thai Language Education",
+      country: "Thailand 🇹🇭",
+      image: "/speakers/krittagan-charlie-dhoppupa.png",
+      category: "Keynote Speaker"
+    },
+    {
+      name: "Professor Sunday Ijuo Ukpata",
+      designation: "(Adjunct) Dean, Postgraduate School",
+      organization: "Kwararafa University Wuakri",
+      country: "Nigeria 🇳🇬",
+      image: "/speakers/prof-sunday-ijuo-ukpata.jpg",
+      category: "Keynote Speaker"
     }
   ],
 };
