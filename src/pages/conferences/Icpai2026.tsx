@@ -362,6 +362,30 @@ const conferenceData = {
       country: "Malaysia 🇲🇾",
       image: "/speakers/dr-noor-suhana.jpg",
       category: "Invited Speaker"
+    },
+    {
+      name: "Shamsa Abdullah Rashid Al Sharji, MSc",
+      designation: "Directorate General of Khoula Hospital",
+      organization: "Ministry of Health, Muscat, Sultanate of Oman",
+      country: "Muscat, Oman 🇴🇲",
+      image: "/speakers/shamsa-al-sharji.jpg",
+      category: "Keynote Speaker"
+    },
+    {
+      name: "Dr. Fouad Gamal Luxor",
+      designation: "Founder & CEO – ThinkTank Consultancy | Co-Founder & Managing Partner – Mindset Sports Development",
+      organization: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce",
+      country: "Egypt 🇪🇬",
+      image: "/speakers/dr-fouad-gamal-luxor.png",
+      category: "Keynote Speaker"
+    },
+    {
+      name: "Prof. Daisy Mae R. Bongtiwon",
+      designation: "Professor",
+      organization: "Eulogio Amang Rodriguez Institute of Science & Technology",
+      country: "Philippines 🇵🇭",
+      image: "/speakers/prof-daisy-mae-bongtiwon.jpg",
+      category: "Keynote Speaker"
     }
   ],
 };

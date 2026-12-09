@@ -253,6 +253,27 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         university: "University College TATI (UC TATI), Malaysia",
         image: "/speakers/dr-noor-suhana.jpg",
         category: "Invited Speaker"
+      },
+      {
+        name: "Shamsa Abdullah Rashid Al Sharji, MSc",
+        designation: "Directorate General of Khoula Hospital",
+        university: "Ministry of Health, Muscat, Sultanate of Oman",
+        image: "/speakers/shamsa-al-sharji.jpg",
+        category: "Keynote Speaker"
+      },
+      {
+        name: "Dr. Fouad Gamal Luxor",
+        designation: "Founder & CEO – ThinkTank Consultancy | Co-Founder & Managing Partner – Mindset Sports Development",
+        university: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce, Egypt",
+        image: "/speakers/dr-fouad-gamal-luxor.png",
+        category: "Keynote Speaker"
+      },
+      {
+        name: "Prof. Daisy Mae R. Bongtiwon",
+        designation: "Professor",
+        university: "Eulogio Amang Rodriguez Institute of Science & Technology, Philippines",
+        image: "/speakers/prof-daisy-mae-bongtiwon.jpg",
+        category: "Keynote Speaker"
       }
     ],
     milestones: [
