@@ -274,6 +274,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         university: "Eulogio Amang Rodriguez Institute of Science & Technology, Philippines",
         image: "/speakers/prof-daisy-mae-bongtiwon.jpg",
         category: "Keynote Speaker"
+      },
+      {
+        name: "Alesa Durgaryan",
+        designation: "Professor, European University of Armenia | Academic Director, Italian Business School in Armenia",
+        university: "President, ASPIRE Training and Development, Armenia",
+        image: "/speakers/alesa-durgaryan.jpg",
+        category: "Keynote Speaker"
       }
     ],
     milestones: [
