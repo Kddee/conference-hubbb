@@ -1,8 +1,7 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import SEOHead from "@/components/SEOHead";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
 import {
   Calendar,
   MapPin,
@@ -12,27 +11,21 @@ import {
   Users,
   Award,
   ShieldCheck,
-  CheckCircle2,
   Clock,
   Globe,
   Cpu,
   Zap,
   Network,
   Database,
-  HeartPulse,
-  Laptop,
-  FileCheck2,
   HelpCircle,
   ChevronDown,
   ExternalLink,
-  Presentation,
-  Flame,
   BadgeCheck,
   Building2,
-  Bot
+  Bot,
+  Mail
 } from "lucide-react";
 
-const REGISTRATION_DEADLINE_DATE = new Date("2026-12-18T23:59:59+08:00");
 const CONFERENCE_TARGET_DATE = new Date("2026-12-20T09:00:00+08:00");
 
 function useCountdown(target: Date) {
@@ -61,7 +54,7 @@ const conferenceData = {
   fullForm: "International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence (ICPAI-2026)",
   isbn: "978-81-183524-5-7",
   theme: "From Foundation Models to Embodied Action: Humanoids, Spatial Intelligence & Autonomous World Models",
-  tagline: "The Premier Global Scientific Forum Connecting Silicon Valley Robotics Architects, Global Researchers & Technology Leaders",
+  tagline: "An International Scientific Forum Connecting Physical AI Researchers, Robotics Scholars, and Industry Practitioners",
   date: "20 December 2026",
   registrationDeadline: "18 December 2026",
   mode: "Hybrid Mode • Worldwide Virtual",
@@ -69,15 +62,15 @@ const conferenceData = {
   cmtLink: "https://cmt3.research.microsoft.com/ICPAI2026",
   
   about: [
-    "The International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence (ICPAI-2026) is the premier global scientific forum dedicated to bridging digital foundation models with physical execution in the real world: the emergence of Embodied AI, Humanoid Robotics, Spatial Computing, and Autonomous Cyber-Physical Systems.",
-    "Held in Hybrid Mode on 20 December 2026, ICPAI-2026 brings together an elite international assembly of robotics engineers, AI researchers, Silicon Valley architects, and leading academic chairs across more than 50 countries. The conference delivers an expedited, high-impact double-blind peer-reviewed platform examining sensorimotor learning, whole-body dynamics, 3D world models, and industrial-scale physical autonomy.",
-    "All accepted and registered papers will be published in official Conference Proceedings with assigned ISBN registration (ISBN: 978-81-183524-5-7), submitted for global indexing across Google Scholar, with select high-caliber contributions fast-tracked for publication in partner Scopus and Web of Science (WoS) indexed special issues."
+    "The International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence (ICPAI-2026) is an international scientific forum dedicated to bridging digital foundation models with real-world physical execution across Embodied AI, Humanoid Robotics, Spatial Computing, and Autonomous Cyber-Physical Systems.",
+    "Held in Hybrid Mode on 20 December 2026, ICPAI-2026 brings together researchers, engineers, academic faculty, and industry practitioners across international institutions. The conference provides a double-blind peer-reviewed platform examining sensorimotor learning, whole-body dynamics, 3D world models, and physical autonomy.",
+    "All accepted and registered papers will be published in official Conference Proceedings with assigned ISBN registration (ISBN: 978-81-183524-5-7) and submitted for discoverability in Google Scholar. Select high-caliber contributions may be recommended for consideration in partner Scopus and Web of Science (WoS) indexed special issues, subject to independent editorial evaluation."
   ],
 
   highlights: [
-    { stat: "50+", label: "Nations Represented", desc: "Global robotics & AI delegates" },
+    { stat: "13", label: "Countries Represented", desc: "Confirmed international speaker roster" },
     { stat: "6", label: "Specialized Tracks", desc: "VLA models, Humanoids & Spatial AI" },
-    { stat: "20 Dec", label: "Conference Date", desc: "One-day high-impact international conference" },
+    { stat: "20 Dec", label: "Conference Date", desc: "One-day international conference" },
     { stat: "ISBN", label: "Official Proceedings", desc: "978-81-183524-5-7 assigned" }
   ],
 
@@ -85,22 +78,22 @@ const conferenceData = {
     {
       icon: Bot,
       title: "Embodied AI & Humanoids Focus",
-      desc: "Anchored in today's most transformative physical deep-tech: Vision-Language-Action (VLA) models, dexterous manipulation, and humanoid robotics."
+      desc: "Anchored in transformative physical AI research: Vision-Language-Action (VLA) models, dexterous manipulation, and humanoid robotics."
     },
     {
       icon: Users,
       title: "Global Research & Industry Convergence",
-      desc: "Connect directly with prominent robotics pioneers, Silicon Valley hardware/software architects, and leading European and Asian research laboratories."
+      desc: "Engage with international scholars, academic faculty, and industry practitioners across engineering, computing, and applied sciences."
     },
     {
       icon: BookOpen,
-      title: "ISBN Proceedings & Scopus Fast-Track",
-      desc: "All accepted papers receive official ISBN publication with permanent DOIs, with top 15% high-impact manuscripts recommended for Scopus/WoS partner journals."
+      title: "ISBN Proceedings & Journal Consideration",
+      desc: "Accepted and registered papers are published in official ISBN proceedings (978-81-183524-5-7). Select high-impact manuscripts may be recommended for partner Scopus/WoS journals, subject to editorial review."
     },
     {
       icon: Globe,
-      title: "Global Dual-Stage Hybrid Platform",
-      desc: "Participate either on-site or virtually via our low-latency interactive broadcast, synchronized across global time zones for international reach."
+      title: "Accessible Hybrid Platform",
+      desc: "Participate either on-site or virtually through interactive live sessions designed to accommodate delegates across global time zones."
     },
     {
       icon: ShieldCheck,
@@ -226,22 +219,22 @@ const conferenceData = {
     {
       title: "ISBN Conference Proceedings",
       img: "https://i.postimg.cc/VvnzKNKj/image.png",
-      desc: "All accepted and registered papers will be published in official conference proceedings with an assigned ISBN Number (ISBN: 978-81-183524-5-7), ensuring global visibility, citation, and academic recognition."
+      desc: "All accepted and registered papers will be published in official conference proceedings with an assigned ISBN Number (ISBN: 978-81-183524-5-7), supporting academic visibility, citation, and archival recognition."
     },
     {
-      title: "Google Scholar Indexing",
+      title: "Google Scholar Discoverability",
       img: "/google-scholar.svg",
-      desc: "All published papers will be indexed in Google Scholar, providing broad international accessibility, citation tracking, and enhanced author visibility."
+      desc: "Published proceedings are prepared and submitted for discoverability, citation tracking, and broader international accessibility in Google Scholar."
     },
     {
-      title: "Web of Science & Scopus Fast-Track",
+      title: "Scopus & Web of Science Consideration",
       img: "https://i.postimg.cc/0NX5QF6x/image.png",
-      desc: "Top-ranking papers may be recommended for submission to partner journals indexed in Scopus and Web of Science, based on quality and editorial evaluation."
+      desc: "Selected high-quality papers may be recommended for submission to partner journals indexed in Scopus and Web of Science, subject to independent peer review and editorial evaluation."
     },
     {
       title: "DOI & Digital Preservation",
       img: "/doi-logo.svg",
-      desc: "Each published manuscript will be assigned a permanent Digital Object Identifier (DOI) to ensure permanent accessibility and citation durability."
+      desc: "Eligible manuscripts published in the official proceedings may be assigned a Digital Object Identifier (DOI), subject to publisher indexing arrangements, to support long-term accessibility."
     }
   ],
 
@@ -274,7 +267,7 @@ const conferenceData = {
     },
     {
       q: "How are the conference proceedings published and indexed?",
-      a: "All accepted and registered papers are published in the official Conference Proceedings with assigned ISBN registration (ISBN: 978-81-183524-5-7), submitted for indexing in Google Scholar, and assigned permanent DOIs. High-quality papers are considered for Scopus and Web of Science special issues."
+      a: "All accepted and registered papers are published in the official Conference Proceedings with assigned ISBN registration (ISBN: 978-81-183524-5-7) and submitted for discoverability in Google Scholar. Eligible papers may receive DOI registration subject to publisher arrangements, and select high-quality manuscripts may be considered for partner Scopus and Web of Science special issues."
     },
     {
       q: "How does the peer-review process work?",
@@ -337,7 +330,7 @@ const conferenceData = {
       organization: "Clinique ELSAN Sainte Odile, Haguenau",
       country: "France 🇫🇷",
       image: "/speakers/dr-gauthier-emmanuel-vinee.jpg",
-      category: "Plenary Speakers"
+      category: "Plenary Speaker"
     },
     {
       name: "Cyril Jamelot",
@@ -345,7 +338,7 @@ const conferenceData = {
       organization: "Cecydi Communication Agency",
       country: "France 🇫🇷",
       image: "/speakers/cyril-jamelot.png",
-      category: "Plenary Speakers"
+      category: "Plenary Speaker"
     },
     {
       name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
@@ -353,7 +346,7 @@ const conferenceData = {
       organization: "University College TATI (UC TATI)",
       country: "Malaysia 🇲🇾",
       image: "/speakers/dr-noor-suhana.jpg",
-      category: "Plenary Speakers"
+      category: "Plenary Speaker"
     },
     {
       name: "Shamsa Abdullah Rashid Al Sharji, MSc",
@@ -361,7 +354,7 @@ const conferenceData = {
       organization: "Ministry of Health, Muscat, Sultanate of Oman",
       country: "Muscat, Oman 🇴🇲",
       image: "/speakers/shamsa-al-sharji.jpg",
-      category: "Plenary Speakers"
+      category: "Plenary Speaker"
     },
     {
       name: "Dr. Fouad Gamal Luxor",
@@ -369,7 +362,7 @@ const conferenceData = {
       organization: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce",
       country: "Egypt 🇪🇬",
       image: "/speakers/dr-fouad-gamal-luxor.png",
-      category: "Plenary Speakers"
+      category: "Plenary Speaker"
     },
     {
       name: "Prof. Daisy Mae R. Bongtiwon",
@@ -427,7 +420,7 @@ const speakerSections = [
     title: "Plenary Speakers",
     subtitle: "Distinguished experts presenting plenary perspectives across science, healthcare, and leadership.",
     badgeClasses: "bg-accent/15 text-accent border-accent/30",
-    speakers: conferenceData.speakers.filter((s) => s.category === "Plenary Speakers"),
+    speakers: conferenceData.speakers.filter((s) => s.category === "Plenary Speaker"),
   },
   {
     id: "invited-speakers",
@@ -447,7 +440,7 @@ const SpeakerCard = ({
   speaker: SpeakerProfile;
   badgeClasses: string;
 }) => (
-  <Card className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] max-w-sm group relative overflow-hidden rounded-3xl bg-card/60 border border-white/10 hover:border-primary/50 backdrop-blur-md p-6 flex flex-col items-center text-center shadow-xl hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300">
+  <Card className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] max-w-sm group relative overflow-hidden rounded-3xl bg-card/60 border border-white/10 hover:border-primary/50 backdrop-blur-md p-6 flex flex-col items-center text-center shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
     {/* Subtle Ambient Glow */}
     <div className="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full blur-3xl pointer-events-none group-hover:bg-primary/20 transition-all" />
 
@@ -458,7 +451,7 @@ const SpeakerCard = ({
     </div>
 
     {/* Headshot Portrait Frame */}
-    <div className="relative w-40 h-48 sm:w-44 sm:h-52 mb-4 overflow-hidden rounded-2xl border-2 border-primary/30 bg-[#030914] shadow-md group-hover:border-primary group-hover:shadow-primary/20 transition-all">
+    <div className="relative w-40 h-48 sm:w-44 sm:h-52 mb-4 overflow-hidden rounded-2xl border-2 border-primary/30 bg-[#030914] shadow-md group-hover:border-primary group-hover:shadow-primary/20 transition-all shrink-0">
       <img
         src={speaker.image}
         alt={speaker.name}
@@ -478,13 +471,13 @@ const SpeakerCard = ({
     </h4>
 
     {/* Designation */}
-    <p className="text-xs sm:text-sm font-semibold text-accent mb-1.5 leading-relaxed">
+    <p className="text-xs sm:text-sm font-semibold text-accent mb-2 leading-relaxed">
       {speaker.designation}
     </p>
 
     {/* Organization */}
     {speaker.organization && (
-      <p className="text-xs text-muted-foreground leading-relaxed">
+      <p className="text-xs text-muted-foreground leading-relaxed pt-2 mt-auto border-t border-white/5 w-full">
         {speaker.organization}
       </p>
     )}
@@ -499,7 +492,7 @@ const Icpai2026 = () => {
     <main className="min-h-screen bg-[#050B14] text-foreground selection:bg-primary selection:text-primary-foreground font-sans relative overflow-hidden">
       <SEOHead
         title="ICPAI-2026 | International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence"
-        description="Join ICPAI-2026 on 20 December 2026. A premier international conference exploring Physical AI, Humanoids, VLA models, and Autonomous Robotics. ISBN Proceedings & Scopus Fast-Track."
+        description="Join ICPAI-2026 on 20 December 2026. An international conference exploring Physical AI, Humanoids, VLA models, and Autonomous Robotics. Official ISBN Conference Proceedings & Peer-Reviewed Research."
         canonical="https://www.eminsphere.com/icpai-2026"
         schema={{
           "@context": "https://schema.org",
@@ -510,13 +503,18 @@ const Icpai2026 = () => {
           endDate: "2026-12-20T19:00:00+08:00",
           eventAttendanceMode: "https://schema.org/MixedEventAttendanceMode",
           eventStatus: "https://schema.org/EventScheduled",
+          location: {
+            "@type": "VirtualLocation",
+            name: conferenceData.mode,
+            url: "https://www.eminsphere.com/icpai-2026"
+          },
           organizer: {
             "@type": "Organization",
-            name: "Eminsphere International",
+            name: "EminSphere™",
             url: "https://www.eminsphere.com"
           },
           workFeatured: {
-            "@type": "PublicationEvent",
+            "@type": "Book",
             name: "ICPAI-2026 Official Conference Proceedings",
             isbn: conferenceData.isbn
           }
@@ -534,7 +532,7 @@ const Icpai2026 = () => {
         <div className="container max-w-6xl mx-auto px-4 text-center">
           
           {/* Top Category Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/30 text-primary text-xs sm:text-sm font-bold uppercase tracking-wider mb-6 animate-pulse">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/30 text-primary text-xs sm:text-sm font-bold uppercase tracking-wider mb-6">
             <Sparkles className="h-4 w-4" />
             <span>International Conference • December 2026</span>
           </div>
@@ -595,6 +593,10 @@ const Icpai2026 = () => {
               <span>Conference: {conferenceData.date}</span>
             </div>
             <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm shadow-sm">
+              <Clock className="h-4 w-4 text-accent" />
+              <span>Reg Closes: {conferenceData.registrationDeadline}</span>
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm shadow-sm">
               <MapPin className="h-4 w-4 text-accent" />
               <span>{conferenceData.mode}</span>
             </div>
@@ -603,13 +605,13 @@ const Icpai2026 = () => {
               <span>ISBN: {conferenceData.isbn}</span>
             </div>
             <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm shadow-sm">
-              <Award className="h-4 w-4 text-accent" />
-              <span>Scopus & WoS Track</span>
+              <ShieldCheck className="h-4 w-4 text-accent" />
+              <span>Double-Blind Peer Review</span>
             </div>
           </div>
 
           {/* Action Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-2xl mx-auto">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-center justify-center gap-3 sm:gap-4 max-w-4xl mx-auto">
             <Button asChild size="lg" className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-primary-foreground font-black h-12 sm:h-14 px-8 rounded-full shadow-gold hover:-translate-y-0.5 transition-all text-sm sm:text-base">
               <a href={conferenceData.registrationLink} target="_blank" rel="noopener noreferrer">
                 Register Online (Before 18 Dec) <ArrowRight className="ml-2 h-4 w-4" />
@@ -621,7 +623,7 @@ const Icpai2026 = () => {
               </a>
             </Button>
             <Button asChild variant="outline" size="lg" className="w-full sm:w-auto bg-white/5 hover:bg-white/10 border-white/20 text-white font-bold h-12 sm:h-14 px-7 rounded-full transition-all text-sm sm:text-base">
-              <a href="#speakers">Keynote Speakers</a>
+              <a href="#speakers">Featured Speakers</a>
             </Button>
             <Button asChild variant="outline" size="lg" className="w-full sm:w-auto bg-white/5 hover:bg-white/10 border-white/20 text-white font-bold h-12 sm:h-14 px-7 rounded-full transition-all text-sm sm:text-base">
               <a href="#tracks">Robotics Tracks</a>
@@ -643,35 +645,49 @@ const Icpai2026 = () => {
         </div>
       </section>
 
-      {/* SILICON VALLEY & GLOBAL ROBOTICS LEADERSHIP BANNER */}
-      <section className="container max-w-6xl mb-16 sm:mb-20 px-4 mx-auto">
+      {/* ABOUT THE CONFERENCE & INTERNATIONAL FORUM BANNER */}
+      <section className="container max-w-6xl mb-16 sm:mb-20 px-4 mx-auto space-y-8">
+        <Card className="glass-strong border-white/10 p-6 sm:p-10 rounded-3xl shadow-xl">
+          <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-widest text-primary mb-3">
+            <BookOpen className="h-4 w-4" /> About the Conference
+          </div>
+          <h2 className="text-2xl sm:text-3xl font-serif font-bold text-white mb-4">
+            Conference Overview & Scientific Scope
+          </h2>
+          <div className="space-y-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
+            {conferenceData.about.map((paragraph, idx) => (
+              <p key={idx}>{paragraph}</p>
+            ))}
+          </div>
+        </Card>
+
         <div className="relative rounded-3xl p-6 sm:p-10 bg-gradient-to-r from-primary/15 via-card to-accent/15 border border-white/10 overflow-hidden shadow-2xl">
           <div className="absolute top-0 right-0 w-80 h-80 bg-accent/10 rounded-full blur-3xl pointer-events-none" />
           <div className="relative z-10 grid lg:grid-cols-12 gap-6 items-center">
             <div className="lg:col-span-8">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/15 border border-accent/30 text-accent text-xs font-bold uppercase tracking-wider mb-3">
-                <Sparkles className="h-3.5 w-3.5" /> Silicon Valley & Global Robotics Network
+                <Sparkles className="h-3.5 w-3.5" /> International Academic & Industry Forum
               </div>
               <h3 className="text-xl sm:text-3xl font-serif font-bold text-white mb-2 leading-snug">
-                Accelerating the Next Frontier of Physical AI & Humanoid Intelligence
+                Advancing Research in Physical AI, Robotics & Embodied Systems
               </h3>
               <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                ICPAI-2026 establishes a premier international venue uniting robotics researchers, AI scientists, mechanical innovators, and industry leaders from across 50+ nations. Whether participating virtually or on-site, delegates gain high-level technical critique, international citation reach, and access to global deep-tech leadership.
+                ICPAI-2026 provides an international hybrid venue bringing together researchers, university faculty, engineers, and industry practitioners. Participating either in person or virtually, delegates benefit from structured double-blind peer review, interdisciplinary exchange, and official conference proceedings dissemination.
               </p>
             </div>
             <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
               <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex items-center gap-3">
                 <Globe className="h-6 w-6 text-accent shrink-0" />
                 <div>
-                  <div className="text-xs font-bold text-white">50+ Nations Participating</div>
-                  <div className="text-[10px] text-muted-foreground">USA, UK, Germany, Japan, Singapore & more</div>
+                  <div className="text-xs font-bold text-white">International Participation</div>
+                  <div className="text-[10px] text-muted-foreground">Speakers confirmed across 13 countries</div>
                 </div>
               </div>
               <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex items-center gap-3">
                 <Building2 className="h-6 w-6 text-primary shrink-0" />
                 <div>
-                  <div className="text-xs font-bold text-white">Robotics & Physical Deep-Tech</div>
-                  <div className="text-[10px] text-muted-foreground">Engineers from robotics & autonomous labs</div>
+                  <div className="text-xs font-bold text-white">Hybrid Research Exchange</div>
+                  <div className="text-[10px] text-muted-foreground">Live keynotes, technical tracks & Q&A</div>
                 </div>
               </div>
             </div>
@@ -714,7 +730,7 @@ const Icpai2026 = () => {
       </section>
 
       {/* THEMATIC TRACKS */}
-      <section id="tracks" className="py-16 sm:py-24 container max-w-6xl px-4 mx-auto">
+      <section id="tracks" className="scroll-mt-24 py-16 sm:py-24 container max-w-6xl px-4 mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-widest text-accent mb-3">
             <Cpu className="h-4 w-4" /> Call For Papers (CFP)
@@ -765,7 +781,7 @@ const Icpai2026 = () => {
       </section>
 
       {/* FEATURED CONFERENCE SPEAKERS */}
-      <section id="speakers" className="py-16 sm:py-24 container max-w-6xl px-4 mx-auto">
+      <section id="speakers" className="scroll-mt-24 py-16 sm:py-24 container max-w-6xl px-4 mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-widest text-primary mb-3">
             <Users className="h-4 w-4" /> Keynote, Plenary & Invited Faculty
@@ -774,7 +790,7 @@ const Icpai2026 = () => {
             Featured Conference Speakers
           </h2>
           <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
-            World-renowned scholars, university professors, and international domain leaders delivering keynote, plenary, and invited addresses at ICPAI-2026.
+            Distinguished scholars, university faculty, and international domain leaders delivering keynote, plenary, and invited addresses at ICPAI-2026.
           </p>
         </div>
 
@@ -788,7 +804,7 @@ const Icpai2026 = () => {
               <div
                 key={section.id}
                 id={section.id}
-                className={sectionIdx > 0 ? "pt-12 sm:pt-16 border-t border-white/10" : ""}
+                className={`scroll-mt-24${sectionIdx > 0 ? " pt-12 sm:pt-16 border-t border-white/10" : ""}`}
               >
                 <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
                   <h3 className="text-2xl sm:text-3xl font-serif font-bold text-white mb-2">
@@ -857,7 +873,7 @@ const Icpai2026 = () => {
             Publication & Indexing Opportunities
           </h2>
           <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
-            All accepted and registered papers will be published in official proceedings with comprehensive global indexing, ISBN registration, and dissemination opportunities.
+            All accepted and registered papers will be published in official proceedings with ISBN registration, prepared for academic discoverability and dissemination.
           </p>
         </div>
 
@@ -964,9 +980,9 @@ const Icpai2026 = () => {
             Ready to Present Your Physical AI Research?
           </h2>
           <p className="text-muted-foreground text-sm sm:text-base max-w-2xl mx-auto mb-8">
-            Join international researchers, Silicon Valley architects, and robotics leaders on 20 December 2026.
+            Join international researchers, university faculty, and technology practitioners on 20 December 2026.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
             <Button asChild size="lg" className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-primary-foreground font-black px-8 h-12 sm:h-14 rounded-full shadow-gold hover:-translate-y-0.5 transition-all">
               <a href={conferenceData.registrationLink} target="_blank" rel="noopener noreferrer">
                 Register for ICPAI-2026 <ArrowRight className="ml-2 h-4 w-4" />
@@ -977,6 +993,15 @@ const Icpai2026 = () => {
                 Submit via CMT <ExternalLink className="ml-2 h-4 w-4" />
               </a>
             </Button>
+          </div>
+          <div className="inline-flex items-center justify-center gap-2 text-xs sm:text-sm text-muted-foreground">
+            <Mail className="h-4 w-4 text-accent" />
+            <span>
+              Conference Secretariat & Author Inquiries:{" "}
+              <a href="mailto:info@eminsphere.com" className="text-accent hover:underline font-medium">
+                info@eminsphere.com
+              </a>
+            </span>
           </div>
         </div>
       </section>

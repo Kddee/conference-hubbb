@@ -169,12 +169,12 @@ export const upcomingConferences: Record<string, ConferenceData> = {
   "icpai-2026": {
     id: "icpai-2026",
     title: "International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence (ICPAI-2026)",
-    date: "6 December 2026",
+    date: "20 December 2026",
     location: "Hybrid Mode | Worldwide Virtual",
     isbn: "978-81-183524-5-7",
     registrationLink: "https://forms.gle/JEAh1X5JwAdPn4zT6",
     cmtLink: "https://cmt3.research.microsoft.com/ICPAI2026",
-    description: "ICPAI-2026 (International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence) is a world-class scientific forum dedicated to groundbreaking advances in Embodied AI, Humanoid Robotics, Vision-Language-Action (VLA) architectures, and Autonomous Spatial Systems. Bringing together robotics researchers, AI scientists, and deep-tech pioneers across 50+ nations, all accepted submissions undergo double-blind peer review and are published in official Conference Proceedings with assigned ISBN Numbers (ISBN: 978-81-183524-5-7) and indexing across Google Scholar, with recommendations for Scopus/WoS indexed special issues.",
+    description: "ICPAI-2026 (International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence) is an international scientific forum dedicated to Embodied AI, Humanoid Robotics, Vision-Language-Action (VLA) architectures, and Autonomous Spatial Systems. All accepted and registered submissions undergo double-blind peer review, are published in official Conference Proceedings with assigned ISBN (ISBN: 978-81-183524-5-7), and are submitted for discoverability in Google Scholar, with select papers considered for Scopus/WoS partner special issues.",
     thematicTracks: [
       "Embodied AI & Vision-Language-Action (VLA) Architectures (Sensorimotor policies, multimodal spatial reasoning)",
       "Humanoid Robotics, Dexterous Manipulation & Locomotion (Bipedal dynamics, whole-body control, tactile feedback)",
@@ -231,35 +231,35 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Anesthesiologist",
         university: "Clinique ELSAN Sainte Odile, Haguenau, France",
         image: "/speakers/dr-gauthier-emmanuel-vinee.jpg",
-        category: "Plenary Speakers"
+        category: "Plenary Speaker"
       },
       {
         name: "Cyril Jamelot",
         designation: "Managing Director",
         university: "Cecydi Communication Agency, France",
         image: "/speakers/cyril-jamelot.png",
-        category: "Plenary Speakers"
+        category: "Plenary Speaker"
       },
       {
         name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
         designation: "Dean, Research & Postgraduate Management (JPPS)",
         university: "University College TATI (UC TATI), Malaysia",
         image: "/speakers/dr-noor-suhana.jpg",
-        category: "Plenary Speakers"
+        category: "Plenary Speaker"
       },
       {
         name: "Shamsa Abdullah Rashid Al Sharji, MSc",
         designation: "Directorate General of Khoula Hospital",
         university: "Ministry of Health, Muscat, Sultanate of Oman",
         image: "/speakers/shamsa-al-sharji.jpg",
-        category: "Plenary Speakers"
+        category: "Plenary Speaker"
       },
       {
         name: "Dr. Fouad Gamal Luxor",
         designation: "Founder & CEO – ThinkTank Consultancy | Co-Founder & Managing Partner – Mindset Sports Development",
         university: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce, Egypt",
         image: "/speakers/dr-fouad-gamal-luxor.png",
-        category: "Plenary Speakers"
+        category: "Plenary Speaker"
       },
       {
         name: "Prof. Daisy Mae R. Bongtiwon",
@@ -298,10 +298,10 @@ export const upcomingConferences: Record<string, ConferenceData> = {
       }
     ],
     milestones: [
-      { name: "Paper / Abstract Submission Deadline", date: "29 November 2026" },
-      { name: "Acceptance Notification", date: "2 December 2026" },
-      { name: "Final Registration & Camera-Ready", date: "4 December 2026" },
-      { name: "Main Conference Sessions", date: "6 December 2026" }
+      { name: "Paper / Abstract Submission Deadline", date: "13 December 2026" },
+      { name: "Acceptance Notification", date: "16 December 2026" },
+      { name: "Final Registration & Camera-Ready", date: "18 December 2026" },
+      { name: "Main Conference Sessions", date: "20 December 2026" }
     ]
   },
   "icmedai-2026": {
