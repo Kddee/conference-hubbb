@@ -185,10 +185,10 @@ export const upcomingConferences: Record<string, ConferenceData> = {
     ],
     speakers: [
       {
-        name: "Chayma HOUMAMI",
-        designation: "Directorate General of Taxes",
-        university: "Directorate General of Taxes, Morocco",
-        image: "/speakers/chayma-houmami.jpg",
+        name: "Assoc. Prof. Dr. Dr. Beyza Karadede Ünal",
+        designation: "Associate Professor",
+        university: "İzmir Kâtip Çelebi University, Türkiye",
+        image: "/speakers/dr-beyza-karadede-unal.jpg",
         category: "Keynote Speaker"
       },
       {
@@ -196,13 +196,6 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Professor, College of Medicine & Board-Certified Medical Review Officer",
         university: "University of Central Florida, USA",
         image: "/speakers/dr-karl-sieg.jpg",
-        category: "Keynote Speaker"
-      },
-      {
-        name: "Dr. Madeleine Pickles",
-        designation: "Associate Professor",
-        university: "Liverpool Business School, Liverpool John Moores University (LJMU), England",
-        image: "/speakers/dr-madeleine-pickles.jpg",
         category: "Keynote Speaker"
       },
       {
@@ -238,63 +231,70 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Anesthesiologist",
         university: "Clinique ELSAN Sainte Odile, Haguenau, France",
         image: "/speakers/dr-gauthier-emmanuel-vinee.jpg",
-        category: "Keynote Speaker"
+        category: "Plenary Speakers"
       },
       {
         name: "Cyril Jamelot",
         designation: "Managing Director",
         university: "Cecydi Communication Agency, France",
         image: "/speakers/cyril-jamelot.png",
-        category: "Keynote Speaker"
+        category: "Plenary Speakers"
       },
       {
         name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
         designation: "Dean, Research & Postgraduate Management (JPPS)",
         university: "University College TATI (UC TATI), Malaysia",
         image: "/speakers/dr-noor-suhana.jpg",
-        category: "Invited Speaker"
+        category: "Plenary Speakers"
       },
       {
         name: "Shamsa Abdullah Rashid Al Sharji, MSc",
         designation: "Directorate General of Khoula Hospital",
         university: "Ministry of Health, Muscat, Sultanate of Oman",
         image: "/speakers/shamsa-al-sharji.jpg",
-        category: "Keynote Speaker"
+        category: "Plenary Speakers"
       },
       {
         name: "Dr. Fouad Gamal Luxor",
         designation: "Founder & CEO – ThinkTank Consultancy | Co-Founder & Managing Partner – Mindset Sports Development",
         university: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce, Egypt",
         image: "/speakers/dr-fouad-gamal-luxor.png",
-        category: "Keynote Speaker"
+        category: "Plenary Speakers"
       },
       {
         name: "Prof. Daisy Mae R. Bongtiwon",
         designation: "Professor",
         university: "Eulogio Amang Rodriguez Institute of Science & Technology, Philippines",
         image: "/speakers/prof-daisy-mae-bongtiwon.jpg",
-        category: "Keynote Speaker"
+        category: "Invited Speaker"
       },
       {
         name: "Alesa Durgaryan",
         designation: "Professor, European University of Armenia | Academic Director, Italian Business School in Armenia",
         university: "President, ASPIRE Training and Development, Armenia",
         image: "/speakers/alesa-durgaryan.jpg",
-        category: "Keynote Speaker"
+        category: "Invited Speaker"
       },
       {
         name: "Krittagan Charlie Dhoppupa",
         designation: "Associate Professor, Muban Chombueng Rajabhat University | Faculty of Education",
         university: "Specialist in Education, Curriculum and Instructional Development, Outcome-Based Education (OBE), and Thai Language Education, Thailand",
         image: "/speakers/krittagan-charlie-dhoppupa.png",
-        category: "Keynote Speaker"
+        category: "Invited Speaker"
       },
       {
         name: "Professor Sunday Ijuo Ukpata",
         designation: "(Adjunct) Dean, Postgraduate School",
         university: "Kwararafa University Wuakri, Nigeria",
         image: "/speakers/prof-sunday-ijuo-ukpata.jpg",
-        category: "Keynote Speaker"
+        category: "Invited Speaker"
+      },
+      {
+        name: "Dr. Allama ELMEHDI",
+        designation: "GCC Director",
+        university: "Biotechnology Business Institute Cambridge (BBIC), Dubai, UAE",
+        image: "/speakers/dr-allama-elmehdi.jpg",
+        category: "Invited Speaker"
       }
     ],
     milestones: [

@@ -284,11 +284,11 @@ const conferenceData = {
 
   speakers: [
     {
-      name: "Chayma HOUMAMI",
-      designation: "Directorate General of Taxes",
-      organization: "Directorate General of Taxes, Morocco",
-      country: "Morocco 🇲🇦",
-      image: "/speakers/chayma-houmami.jpg",
+      name: "Assoc. Prof. Dr. Dr. Beyza Karadede Ünal",
+      designation: "Associate Professor",
+      organization: "İzmir Kâtip Çelebi University",
+      country: "Türkiye 🇹🇷",
+      image: "/speakers/dr-beyza-karadede-unal.jpg",
       category: "Keynote Speaker"
     },
     {
@@ -297,14 +297,6 @@ const conferenceData = {
       organization: "University of Central Florida",
       country: "USA 🇺🇸",
       image: "/speakers/dr-karl-sieg.jpg",
-      category: "Keynote Speaker"
-    },
-    {
-      name: "Dr. Madeleine Pickles",
-      designation: "Associate Professor",
-      organization: "Liverpool Business School, Liverpool John Moores University (LJMU)",
-      country: "England, UK 🇬🇧",
-      image: "/speakers/dr-madeleine-pickles.jpg",
       category: "Keynote Speaker"
     },
     {
@@ -345,7 +337,7 @@ const conferenceData = {
       organization: "Clinique ELSAN Sainte Odile, Haguenau",
       country: "France 🇫🇷",
       image: "/speakers/dr-gauthier-emmanuel-vinee.jpg",
-      category: "Keynote Speaker"
+      category: "Plenary Speakers"
     },
     {
       name: "Cyril Jamelot",
@@ -353,7 +345,7 @@ const conferenceData = {
       organization: "Cecydi Communication Agency",
       country: "France 🇫🇷",
       image: "/speakers/cyril-jamelot.png",
-      category: "Keynote Speaker"
+      category: "Plenary Speakers"
     },
     {
       name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
@@ -361,7 +353,7 @@ const conferenceData = {
       organization: "University College TATI (UC TATI)",
       country: "Malaysia 🇲🇾",
       image: "/speakers/dr-noor-suhana.jpg",
-      category: "Invited Speaker"
+      category: "Plenary Speakers"
     },
     {
       name: "Shamsa Abdullah Rashid Al Sharji, MSc",
@@ -369,7 +361,7 @@ const conferenceData = {
       organization: "Ministry of Health, Muscat, Sultanate of Oman",
       country: "Muscat, Oman 🇴🇲",
       image: "/speakers/shamsa-al-sharji.jpg",
-      category: "Keynote Speaker"
+      category: "Plenary Speakers"
     },
     {
       name: "Dr. Fouad Gamal Luxor",
@@ -377,7 +369,7 @@ const conferenceData = {
       organization: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce",
       country: "Egypt 🇪🇬",
       image: "/speakers/dr-fouad-gamal-luxor.png",
-      category: "Keynote Speaker"
+      category: "Plenary Speakers"
     },
     {
       name: "Prof. Daisy Mae R. Bongtiwon",
@@ -385,7 +377,7 @@ const conferenceData = {
       organization: "Eulogio Amang Rodriguez Institute of Science & Technology",
       country: "Philippines 🇵🇭",
       image: "/speakers/prof-daisy-mae-bongtiwon.jpg",
-      category: "Keynote Speaker"
+      category: "Invited Speaker"
     },
     {
       name: "Alesa Durgaryan",
@@ -393,7 +385,7 @@ const conferenceData = {
       organization: "President, ASPIRE Training and Development",
       country: "Armenia 🇦🇲",
       image: "/speakers/alesa-durgaryan.jpg",
-      category: "Keynote Speaker"
+      category: "Invited Speaker"
     },
     {
       name: "Krittagan Charlie Dhoppupa",
@@ -401,7 +393,7 @@ const conferenceData = {
       organization: "Specialist in Education, Curriculum and Instructional Development, Outcome-Based Education (OBE), and Thai Language Education",
       country: "Thailand 🇹🇭",
       image: "/speakers/krittagan-charlie-dhoppupa.png",
-      category: "Keynote Speaker"
+      category: "Invited Speaker"
     },
     {
       name: "Professor Sunday Ijuo Ukpata",
@@ -409,10 +401,95 @@ const conferenceData = {
       organization: "Kwararafa University Wuakri",
       country: "Nigeria 🇳🇬",
       image: "/speakers/prof-sunday-ijuo-ukpata.jpg",
-      category: "Keynote Speaker"
+      category: "Invited Speaker"
+    },
+    {
+      name: "Dr. Allama ELMEHDI",
+      designation: "GCC Director",
+      organization: "Biotechnology Business Institute Cambridge (BBIC)",
+      country: "Dubai, UAE 🇦🇪",
+      image: "/speakers/dr-allama-elmehdi.jpg",
+      category: "Invited Speaker"
     }
   ],
 };
+
+const speakerSections = [
+  {
+    id: "keynote-speakers",
+    title: "Keynote Speakers",
+    subtitle: "Leading authorities delivering flagship keynote addresses at ICPAI-2026.",
+    badgeClasses: "bg-primary/15 text-primary border-primary/30",
+    speakers: conferenceData.speakers.filter((s) => s.category === "Keynote Speaker"),
+  },
+  {
+    id: "plenary-speakers",
+    title: "Plenary Speakers",
+    subtitle: "Distinguished experts presenting plenary perspectives across science, healthcare, and leadership.",
+    badgeClasses: "bg-accent/15 text-accent border-accent/30",
+    speakers: conferenceData.speakers.filter((s) => s.category === "Plenary Speakers"),
+  },
+  {
+    id: "invited-speakers",
+    title: "Invited Speakers",
+    subtitle: "Renowned scholars and institutional directors sharing invited research insights.",
+    badgeClasses: "bg-amber-500/15 text-amber-400 border-amber-500/30",
+    speakers: conferenceData.speakers.filter((s) => s.category === "Invited Speaker"),
+  },
+];
+
+type SpeakerProfile = (typeof conferenceData.speakers)[number];
+
+const SpeakerCard = ({
+  speaker,
+  badgeClasses,
+}: {
+  speaker: SpeakerProfile;
+  badgeClasses: string;
+}) => (
+  <Card className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] max-w-sm group relative overflow-hidden rounded-3xl bg-card/60 border border-white/10 hover:border-primary/50 backdrop-blur-md p-6 flex flex-col items-center text-center shadow-xl hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300">
+    {/* Subtle Ambient Glow */}
+    <div className="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full blur-3xl pointer-events-none group-hover:bg-primary/20 transition-all" />
+
+    {/* Category Badge */}
+    <div className={`inline-flex items-center gap-1.5 text-[11px] font-bold px-3 py-1 rounded-full border mb-4 shadow-sm uppercase tracking-wider ${badgeClasses}`}>
+      <Sparkles className="h-3 w-3" />
+      <span>{speaker.category}</span>
+    </div>
+
+    {/* Headshot Portrait Frame */}
+    <div className="relative w-40 h-48 sm:w-44 sm:h-52 mb-4 overflow-hidden rounded-2xl border-2 border-primary/30 bg-[#030914] shadow-md group-hover:border-primary group-hover:shadow-primary/20 transition-all">
+      <img
+        src={speaker.image}
+        alt={speaker.name}
+        className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+        loading="lazy"
+      />
+    </div>
+
+    {/* Country Badge */}
+    <div className="inline-flex items-center gap-1.5 text-xs font-mono font-medium px-3 py-1 rounded-full bg-accent/10 text-accent border border-accent/25 mb-3 shadow-sm">
+      <span>{speaker.country}</span>
+    </div>
+
+    {/* Speaker Name */}
+    <h4 className="font-serif font-bold text-xl text-white mb-2 group-hover:text-primary transition-colors leading-snug">
+      {speaker.name}
+    </h4>
+
+    {/* Designation */}
+    <p className="text-xs sm:text-sm font-semibold text-accent mb-1.5 leading-relaxed">
+      {speaker.designation}
+    </p>
+
+    {/* Organization */}
+    {speaker.organization && (
+      <p className="text-xs text-muted-foreground leading-relaxed">
+        {speaker.organization}
+      </p>
+    )}
+  </Card>
+);
 
 const Icpai2026 = () => {
   const countdown = useCountdown(CONFERENCE_TARGET_DATE);
@@ -687,68 +764,58 @@ const Icpai2026 = () => {
         </div>
       </section>
 
-      {/* DISTINGUISHED KEYNOTE SPEAKERS */}
+      {/* FEATURED CONFERENCE SPEAKERS */}
       <section id="speakers" className="py-16 sm:py-24 container max-w-6xl px-4 mx-auto">
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
           <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-widest text-primary mb-3">
-            <Users className="h-4 w-4" /> Global Keynote Faculty
+            <Users className="h-4 w-4" /> Keynote, Plenary & Invited Faculty
           </div>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-white mb-4">
-            Distinguished Keynote Speakers
+            Featured Conference Speakers
           </h2>
           <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
-            World-renowned scholars, university professors, and international domain leaders delivering visionary keynote addresses at ICPAI-2026.
+            World-renowned scholars, university professors, and international domain leaders delivering keynote, plenary, and invited addresses at ICPAI-2026.
           </p>
         </div>
 
-        <div className="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto">
-          {conferenceData.speakers.map((s, idx) => (
-            <Card
-              key={idx}
-              className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] max-w-sm group relative overflow-hidden rounded-3xl bg-card/60 border border-white/10 hover:border-primary/50 backdrop-blur-md p-6 flex flex-col items-center text-center shadow-xl hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300"
-            >
-              {/* Subtle Ambient Glow */}
-              <div className="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full blur-3xl pointer-events-none group-hover:bg-primary/20 transition-all" />
+        <div className="space-y-16 sm:space-y-20">
+          {speakerSections.map((section, sectionIdx) => {
+            const rows = Array.from(
+              { length: Math.ceil(section.speakers.length / 3) },
+              (_, i) => section.speakers.slice(i * 3, i * 3 + 3)
+            );
+            return (
+              <div
+                key={section.id}
+                id={section.id}
+                className={sectionIdx > 0 ? "pt-12 sm:pt-16 border-t border-white/10" : ""}
+              >
+                <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+                  <h3 className="text-2xl sm:text-3xl font-serif font-bold text-white mb-2">
+                    {section.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                    {section.subtitle}
+                  </p>
+                </div>
 
-              {/* Category Badge */}
-              <div className="inline-flex items-center gap-1.5 text-[11px] font-bold px-3 py-1 rounded-full bg-primary/15 text-primary border border-primary/30 mb-4 shadow-sm uppercase tracking-wider">
-                <Sparkles className="h-3 w-3" />
-                <span>{s.category}</span>
+                {rows.map((row, rowIdx) => (
+                  <div
+                    key={rowIdx}
+                    className={`flex flex-wrap justify-center gap-6 max-w-6xl mx-auto${rowIdx > 0 ? " mt-6" : ""}`}
+                  >
+                    {row.map((s) => (
+                      <SpeakerCard
+                        key={s.name}
+                        speaker={s}
+                        badgeClasses={section.badgeClasses}
+                      />
+                    ))}
+                  </div>
+                ))}
               </div>
-
-              {/* Headshot Portrait Frame */}
-              <div className="relative w-40 h-48 sm:w-44 sm:h-52 mb-4 overflow-hidden rounded-2xl border-2 border-primary/30 bg-[#030914] shadow-md group-hover:border-primary group-hover:shadow-primary/20 transition-all">
-                <img
-                  src={s.image}
-                  alt={s.name}
-                  className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-              </div>
-
-              {/* Country Badge */}
-              <div className="inline-flex items-center gap-1.5 text-xs font-mono font-medium px-3 py-1 rounded-full bg-accent/10 text-accent border border-accent/25 mb-3 shadow-sm">
-                <span>{s.country}</span>
-              </div>
-
-              {/* Speaker Name */}
-              <h3 className="font-serif font-bold text-xl text-white mb-2 group-hover:text-primary transition-colors leading-snug">
-                {s.name}
-              </h3>
-
-              {/* Designation */}
-              <p className="text-xs sm:text-sm font-semibold text-accent mb-1.5 leading-relaxed">
-                {s.designation}
-              </p>
-
-              {/* Organization */}
-              {s.organization && (
-                <p className="text-xs text-muted-foreground leading-relaxed">
-                  {s.organization}
-                </p>
-              )}
-            </Card>
-          ))}
+            );
+          })}
         </div>
       </section>
 
