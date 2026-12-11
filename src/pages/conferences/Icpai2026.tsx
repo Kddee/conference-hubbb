@@ -68,7 +68,7 @@ const conferenceData = {
   ],
 
   highlights: [
-    { stat: "14", label: "Countries Represented", desc: "Confirmed international speaker roster" },
+    { stat: "13", label: "Countries Represented", desc: "Confirmed international speaker roster" },
     { stat: "6", label: "Specialized Tracks", desc: "VLA models, Humanoids & Spatial AI" },
     { stat: "20 Dec", label: "Conference Date", desc: "One-day international conference" },
     { stat: "ISBN", label: "Official Proceedings", desc: "978-81-183524-5-7 assigned" }
@@ -323,22 +323,6 @@ const conferenceData = {
       country: "Nigeria 🇳🇬",
       image: "/speakers/dr-maigari-haruna-bello.jpg",
       category: "Keynote Speaker"
-    },
-    {
-      name: "Dr. Gauthier Emmanuel Vinée, MD",
-      designation: "Anesthesiologist",
-      organization: "Clinique ELSAN Sainte Odile, Haguenau",
-      country: "France 🇫🇷",
-      image: "/speakers/dr-gauthier-emmanuel-vinee.jpg",
-      category: "Plenary Speaker"
-    },
-    {
-      name: "Cyril Jamelot",
-      designation: "Managing Director",
-      organization: "Cecydi Communication Agency",
-      country: "France 🇫🇷",
-      image: "/speakers/cyril-jamelot.png",
-      category: "Plenary Speaker"
     },
     {
       name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
@@ -688,7 +672,7 @@ const Icpai2026 = () => {
                 <Globe className="h-6 w-6 text-accent shrink-0" />
                 <div>
                   <div className="text-xs font-bold text-white">International Participation</div>
-                  <div className="text-[10px] text-muted-foreground">Speakers confirmed across 14 countries</div>
+                  <div className="text-[10px] text-muted-foreground">Speakers confirmed across 13 countries</div>
                 </div>
               </div>
               <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm flex items-center gap-3">

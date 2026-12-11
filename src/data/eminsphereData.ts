@@ -227,20 +227,6 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
-        name: "Dr. Gauthier Emmanuel Vinée, MD",
-        designation: "Anesthesiologist",
-        university: "Clinique ELSAN Sainte Odile, Haguenau, France",
-        image: "/speakers/dr-gauthier-emmanuel-vinee.jpg",
-        category: "Plenary Speaker"
-      },
-      {
-        name: "Cyril Jamelot",
-        designation: "Managing Director",
-        university: "Cecydi Communication Agency, France",
-        image: "/speakers/cyril-jamelot.png",
-        category: "Plenary Speaker"
-      },
-      {
         name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
         designation: "Dean, Research & Postgraduate Management (JPPS)",
         university: "University College TATI (UC TATI), Malaysia",
