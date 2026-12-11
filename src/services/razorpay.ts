@@ -1,8 +1,13 @@
 // Razorpay Integration Service
 
+export interface RazorpayInstance {
+  on: (event: string, handler: (payload: { error?: { description?: string } }) => void) => void;
+  open: () => void;
+}
+
 declare global {
   interface Window {
-    Razorpay: any;
+    Razorpay: new (options: Record<string, unknown>) => RazorpayInstance;
   }
 }
 

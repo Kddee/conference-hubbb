@@ -49,7 +49,7 @@ const BookDetails = () => {
       });
       return unsubscribe;
     }
-  }, [book?.id]);
+  }, [book]);
 
   if (!book) {
     return <Navigate to="/books" replace />;

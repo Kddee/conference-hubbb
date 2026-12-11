@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useCallback } from "react";
 import { Book } from "@/data/booksData";
 import {
   BookReview,
@@ -31,9 +31,9 @@ export const BookReviewsSection: React.FC<BookReviewsSectionProps> = ({ book }) 
   const [isFormOpen, setIsFormOpen] = useState(false);
   const [votedMap, setVotedMap] = useState<Record<string, boolean>>({});
 
-  const reloadReviews = () => {
+  const reloadReviews = useCallback(() => {
     setReviews(getBookReviews(book.id));
-  };
+  }, [book.id]);
 
   useEffect(() => {
     reloadReviews();
@@ -41,7 +41,7 @@ export const BookReviewsSection: React.FC<BookReviewsSectionProps> = ({ book }) 
       reloadReviews();
     });
     return unsubscribe;
-  }, [book.id]);
+  }, [reloadReviews]);
 
   const totalReviews = reviews.length;
   const averageRating =

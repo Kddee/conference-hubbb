@@ -63,7 +63,15 @@ const stats = [
   { value: "85+", label: "Countries Reached" },
 ];
 
-const ConferenceGrid = ({ title, data }: { title: string, data: any[] }) => (
+interface ConferenceGridItem {
+  id: string;
+  title: string;
+  date: string;
+  type: string;
+  image?: string;
+}
+
+const ConferenceGrid = ({ title, data }: { title: string; data: ConferenceGridItem[] }) => (
   <div className="mb-16 sm:mb-32">
     <div className="flex items-center gap-4 sm:gap-6 mb-8 sm:mb-16">
       <h2 className="text-2xl sm:text-4xl md:text-5xl font-serif font-black text-white">{title}</h2>

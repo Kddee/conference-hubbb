@@ -285,12 +285,13 @@ export const BookPurchaseModal: React.FC<BookPurchaseModalProps> = ({
             toast.success(
               `Payment verified! Your ${selectedEdition === "paperback" ? "Paperback" : "eBook"} order is placed.`
             );
-          } catch (verificationError: any) {
+          } catch (verificationError: unknown) {
             console.error("Verification failed:", verificationError);
-            toast.error(
-              verificationError.message ||
-                "Payment verification failed. Please contact Eminsphere support with your payment ID."
-            );
+            const message =
+              verificationError instanceof Error
+                ? verificationError.message
+                : "Payment verification failed. Please contact Eminsphere support with your payment ID.";
+            toast.error(message);
           } finally {
             setIsVerifying(false);
             setIsProcessing(false);
@@ -300,7 +301,7 @@ export const BookPurchaseModal: React.FC<BookPurchaseModalProps> = ({
 
       const razorpayInstance = new window.Razorpay(options);
 
-      razorpayInstance.on("payment.failed", (errorData: any) => {
+      razorpayInstance.on("payment.failed", (errorData: { error?: { description?: string } }) => {
         console.error("Payment failed:", errorData);
         setIsRazorpayActive(false);
         setIsProcessing(false);
@@ -317,14 +318,16 @@ export const BookPurchaseModal: React.FC<BookPurchaseModalProps> = ({
         document.body.style.pointerEvents = "auto";
       }
       razorpayInstance.open();
-    } catch (err: any) {
+    } catch (err: unknown) {
       console.error("Checkout initiation error:", err);
       setIsRazorpayActive(false);
       setIsProcessing(false);
       if (typeof document !== "undefined") {
         document.body.style.pointerEvents = "auto";
       }
-      toast.error(err.message || "Failed to initialize payment. Please try again.");
+      const message =
+        err instanceof Error ? err.message : "Failed to initialize payment. Please try again.";
+      toast.error(message);
     }
   };
 

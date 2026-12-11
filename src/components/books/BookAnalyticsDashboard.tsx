@@ -259,7 +259,9 @@ export const BookAnalyticsDashboard: React.FC<BookAnalyticsDashboardProps> = ({
                 </span>
                 <select
                   value={sortBy}
-                  onChange={(e) => setSortBy(e.target.value as any)}
+                  onChange={(e) =>
+                    setSortBy(e.target.value as "downloads" | "orders" | "revenue" | "rating")
+                  }
                   className="bg-muted text-foreground border border-border/70 rounded-xl px-3 py-2 text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-primary"
                 >
                   <option value="downloads">Total Downloads</option>
@@ -397,8 +399,8 @@ export const BookAnalyticsDashboard: React.FC<BookAnalyticsDashboardProps> = ({
                     <XAxis dataKey="name" tick={{ fontSize: 11 }} interval={0} angle={-15} textAnchor="end" />
                     <YAxis tick={{ fontSize: 11 }} />
                     <Tooltip
-                      formatter={(val: any) => [`${val} downloads`, "Downloads"]}
-                      labelFormatter={(_: any, payload: any) =>
+                      formatter={(val: number | string) => [`${val} downloads`, "Downloads"]}
+                      labelFormatter={(_: unknown, payload: Array<{ payload?: { fullName?: string } }>) =>
                         payload?.[0]?.payload?.fullName || ""
                       }
                       contentStyle={{
@@ -436,8 +438,8 @@ export const BookAnalyticsDashboard: React.FC<BookAnalyticsDashboardProps> = ({
                     <XAxis dataKey="name" tick={{ fontSize: 11 }} interval={0} angle={-15} textAnchor="end" />
                     <YAxis tick={{ fontSize: 11 }} />
                     <Tooltip
-                      formatter={(val: any) => [`₹${Number(val).toLocaleString()}`, "Revenue"]}
-                      labelFormatter={(_: any, payload: any) =>
+                      formatter={(val: number | string) => [`₹${Number(val).toLocaleString()}`, "Revenue"]}
+                      labelFormatter={(_: unknown, payload: Array<{ payload?: { fullName?: string } }>) =>
                         payload?.[0]?.payload?.fullName || ""
                       }
                       contentStyle={{

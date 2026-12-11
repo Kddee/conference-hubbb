@@ -2,6 +2,12 @@ import { useState, useEffect } from "react";
 import SEOHead from "@/components/SEOHead";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import * as PopoverPrimitive from "@radix-ui/react-popover";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
 import {
   Calendar,
   MapPin,
@@ -23,7 +29,8 @@ import {
   BadgeCheck,
   Building2,
   Bot,
-  Mail
+  Mail,
+  X
 } from "lucide-react";
 
 const CONFERENCE_TARGET_DATE = new Date("2026-12-20T09:00:00+08:00");
@@ -282,23 +289,13 @@ const conferenceData = {
       organization: "İzmir Kâtip Çelebi University",
       country: "Türkiye 🇹🇷",
       image: "/speakers/dr-beyza-karadede-unal.jpg",
-      category: "Keynote Speaker"
-    },
-    {
-      name: "Dr. Karl Sieg",
-      designation: "Professor, College of Medicine & Board-Certified Medical Review Officer",
-      organization: "University of Central Florida",
-      country: "USA 🇺🇸",
-      image: "/speakers/dr-karl-sieg.jpg",
-      category: "Keynote Speaker"
-    },
-    {
-      name: "Dr. Vanessa Mothilal (DBM, MBA)",
-      designation: "Head, Customer Experience (CX) and Training",
-      organization: "Digicall Group, Johannesburg, Gauteng",
-      country: "South Africa 🇿🇦",
-      image: "/speakers/dr-vanessa-mothilal.png",
-      category: "Keynote Speaker"
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Assoc. Prof. Dr. Dr. Beyza Karadede Ünal is an Associate Professor in the Department of Orthodontics, Faculty of Dentistry, at İzmir Kâtip Çelebi University, Türkiye. She holds two doctoral degrees in Orthodontics and Histology and Embryology, combining expertise in clinical dentistry, craniofacial biology, and developmental sciences.",
+        "Her research focuses on orthodontics, orthognathic surgery, craniofacial morphology, 3D imaging, digital dentistry, artificial intelligence, and sleep-related breathing disorders. She is actively engaged in international research collaborations, scientific publications, postgraduate supervision, and academic development.",
+        "She has extensive experience in scientific publishing, academic book editing, international lectures, journal peer-review, and undergraduate and postgraduate dental education.",
+        "Her current work emphasizes integrating Artificial Intelligence and digital technologies into craniofacial diagnosis, orthodontic assessment, and personalized treatment planning, contributing to advancements in modern dentistry."
+      ]
     },
     {
       name: "Rowan Elselmy",
@@ -306,7 +303,51 @@ const conferenceData = {
       organization: "De Montfort University Dubai",
       country: "UAE 🇦🇪",
       image: "/speakers/rowan-elselmy.jpg",
-      category: "Keynote Speaker"
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Rowan Elselmy is an architect, computational designer, researcher, and Assistant Professor at De Montfort University Dubai exploring the intersection of artificial intelligence, computational design, robotic fabrication, and emerging architectural technologies.",
+        "Her research focuses on intelligent, performance-driven design workflows bridging digital computation and physical manufacturing—spanning robotic 3D printing, generative design, multi-objective optimization, AI-assisted design automation, large-scale additive manufacturing, and environmentally responsive architectural systems.",
+        "A TEDx speaker and published researcher, she also advances architectural education by integrating AI-powered tools, interactive computational environments, and experimental making into design pedagogy."
+      ]
+    },
+    {
+      name: "Dr. Zaynab Benabdallah",
+      designation: "Researcher & Professor",
+      organization: "High Tech",
+      country: "Morocco 🇲🇦",
+      image: "/speakers/dr-zaynab-benabdallah.jpg",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Dr. Zaynab Benabdallah is a researcher and professor at High Tech in Morocco, where she teaches across various areas of management. She holds a PhD in Economics from Mohammed V University in Rabat, a Master's degree in Diversity and Migration Management, and a Level 7 qualification in Strategic Management and Leadership.",
+        "Her research spans economics, management, healthcare, migration, labor markets, gender issues, and organizational development—with particular focus on contemporary economic and social challenges and the organizational impact of innovation and digital transformation.",
+        "Author and co-author of several scientific publications, she has participated in numerous international conferences and brings higher education teaching experience in sociology and migration-related subjects alongside research and management expertise."
+      ]
+    },
+    {
+      name: "Rutherford Pascal",
+      designation: "Founder & CEO",
+      organization: "Glass Walls Leadership",
+      country: "USA 🇺🇸",
+      image: "/speakers/rutherford-pascal.jpg",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Rutherford Pascal is Founder & CEO of Glass Walls Leadership and a certified John Maxwell Leadership Trainer, Coach, and Speaker dedicated to empowering individuals and organizations through keynote presentations, transformative leadership training, and coaching.",
+        "With an extensive leadership track record in the pharmaceutical industry at Genzyme/Sanofi Corporation, he led multiple high-performing sales teams, spearheaded the market-leading launch of Novel Compound, and pioneered the R.I.S.E. initiative championing diversity, inclusivity, and empowerment—earning accolades including three-time Champion for Customers winner, Circle of Excellence, Summit Award, and Premier Award.",
+        "Holding a Bachelor of Science from Arizona State University, he is actively engaged in community and leadership service, including board roles with the Vacaville Neighborhoods Boys and Girls Club and a proposed community bank focused on Veterans and first responders in Arizona, the United Way of the Bay Area Community Investment Council, and past presidency of Danville A.M. Toastmasters International."
+      ]
+    },
+    {
+      name: "Dr. Yoshida Gonzales Ticona",
+      designation: "Full Professor & Academic Researcher",
+      organization: "Valley Private University (Universidad Privada del Valle)",
+      country: "Bolivia 🇧🇴",
+      image: "/speakers/dr-yoshida-gonzales-ticona.png",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Dr. Yoshida Gonzales Ticona is a Full Professor and academic researcher with over 15 years of experience in higher education at Valley Private University (Universidad Privada del Valle / UNIVALLE), Bolivia. Her areas of expertise encompass business management, international trade, financial management, and commercial engineering.",
+        "Taking an interdisciplinary approach across management, economics, international business, and technology, her research examines digital transformation, organizational competitiveness, innovation, entrepreneurship, and institutional development—with special emphasis on emerging economies and Latin America.",
+        "She also researches the transformation of higher education in the age of generative AI—focusing on competency-based learning, assessment practices, academic integrity, and critical thinking—and advocates human-centered innovation that translates knowledge and technology into long-term value creation."
+      ]
     },
     {
       name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
@@ -314,7 +355,12 @@ const conferenceData = {
       organization: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria",
       country: "Nigeria 🇳🇬",
       image: "/speakers/dr-amos-ozemoya.jpg",
-      category: "Plenary Speaker"
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Amos Osikpemhi Onoshoze Ozemoya is an Accounting and Finance researcher, business strategist, management consultant, and PhD researcher at Ahmadu Bello University, Nigeria, with multidisciplinary interests spanning financial reporting, strategic management, and Artificial Intelligence (AI).",
+        "He has authored numerous scholarly articles on financial reporting quality and AI, examining how emerging technologies shape business innovation, intelligent decision-making, organizational competitiveness, and the future of work.",
+        "His professional experience encompasses AI, financial analysis, business advisory, research consultancy, and developing business solutions—advocating the integration of sound financial principles, strategic thinking, and responsible technological adoption for sustainable organizational growth."
+      ]
     },
     {
       name: "Dr. Maigari Haruna Bello",
@@ -322,7 +368,24 @@ const conferenceData = {
       organization: "Federal College of Education Yola",
       country: "Nigeria 🇳🇬",
       image: "/speakers/dr-maigari-haruna-bello.jpg",
-      category: "Plenary Speaker"
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Dr. Maigari Haruna Bello is a Chief Lecturer at the Federal College of Education, Yola, Adamawa State, Nigeria, serving since 2006 in the School of Early Childhood Care and Primary Education. Holding a PhD (2024), Master's degree (2019), Postgraduate Diploma in Education, Bachelor's degree, and Nigeria Certificate in Education, his research centers on nomadic education, basic education, early childhood care, curriculum implementation, and inclusive education.",
+        "He has authored a book on Islamic Studies and Moral Education along with peer-reviewed journal articles and book chapters, presented at national and international conferences, and attended capacity-building workshops with UNESCO, USAID, UNICEF, Save the Children, and the National Commission for Colleges of Education.",
+        "In academic leadership, he currently serves as Deputy Director of Undergraduate Studies after previously serving as Head of Open and Distance Learning and School Coordinator, and is a journal reviewer, research instrument validator, former Commissioner of the Adamawa State House of Assembly Service Commission, and National Education and Training Officer of the National Tsangaya Education Integrated Initiatives of Nigeria."
+      ]
+    },
+    {
+      name: "Cyril Jamelot",
+      designation: "Managing Director",
+      organization: "Cecydi Communication Agency",
+      country: "France 🇫🇷",
+      image: "/speakers/cyril-jamelot.png",
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Cyril Jamelot is an international speaker, consultant, trainer, author, and professor in marketing, communication, storytelling, and management, and currently manages the communication agency CECYDI.",
+        "A former international senior marketing executive at Coca-Cola, Yoplait, and Alpro, he helps companies and individuals stand out through creative strategies, inspiring leadership, and storytelling-driven communication for the digital era."
+      ]
     },
     {
       name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
@@ -330,7 +393,12 @@ const conferenceData = {
       organization: "University College TATI (UC TATI)",
       country: "Malaysia 🇲🇾",
       image: "/speakers/dr-noor-suhana.jpg",
-      category: "Plenary Speaker"
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Associate Professor Ts. Dr. Noor Suhana Sulaiman is Dean of the Department of Research and Graduate Management and a Senior Lecturer at University College TATI (UC TATI), Malaysia. Holding a PhD in Computer Science with over 15 years of experience in teaching, research, innovation, and academic leadership, her expertise spans cybersecurity, artificial intelligence, computer networks, network security, IoT security, and information security.",
+        "She also serves as Postgraduate Coordinator at the Faculty of Computer, Media and Technology Management, Head of the CyNet Special Interest Group, Associate Editor-in-Chief of IJCCT, Global Executive Fellow at STREEAMD Mind RECORDS, Associate Researcher at the Terengganu Big Data Institute (TBDI), Research Fellow of the ICT Cluster, External Academic Advisor to Kolej Yayasan Pahang, Kolej Komuniti Kemaman, and DRB-HICOM University of Malaysia, and a Professional Assessment Panel Member of MBOT.",
+        "As Principal Investigator on FRGS, STG, and Matching Grant projects, her research covers deep learning-based cardiac arrhythmia detection, cybersecurity awareness models, and digital learning security frameworks. A recipient of multiple national and international innovation awards, she actively supervises undergraduate and postgraduate students and mentors innovation groups."
+      ]
     },
     {
       name: "Shamsa Abdullah Rashid Al Sharji, MSc",
@@ -338,7 +406,12 @@ const conferenceData = {
       organization: "Ministry of Health, Muscat, Sultanate of Oman",
       country: "Muscat, Oman 🇴🇲",
       image: "/speakers/shamsa-al-sharji.jpg",
-      category: "Plenary Speaker"
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Shamsa Abdullah Rashid Al Sharji is a Senior Nurse at Khoula Hospital, Oman, where she leads projects applying the seven pillars of clinical governance to preoperative and postoperative care, co-founded the ICU clinical governance framework, and previously served as Director of Nursing Affairs on secondment.",
+        "Her quality-improvement work includes building the Neuro-Spine ERAS outcomes dashboard—where recorded complications fell from 42.1% to 25.9% across 165 cases—achieving fewer complications and shorter stays in elective craniotomy ERAS, and leading ICU pressure ulcer prevention as Acting Chair of the Pressure Ulcer Task Force to reach zero-case months.",
+        "A national Lean Six Sigma Black Belt coach with clinical governance certification, she earned her BSc (Hons) and MSc in Advanced Practice at Cardiff University alongside postgraduate diplomas from the University of South Wales and Oman Specialized Nursing Institute, and won the Paper Presentation Award at the 2024 World Nursing Care Congress in Canada and third place for best abstract at MEAPEN 2025 in Dubai."
+      ]
     },
     {
       name: "Dr. Fouad Gamal Luxor",
@@ -346,7 +419,12 @@ const conferenceData = {
       organization: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce",
       country: "Egypt 🇪🇬",
       image: "/speakers/dr-fouad-gamal-luxor.png",
-      category: "Plenary Speaker"
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Dr. Fouad Luxor is a business development strategist, management consultant, entrepreneur, and executive serving as Founder and CEO of ThinkTank Business Development Consultancy, Co-Founder and Managing Partner of Mindset Sports Development, and Chairperson of the SMEs Consultancy Committee within the Egyptian Chambers of Commerce.",
+        "He holds a PhD in Marketing from Ain Shams University, a Master's degree in Marketing from the Arab Academy for Science, Technology and Maritime Transport, and executive education in innovation and strategy at Harvard, with experience across corporate strategy, financial modeling, business valuation, restructuring, investment readiness, and international sports development.",
+        "His work bridges academic insight and executive practice by integrating emerging technologies, artificial intelligence, and data-driven methodologies to drive sustainable growth, operational excellence, financial efficiency, and corporate governance."
+      ]
     },
     {
       name: "Prof. Daisy Mae R. Bongtiwon",
@@ -354,7 +432,11 @@ const conferenceData = {
       organization: "Eulogio Amang Rodriguez Institute of Science & Technology",
       country: "Philippines 🇵🇭",
       image: "/speakers/prof-daisy-mae-bongtiwon.jpg",
-      category: "Invited Speaker"
+      category: "Invited Speaker",
+      moreInfo: [
+        "Prof. Daisy Mae R. Bongtiwon is an Associate Professor II at the Eulogio “Amang” Rodriguez Institute of Science and Technology (EARIST), where she integrates artificial intelligence into STEM instruction, leads STEM and AI youth initiatives, and develops digital learning resources such as the Physics Digital Learning Support System. Recipient of EARIST's 2023 Best Research Award, she also completed specialized training at the Philippine Nuclear Research Institute.",
+        "She has authored works on STEMified instruction and AI-integrated personalized learning, and has spoken at conferences in Singapore, Vietnam, and the United States—including the 2024 NSTA conference in Denver and 2026 engagements at the University of Houston–Clear Lake, Houston City College, and SEAMEO CPRN."
+      ]
     },
     {
       name: "Alesa Durgaryan",
@@ -362,7 +444,12 @@ const conferenceData = {
       organization: "President, ASPIRE Training and Development",
       country: "Armenia 🇦🇲",
       image: "/speakers/alesa-durgaryan.jpg",
-      category: "Invited Speaker"
+      category: "Invited Speaker",
+      moreInfo: [
+        "Prof. Alesa Durgaryan is a university lecturer, international speaker, and teacher educator in Armenia, lecturing at the European University of Armenia, serving as Academic Director at the Italian Business School in Armenia, and leading ASPIRE Training and Development as President. She holds a PhD in Pedagogical Sciences from Armenian State Pedagogical University named after Khachatur Abovyan and master's degrees in Psychology and Foreign Languages.",
+        "Her teaching and training span EFL/ESL, English for specific purposes, and TOEFL/IELTS preparation, including lecturing at ELTA University in the Czech Republic and teacher training with EduArmenia, the British Council in Armenia, and ITTI Armenia.",
+        "She has represented Armenia in international education projects, published scholarly articles on English language teaching and digital tools in teacher development, and completed continuing professional development in TESOL, TKT modules, business English, and CLIL."
+      ]
     },
     {
       name: "Krittagan Charlie Dhoppupa",
@@ -370,7 +457,11 @@ const conferenceData = {
       organization: "Specialist in Education, Curriculum and Instructional Development, Outcome-Based Education (OBE), and Thai Language Education",
       country: "Thailand 🇹🇭",
       image: "/speakers/krittagan-charlie-dhoppupa.png",
-      category: "Invited Speaker"
+      category: "Invited Speaker",
+      moreInfo: [
+        "Krittagan Charlie Dhoppupa has over 20 years of teaching experience across primary, vocational, and higher education levels, specializing in curriculum and instructional development and teaching Thai as a mother tongue.",
+        "His research centers on interdisciplinary integration—including short-term special education courses for early childhood and primary teachers under the Kru-Rak-Tin project, the Thainess Curriculum for the Western Central Region in the Trend of Digital Transformation, and textbooks on Outcome-Based Education (OBE) curricula—and currently explores using technological media to address Thai listening, speaking, reading, and writing challenges in small-sized schools."
+      ]
     },
     {
       name: "Professor Sunday Ijuo Ukpata",
@@ -378,7 +469,12 @@ const conferenceData = {
       organization: "Kwararafa University Wuakri",
       country: "Nigeria 🇳🇬",
       image: "/speakers/prof-sunday-ijuo-ukpata.jpg",
-      category: "Invited Speaker"
+      category: "Invited Speaker",
+      moreInfo: [
+        "Professor Sunday Ijuo Ukpata is a Professor of Business Management at Federal University Wukari, Nigeria, specializing in Organizational Behavior and Human Resource Management, and currently serves as Adjunct Dean of the Postgraduate School at Kwararafa University, Wukari, where he also served as Acting Vice-Chancellor (August–September 2026).",
+        "With concurrent university service spanning 24 years in Federal and 20 years in Private institutions, he has led strategic academic delivery and managed an NGN 580 million internally generated revenue university budget.",
+        "An international consultant to the United Nations and World Bank projects, he has led cross-border teams across four ECOWAS countries and national programmes in Nigeria's six geopolitical zones, including a USD 240,000 UNICEF FCDO-funded programme consultancy and an NGN 6.8 million cross-border market survey."
+      ]
     },
     {
       name: "Vivekanand Raikar",
@@ -386,7 +482,12 @@ const conferenceData = {
       organization: "",
       country: "Austin, Texas, USA 🇺🇸",
       image: "/speakers/vivekanand-raikar.jpg",
-      category: "Invited Speaker"
+      category: "Invited Speaker",
+      moreInfo: [
+        "Vivekanand Raikar is a Cloud, DevOps, and Digital Transformation professional with over 19 years of experience in software engineering, enterprise automation, cloud infrastructure, and technology modernization across Oracle Cloud Infrastructure (OCI), Amazon Web Services (AWS), and Microsoft Azure—spanning DevOps, DevSecOps, CI/CD automation, infrastructure as code, container orchestration, cloud security, and observability.",
+        "Throughout his career at organizations including Oracle, Finastra, and Driscoll’s, he has driven enterprise cloud transformation, infrastructure modernization, secure software delivery, and operational excellence.",
+        "His research focuses on Artificial Intelligence, Agentic AI, autonomous infrastructure, intelligent automation, and AI-driven DevSecOps architectures—authoring the Architecture-Aware Agentic DevOps Framework (AAADF) and researching AIDM-DevSecOps for secure multi-cloud infrastructure—while also contributing as Best Judge Award recipient at the Orion Global Hackathon 2026 and Session Judge at ICCIS 2026."
+      ]
     },
     {
       name: "Dr. Allama ELMEHDI",
@@ -394,15 +495,12 @@ const conferenceData = {
       organization: "Biotechnology Business Institute Cambridge (BBIC)",
       country: "Dubai, UAE 🇦🇪",
       image: "/speakers/dr-allama-elmehdi.jpg",
-      category: "Invited Speaker"
-    },
-    {
-      name: "Wade Sorochan",
-      designation: "National",
-      organization: "Wade Sorochan Communications",
-      country: "Canada 🇨🇦",
-      image: "/speakers/wade-sorochan.jpg",
-      category: "Plenary Speaker"
+      category: "Invited Speaker",
+      moreInfo: [
+        "Dr. Allama ELMEHDI is a Global Health Investment & Innovation Strategist and GCC Director at the Biotechnology Business Institute Cambridge (BBIC), advancing biotechnology, healthcare innovation, executive education, and strategic partnerships across the Gulf region.",
+        "She is a Visiting Research Fellow and Expert at UNU-CRIS focusing on nature, climate, health, and health-system resilience, as well as a Fellow at the Center for Global Health Security & Diplomacy (CGHSD).",
+        "With a medical background, an MBA in Biotechnology and International Business Administration, and postgraduate training in health economics and financing, her expertise spans healthcare robotics compliance, digital health, pharmaceutical market access, health diplomacy, and building resilient health systems across conflict zones, emerging markets, Africa, and the GCC."
+      ]
     }
   ],
 };
@@ -431,65 +529,139 @@ const speakerSections = [
   },
 ];
 
-type SpeakerProfile = (typeof conferenceData.speakers)[number];
+interface SpeakerProfile {
+  name: string;
+  designation: string;
+  organization: string;
+  country: string;
+  image: string;
+  category: string;
+  moreInfo?: string[];
+}
 
 const SpeakerCard = ({
   speaker,
   badgeClasses,
+  isOpen,
+  onOpenChange,
 }: {
   speaker: SpeakerProfile;
   badgeClasses: string;
-}) => (
-  <Card className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] max-w-sm group relative overflow-hidden rounded-3xl bg-card/60 border border-white/10 hover:border-primary/50 backdrop-blur-md p-6 flex flex-col items-center text-center shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
-    {/* Subtle Ambient Glow */}
-    <div className="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full blur-3xl pointer-events-none group-hover:bg-primary/20 transition-all" />
+  isOpen: boolean;
+  onOpenChange: (open: boolean) => void;
+}) => {
+  const card = (
+    <Card className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] max-w-sm group relative overflow-hidden rounded-3xl bg-card/60 border border-white/10 hover:border-primary/50 backdrop-blur-md p-6 flex flex-col items-center text-center shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+      {/* Subtle Ambient Glow */}
+      <div className="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full blur-3xl pointer-events-none group-hover:bg-primary/20 transition-all" />
 
-    {/* Category Badge */}
-    <div className={`inline-flex items-center gap-1.5 text-[11px] font-bold px-3 py-1 rounded-full border mb-4 shadow-sm uppercase tracking-wider ${badgeClasses}`}>
-      <Sparkles className="h-3 w-3" />
-      <span>{speaker.category}</span>
-    </div>
+      {/* Category Badge */}
+      <div className={`inline-flex items-center gap-1.5 text-[11px] font-bold px-3 py-1 rounded-full border mb-4 shadow-sm uppercase tracking-wider ${badgeClasses}`}>
+        <Sparkles className="h-3 w-3" />
+        <span>{speaker.category}</span>
+      </div>
 
-    {/* Headshot Portrait Frame */}
-    <div className="relative w-40 h-48 sm:w-44 sm:h-52 mb-4 overflow-hidden rounded-2xl border-2 border-primary/30 bg-[#030914] shadow-md group-hover:border-primary group-hover:shadow-primary/20 transition-all shrink-0">
-      <img
-        src={speaker.image}
-        alt={speaker.name}
-        className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-        loading="lazy"
-      />
-    </div>
+      {/* Headshot Portrait Frame */}
+      <div className="relative w-40 h-48 sm:w-44 sm:h-52 mb-4 overflow-hidden rounded-2xl border-2 border-primary/30 bg-[#030914] shadow-md group-hover:border-primary group-hover:shadow-primary/20 transition-all shrink-0">
+        <img
+          src={speaker.image}
+          alt={speaker.name}
+          className="h-full w-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+          loading="lazy"
+        />
+      </div>
 
-    {/* Country Badge */}
-    <div className="inline-flex items-center gap-1.5 text-xs font-mono font-medium px-3 py-1 rounded-full bg-accent/10 text-accent border border-accent/25 mb-3 shadow-sm">
-      <span>{speaker.country}</span>
-    </div>
+      {/* Country Badge */}
+      <div className="inline-flex items-center gap-1.5 text-xs font-mono font-medium px-3 py-1 rounded-full bg-accent/10 text-accent border border-accent/25 mb-3 shadow-sm">
+        <span>{speaker.country}</span>
+      </div>
 
-    {/* Speaker Name */}
-    <h4 className="font-serif font-bold text-xl text-white mb-2 group-hover:text-primary transition-colors leading-snug">
-      {speaker.name}
-    </h4>
+      {/* Speaker Name */}
+      <h4 className="font-serif font-bold text-xl text-white mb-2 group-hover:text-primary transition-colors leading-snug">
+        {speaker.name}
+      </h4>
 
-    {/* Designation */}
-    <p className="text-xs sm:text-sm font-semibold text-accent mb-2 leading-relaxed">
-      {speaker.designation}
-    </p>
-
-    {/* Organization */}
-    {speaker.organization && (
-      <p className="text-xs text-muted-foreground leading-relaxed pt-2 mt-auto border-t border-white/5 w-full">
-        {speaker.organization}
+      {/* Designation */}
+      <p className="text-xs sm:text-sm font-semibold text-accent mb-2 leading-relaxed">
+        {speaker.designation}
       </p>
-    )}
-  </Card>
-);
+
+      {/* Organization */}
+      {speaker.organization && (
+        <p
+          className={`text-xs text-muted-foreground leading-relaxed${
+            speaker.moreInfo
+              ? " mb-4"
+              : " pt-2 mt-auto border-t border-white/5 w-full"
+          }`}
+        >
+          {speaker.organization}
+        </p>
+      )}
+
+      {/* More Info Trigger */}
+      {speaker.moreInfo && (
+        <div className="mt-auto w-full pt-3 border-t border-white/10">
+          <PopoverTrigger asChild>
+            <button
+              type="button"
+              className="inline-flex items-center justify-center gap-1.5 text-xs font-bold uppercase tracking-wider text-primary hover:text-accent transition-colors py-1 px-3 rounded-full hover:bg-primary/10 cursor-pointer"
+            >
+              <span>More Info</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+          </PopoverTrigger>
+        </div>
+      )}
+    </Card>
+  );
+
+  if (!speaker.moreInfo) {
+    return card;
+  }
+
+  return (
+    <Popover open={isOpen} onOpenChange={onOpenChange}>
+      <PopoverPrimitive.Anchor asChild>{card}</PopoverPrimitive.Anchor>
+      <PopoverContent
+        side="right"
+        align="center"
+        sideOffset={12}
+        collisionPadding={16}
+        className="relative w-[calc(100vw-2rem)] sm:w-[28rem] max-h-[75vh] overflow-y-auto bg-[#0B1324] border border-primary/30 text-slate-200 p-5 sm:p-6 rounded-2xl shadow-2xl"
+      >
+        <div className="space-y-3 pr-6 text-xs sm:text-sm leading-relaxed text-slate-200 text-left">
+          {speaker.moreInfo.map((para, i) => (
+            <p key={i}>{para}</p>
+          ))}
+        </div>
+        <PopoverPrimitive.Close
+          type="button"
+          className="absolute right-3.5 top-3.5 rounded-sm opacity-70 text-slate-200 transition-opacity hover:opacity-100 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2"
+        >
+          <X className="h-4 w-4" />
+          <span className="sr-only">Close</span>
+        </PopoverPrimitive.Close>
+      </PopoverContent>
+    </Popover>
+  );
+};
 
 const Icpai2026 = () => {
   const countdown = useCountdown(CONFERENCE_TARGET_DATE);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [openSpeaker, setOpenSpeaker] = useState<string | null>(null);
 
   return (
     <main className="min-h-screen bg-[#050B14] text-foreground selection:bg-primary selection:text-primary-foreground font-sans relative overflow-hidden">
+      {openSpeaker !== null && (
+        <div
+          data-testid="speaker-popup-backdrop"
+          aria-hidden="true"
+          onClick={() => setOpenSpeaker(null)}
+          className="fixed inset-0 z-40 bg-black/40 backdrop-blur-[3px] transition-opacity duration-200"
+        />
+      )}
       <SEOHead
         title="ICPAI-2026 | International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence"
         description="Join ICPAI-2026 on 20 December 2026. An international conference exploring Physical AI, Humanoids, VLA models, and Autonomous Robotics. Official ISBN Conference Proceedings & Peer-Reviewed Research."
@@ -825,6 +997,8 @@ const Icpai2026 = () => {
                         key={s.name}
                         speaker={s}
                         badgeClasses={section.badgeClasses}
+                        isOpen={openSpeaker === s.name}
+                        onOpenChange={(open) => setOpenSpeaker(open ? s.name : null)}
                       />
                     ))}
                   </div>

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useCallback } from "react";
 import { Book } from "@/data/booksData";
 import {
   Dialog,
@@ -43,10 +43,10 @@ export const BookReviewsModal: React.FC<BookReviewsModalProps> = ({
   const [isWriteModalOpen, setIsWriteModalOpen] = useState(false);
   const [votedMap, setVotedMap] = useState<Record<string, boolean>>({});
 
-  const reloadReviews = () => {
+  const reloadReviews = useCallback(() => {
     if (!book) return;
     setReviews(getBookReviews(book.id));
-  };
+  }, [book]);
 
   useEffect(() => {
     if (book) {
@@ -56,7 +56,7 @@ export const BookReviewsModal: React.FC<BookReviewsModalProps> = ({
       });
       return unsubscribe;
     }
-  }, [book?.id]);
+  }, [book, reloadReviews]);
 
   if (!book) return null;
 

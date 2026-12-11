@@ -2,36 +2,47 @@ import { describe, it, expect } from "vitest";
 import fs from "fs";
 import path from "path";
 import crypto from "crypto";
-// @ts-ignore
+// @ts-expect-error JS API handler without TypeScript declaration
 import downloadBookHandler from "../../api/download-book.js";
-// @ts-ignore
+// @ts-expect-error JS API handler without TypeScript declaration
 import createOrderHandler from "../../api/create-order.js";
-// @ts-ignore
+// @ts-expect-error JS API handler without TypeScript declaration
 import verifyPaymentHandler from "../../api/verify-payment.js";
 import { publishedBooks } from "../data/booksData";
 
-function createMockResponse() {
-  const res: any = {
+interface MockResponse {
+  statusCode: number;
+  headers: Record<string, string>;
+  body: string;
+  setHeader(key: string, value: string): void;
+  end(data?: string | Buffer): MockResponse;
+  send(data?: string | Buffer): MockResponse;
+  status(code: number): MockResponse;
+  json(obj: unknown): MockResponse;
+}
+
+function createMockResponse(): MockResponse {
+  const res: MockResponse = {
     statusCode: 200,
-    headers: {} as Record<string, string>,
+    headers: {},
     body: "",
     setHeader(key: string, value: string) {
       res.headers[key.toLowerCase()] = value;
     },
-    end(data?: any) {
+    end(data?: string | Buffer) {
       if (data) {
         res.body = typeof data === "string" ? data : data.toString();
       }
       return res;
     },
-    send(data?: any) {
+    send(data?: string | Buffer) {
       return res.end(data);
     },
     status(code: number) {
       res.statusCode = code;
       return res;
     },
-    json(obj: any) {
+    json(obj: unknown) {
       res.body = JSON.stringify(obj);
       return res;
     },
@@ -55,7 +66,7 @@ describe("Book Digital Publication Protection & Access Control", () => {
 
   it("must not expose direct pdfFile URLs in booksData", () => {
     for (const book of publishedBooks) {
-      expect((book as any).pdfFile).toBeUndefined();
+      expect((book as { pdfFile?: unknown }).pdfFile).toBeUndefined();
     }
   });
 

@@ -52,12 +52,16 @@ function safeRead<T>(key: string, fallback: T): T {
       if (!item) return fallback;
       return JSON.parse(item) as T;
     }
-  } catch (e) {}
+  } catch {
+    // Ignore storage read/parse errors in restricted environments
+  }
 
   if (memoryStore[key]) {
     try {
       return JSON.parse(memoryStore[key]) as T;
-    } catch (e) {}
+    } catch {
+      // Ignore invalid memory fallback entry
+    }
   }
   return fallback;
 }
@@ -70,7 +74,9 @@ function safeWrite<T>(key: string, data: T): void {
     if (typeof window !== 'undefined' && typeof localStorage !== 'undefined' && localStorage?.setItem) {
       localStorage.setItem(key, serialized);
     }
-  } catch (e) {}
+  } catch {
+    // Ignore storage write errors in restricted environments
+  }
 }
 
 // Generate randomized unique reference

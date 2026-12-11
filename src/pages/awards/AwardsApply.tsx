@@ -116,11 +116,14 @@ export const AwardsApply: React.FC = () => {
 
   const selectedCategoryObj = AWARD_CATEGORIES.find(c => c.id === formData.awardCategoryId) || AWARD_CATEGORIES[0];
 
-  const handleInputChange = (field: string, value: any) => {
+  const handleInputChange = (field: keyof typeof formData, value: string | number | boolean) => {
     setFormData(prev => ({ ...prev, [field]: value }));
   };
 
-  const handleNominatorChange = (field: string, value: any) => {
+  const handleNominatorChange = (
+    field: keyof typeof formData.nominator,
+    value: string | boolean
+  ) => {
     setFormData(prev => ({
       ...prev,
       nominator: { ...prev.nominator, [field]: value }
@@ -324,9 +327,10 @@ export const AwardsApply: React.FC = () => {
         setIsSubmitting(false);
         toast.success(`Nomination ${app.id} successfully registered!`);
         window.scrollTo({ top: 0, behavior: 'smooth' });
-      } catch (err: any) {
+      } catch (err: unknown) {
         setIsSubmitting(false);
-        toast.error("Error submitting nomination: " + err.message);
+        const message = err instanceof Error ? err.message : String(err);
+        toast.error("Error submitting nomination: " + message);
       }
     }, 1200);
   };
@@ -791,7 +795,15 @@ export const AwardsApply: React.FC = () => {
                       <label className="text-xs font-medium text-foreground block mb-1">Nomination Type *</label>
                       <select
                         value={formData.nominationType}
-                        onChange={(e) => handleInputChange("nominationType", e.target.value as any)}
+                        onChange={(e) =>
+                          handleInputChange(
+                            "nominationType",
+                            e.target.value as
+                              | "Self-Nomination"
+                              | "Third-Party Nomination"
+                              | "Institutional Nomination"
+                          )
+                        }
                         className="w-full h-10 px-3 rounded-md bg-background border border-input text-xs text-foreground focus:outline-none focus:ring-1 focus:ring-ring"
                       >
                         <option value="Self-Nomination">Self-Nomination</option>
@@ -1085,18 +1097,18 @@ export const AwardsApply: React.FC = () => {
                   </div>
 
                   <div className="space-y-3.5 bg-muted/20 p-4 sm:p-6 rounded-2xl border border-border/60">
-                    {[
+                    {([
                       { key: "accurateAndComplete", text: "I confirm that the information submitted is accurate and complete." },
                       { key: "authorizeVerification", text: "I authorize EminSphere to verify the information and supporting documents provided." },
                       { key: "noGuaranteeUnderstood", text: "I understand that submission of a nomination does not guarantee selection." },
                       { key: "agreeToPolicies", text: "I agree to the published nomination, evaluation, privacy, and recognition policies." },
                       { key: "consentPersonalProcessing", text: "I consent to the processing of my personal information for nomination evaluation and administration." },
                       { key: "noPublicWithoutConsent", text: "I understand that my information will not be published publicly without the required consent." }
-                    ].map((item) => (
+                    ] as const).map((item) => (
                       <div key={item.key} className="flex items-start gap-3">
                         <Checkbox
                           id={item.key}
-                          checked={(formData.declarations as any)[item.key]}
+                          checked={formData.declarations[item.key]}
                           onCheckedChange={(checked) => handleDeclarationChange(item.key, !!checked)}
                           className="mt-0.5"
                         />

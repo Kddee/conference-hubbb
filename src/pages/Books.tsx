@@ -1044,7 +1044,7 @@ const Books = () => {
 
           {/* DYNAMIC TABS SWITCHER */}
           <div className="flex flex-wrap justify-center items-center gap-3 mb-12">
-            {[
+            {([
               { id: "features", label: "💎 Why Publish with Us", icon: Sparkles },
               { id: "isbn", label: "🌐 Global ISBN Support", icon: Barcode },
               { id: "types", label: "📚 Book Formats & Scope", icon: Layers },
@@ -1052,13 +1052,13 @@ const Books = () => {
               { id: "comparison", label: "⚖️ Publishing Model Comparison", icon: Scale },
               { id: "workflow", label: "🛡️ Peer-Review Workflow", icon: ShieldCheck },
               { id: "guidelines", label: "📋 Author Guidelines", icon: FileCheck2 },
-            ].map(tab => {
+            ] as const).map(tab => {
               const Icon = tab.icon;
               const isActive = activeTab === tab.id;
               return (
                 <button
                   key={tab.id}
-                  onClick={() => setActiveTab(tab.id as any)}
+                  onClick={() => setActiveTab(tab.id)}
                   className={`flex items-center gap-2 px-5 py-3 rounded-2xl font-bold text-sm transition-all duration-300 ${
                     isActive 
                       ? "bg-primary text-primary-foreground shadow-lg scale-105"

@@ -192,24 +192,31 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
-        name: "Dr. Karl Sieg",
-        designation: "Professor, College of Medicine & Board-Certified Medical Review Officer",
-        university: "University of Central Florida, USA",
-        image: "/speakers/dr-karl-sieg.jpg",
-        category: "Keynote Speaker"
-      },
-      {
-        name: "Dr. Vanessa Mothilal (DBM, MBA)",
-        designation: "Head, Customer Experience (CX) and Training",
-        university: "Digicall Group, Johannesburg, South Africa",
-        image: "/speakers/dr-vanessa-mothilal.png",
-        category: "Keynote Speaker"
-      },
-      {
         name: "Rowan Elselmy",
         designation: "Assistant Professor in Architecture",
         university: "De Montfort University Dubai, UAE",
         image: "/speakers/rowan-elselmy.jpg",
+        category: "Keynote Speaker"
+      },
+      {
+        name: "Dr. Zaynab Benabdallah",
+        designation: "Researcher & Professor",
+        university: "High Tech, Morocco",
+        image: "/speakers/dr-zaynab-benabdallah.jpg",
+        category: "Keynote Speaker"
+      },
+      {
+        name: "Rutherford Pascal",
+        designation: "Founder & CEO",
+        university: "Glass Walls Leadership, USA",
+        image: "/speakers/rutherford-pascal.jpg",
+        category: "Keynote Speaker"
+      },
+      {
+        name: "Dr. Yoshida Gonzales Ticona",
+        designation: "Full Professor & Academic Researcher",
+        university: "Valley Private University (Universidad Privada del Valle), Bolivia",
+        image: "/speakers/dr-yoshida-gonzales-ticona.png",
         category: "Keynote Speaker"
       },
       {
@@ -224,6 +231,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Academic Scholar & Researcher",
         university: "Federal College of Education Yola, Nigeria",
         image: "/speakers/dr-maigari-haruna-bello.jpg",
+        category: "Plenary Speaker"
+      },
+      {
+        name: "Cyril Jamelot",
+        designation: "Managing Director",
+        university: "Cecydi Communication Agency, France",
+        image: "/speakers/cyril-jamelot.png",
         category: "Plenary Speaker"
       },
       {
@@ -288,13 +302,6 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         university: "Biotechnology Business Institute Cambridge (BBIC), Dubai, UAE",
         image: "/speakers/dr-allama-elmehdi.jpg",
         category: "Invited Speaker"
-      },
-      {
-        name: "Wade Sorochan",
-        designation: "National",
-        university: "Wade Sorochan Communications, Canada",
-        image: "/speakers/wade-sorochan.jpg",
-        category: "Plenary Speaker"
       }
     ],
     milestones: [

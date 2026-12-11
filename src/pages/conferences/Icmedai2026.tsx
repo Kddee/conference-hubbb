@@ -36,22 +36,23 @@ import {
 const REGISTRATION_DEADLINE_DATE = new Date("2026-12-18T23:59:59+08:00");
 const CONFERENCE_TARGET_DATE = new Date("2026-12-20T09:00:00+08:00");
 
-function useCountdown(target: Date) {
-  const calc = () => {
-    const diff = target.getTime() - Date.now();
-    if (diff <= 0) return { days: 0, hours: 0, minutes: 0, seconds: 0 };
-    return {
-      days: Math.floor(diff / (1000 * 60 * 60 * 24)),
-      hours: Math.floor((diff / (1000 * 60 * 60)) % 24),
-      minutes: Math.floor((diff / 1000 / 60) % 60),
-      seconds: Math.floor((diff / 1000) % 60),
-    };
+const calcCountdown = (target: Date) => {
+  const diff = target.getTime() - Date.now();
+  if (diff <= 0) return { days: 0, hours: 0, minutes: 0, seconds: 0 };
+  return {
+    days: Math.floor(diff / (1000 * 60 * 60 * 24)),
+    hours: Math.floor((diff / (1000 * 60 * 60)) % 24),
+    minutes: Math.floor((diff / 1000 / 60) % 60),
+    seconds: Math.floor((diff / 1000) % 60),
   };
-  const [countdown, setCountdown] = useState(calc);
+};
+
+function useCountdown(target: Date) {
+  const [countdown, setCountdown] = useState(() => calcCountdown(target));
   useEffect(() => {
-    const timer = setInterval(() => setCountdown(calc()), 1000);
+    const timer = setInterval(() => setCountdown(calcCountdown(target)), 1000);
     return () => clearInterval(timer);
-  }, []);
+  }, [target]);
   return countdown;
 }
 

@@ -1,0 +1,222 @@
+import { describe, it, expect, beforeAll } from "vitest";
+import { render, screen, fireEvent, within } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
+import Icpai2026 from "@/pages/conferences/Icpai2026";
+
+beforeAll(() => {
+  if (typeof globalThis.ResizeObserver === "undefined") {
+    globalThis.ResizeObserver = class ResizeObserver {
+      observe() {}
+      unobserve() {}
+      disconnect() {}
+    };
+  }
+});
+
+describe("Icpai2026 speakers and More Info popups", () => {
+  it(
+    "renders speaker sections and opens More Info popups with expected content for each speaker",
+    () => {
+    render(
+      <MemoryRouter>
+        <Icpai2026 />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByText("Featured Conference Speakers")).toBeInTheDocument();
+    expect(screen.getByText("Keynote, Plenary & Invited Faculty")).toBeInTheDocument();
+
+    expect(screen.queryByText("Dr. Karl Sieg")).not.toBeInTheDocument();
+    expect(
+      screen.queryByText("Dr. Vanessa Mothilal (DBM, MBA)"),
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByText("Dr. Gauthier Emmanuel Vinée, MD"),
+    ).not.toBeInTheDocument();
+    expect(screen.queryByText("Wade Sorochan")).not.toBeInTheDocument();
+
+    const beyzaHeading = screen.getByText("Assoc. Prof. Dr. Dr. Beyza Karadede Ünal");
+    const rowanHeading = screen.getByText("Rowan Elselmy");
+    const zaynabHeading = screen.getByText("Dr. Zaynab Benabdallah");
+    const rutherfordHeading = screen.getByText("Rutherford Pascal");
+    const yoshidaHeading = screen.getByText("Dr. Yoshida Gonzales Ticona");
+    expect(
+      beyzaHeading.compareDocumentPosition(rowanHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      rowanHeading.compareDocumentPosition(zaynabHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      zaynabHeading.compareDocumentPosition(rutherfordHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      rutherfordHeading.compareDocumentPosition(yoshidaHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+
+    const speakerExpectations = [
+      {
+        name: "Assoc. Prof. Dr. Dr. Beyza Karadede Ünal",
+        snippets: [
+          "Department of Orthodontics, Faculty of Dentistry, at İzmir Kâtip Çelebi University, Türkiye",
+          "integrating Artificial Intelligence and digital technologies into craniofacial diagnosis",
+        ],
+      },
+      {
+        name: "Rowan Elselmy",
+        snippets: [
+          "architect, computational designer, researcher, and Assistant Professor at De Montfort University Dubai",
+          "TEDx speaker and published researcher",
+        ],
+      },
+      {
+        name: "Dr. Zaynab Benabdallah",
+        snippets: [
+          "researcher and professor at High Tech in Morocco",
+          "PhD in Economics from Mohammed V University in Rabat",
+        ],
+      },
+      {
+        name: "Rutherford Pascal",
+        snippets: [
+          "Founder & CEO of Glass Walls Leadership",
+          "Genzyme/Sanofi Corporation",
+        ],
+      },
+      {
+        name: "Dr. Yoshida Gonzales Ticona",
+        snippets: [
+          "Universidad Privada del Valle / UNIVALLE",
+          "emerging economies and Latin America",
+        ],
+      },
+      {
+        name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
+        snippets: [
+          "Accounting and Finance researcher, business strategist, management consultant, and PhD researcher at Ahmadu Bello University, Nigeria",
+          "financial reporting quality and AI",
+        ],
+      },
+      {
+        name: "Dr. Maigari Haruna Bello",
+        snippets: [
+          "Chief Lecturer at the Federal College of Education, Yola, Adamawa State, Nigeria",
+          "Deputy Director of Undergraduate Studies",
+        ],
+      },
+      {
+        name: "Cyril Jamelot",
+        snippets: [
+          "currently manages the communication agency CECYDI",
+          "Coca-Cola, Yoplait, and Alpro",
+        ],
+      },
+      {
+        name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
+        snippets: [
+          "University College TATI (UC TATI), Malaysia",
+          "deep learning-based cardiac arrhythmia detection",
+        ],
+      },
+      {
+        name: "Shamsa Abdullah Rashid Al Sharji, MSc",
+        snippets: [
+          "Senior Nurse at Khoula Hospital, Oman",
+          "42.1% to 25.9% across 165 cases",
+        ],
+      },
+      {
+        name: "Dr. Fouad Gamal Luxor",
+        snippets: [
+          "ThinkTank Business Development Consultancy",
+          "Ain Shams University",
+        ],
+      },
+      {
+        name: "Prof. Daisy Mae R. Bongtiwon",
+        snippets: [
+          "Associate Professor II at the Eulogio",
+          "Physics Digital Learning Support System",
+        ],
+      },
+      {
+        name: "Alesa Durgaryan",
+        snippets: [
+          "European University of Armenia",
+          "ASPIRE Training and Development",
+        ],
+      },
+      {
+        name: "Krittagan Charlie Dhoppupa",
+        snippets: [
+          "over 20 years of teaching experience across primary, vocational, and higher education levels",
+          "Kru-Rak-Tin project",
+        ],
+      },
+      {
+        name: "Professor Sunday Ijuo Ukpata",
+        snippets: [
+          "Professor of Business Management at Federal University Wukari",
+          "NGN 580 million internally generated revenue",
+        ],
+      },
+      {
+        name: "Vivekanand Raikar",
+        snippets: [
+          "over 19 years of experience in software engineering",
+          "Architecture-Aware Agentic DevOps Framework (AAADF)",
+          "Orion Global Hackathon 2026",
+        ],
+      },
+      {
+        name: "Dr. Allama ELMEHDI",
+        snippets: [
+          "Global Health Investment & Innovation Strategist",
+          "UNU-CRIS",
+        ],
+      },
+    ];
+
+    for (const { name, snippets } of speakerExpectations) {
+      expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+      expect(screen.queryByTestId("speaker-popup-backdrop")).not.toBeInTheDocument();
+
+      const heading = screen.getByText(name);
+      const card = heading.closest("div.rounded-3xl");
+      expect(card).not.toBeNull();
+
+      const moreInfoButton = within(card as HTMLElement).getByRole("button", {
+        name: /more info/i,
+      });
+      fireEvent.click(moreInfoButton);
+
+      const backdrop = screen.getByTestId("speaker-popup-backdrop");
+      expect(backdrop).toHaveClass("fixed", "inset-0", "z-40", "backdrop-blur-[3px]");
+
+      const dialog = screen.getByRole("dialog");
+      expect(dialog).toBeInTheDocument();
+      for (const snippet of snippets) {
+        expect(dialog).toHaveTextContent(snippet);
+      }
+
+      fireEvent.click(within(dialog).getByRole("button", { name: /close/i }));
+      expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+      expect(screen.queryByTestId("speaker-popup-backdrop")).not.toBeInTheDocument();
+    }
+
+    // Clicking the blurred backdrop also closes the popup and clears the blur
+    const firstCard = screen
+      .getByText("Assoc. Prof. Dr. Dr. Beyza Karadede Ünal")
+      .closest("div.rounded-3xl");
+    fireEvent.click(
+      within(firstCard as HTMLElement).getByRole("button", { name: /more info/i }),
+    );
+    expect(screen.getByRole("dialog")).toBeInTheDocument();
+    fireEvent.click(screen.getByTestId("speaker-popup-backdrop"));
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+    expect(screen.queryByTestId("speaker-popup-backdrop")).not.toBeInTheDocument();
+  }, 20000);
+});

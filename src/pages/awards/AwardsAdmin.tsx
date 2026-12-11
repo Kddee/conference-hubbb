@@ -320,7 +320,7 @@ export const AwardsAdmin: React.FC = () => {
 
         {/* Navigation Tabs */}
         <div className="flex flex-wrap gap-2 border-b border-border/50 pb-3">
-          {[
+          {([
             { key: "overview", label: "Overview Metrics", icon: LayoutDashboard },
             { key: "applications", label: `Nominations (${nominations.length})`, icon: FileText },
             { key: "categories", label: `Categories (${categories.length})`, icon: Sliders },
@@ -328,12 +328,12 @@ export const AwardsAdmin: React.FC = () => {
             { key: "awardees", label: `Awardees Directory (${awardees.length})`, icon: Users },
             { key: "notifications", label: `Notifications Sent (${notifications.length})`, icon: Mail },
             { key: "cycle", label: "Cycle Dates", icon: Clock },
-          ].map(tab => {
+          ] as const).map(tab => {
             const IconComp = tab.icon;
             return (
               <button
                 key={tab.key}
-                onClick={() => setActiveTab(tab.key as any)}
+                onClick={() => setActiveTab(tab.key)}
                 className={`flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
                   activeTab === tab.key
                     ? "bg-primary text-white shadow-sm"
@@ -943,7 +943,7 @@ export const AwardsAdmin: React.FC = () => {
                     <label className="text-foreground font-semibold block mb-1">Select New Status</label>
                     <select
                       value={newStatus}
-                      onChange={(e) => setNewStatus(e.target.value as any)}
+                      onChange={(e) => setNewStatus(e.target.value as NominationApplication["status"])}
                       className="w-full h-10 px-3 rounded-lg bg-background border border-input text-xs text-foreground focus:outline-none"
                     >
                       <option value="Draft">Draft</option>
