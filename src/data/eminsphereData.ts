@@ -295,6 +295,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         university: "Biotechnology Business Institute Cambridge (BBIC), Dubai, UAE",
         image: "/speakers/dr-allama-elmehdi.jpg",
         category: "Invited Speaker"
+      },
+      {
+        name: "Wade Sorochan",
+        designation: "National",
+        university: "Wade Sorochan Communications, Canada",
+        image: "/speakers/wade-sorochan.jpg",
+        category: "Plenary Speaker"
       }
     ],
     milestones: [

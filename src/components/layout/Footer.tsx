@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, Linkedin, Youtube, MapPin, Landmark } from "lucide-react";
+import { Mail, Phone, Linkedin, Youtube, MapPin, Landmark } from "lucide-react";
 
 export const Footer = () => {
   return (
@@ -63,6 +63,10 @@ export const Footer = () => {
               <li className="flex gap-3 items-center">
                 <Mail className="h-4 w-4 shrink-0 text-muted-foreground" />
                 <a href="mailto:info@eminsphere.com" className="hover:text-accent transition-colors font-medium">info@eminsphere.com</a>
+              </li>
+              <li className="flex gap-3 items-center">
+                <Phone className="h-4 w-4 shrink-0 text-muted-foreground" />
+                <a href="tel:+919322407176" className="hover:text-accent transition-colors font-medium">+91 93224 07176</a>
               </li>
               <li className="flex gap-3 items-start">
                 <MapPin className="h-4 w-4 shrink-0 text-destructive mt-0.5" />
