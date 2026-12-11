@@ -34,10 +34,10 @@ describe("Icpai2026 speakers and More Info popups", () => {
       screen.queryByText("Dr. Gauthier Emmanuel Vinée, MD"),
     ).not.toBeInTheDocument();
     expect(screen.queryByText("Wade Sorochan")).not.toBeInTheDocument();
+    expect(screen.queryByText("Dr. Zaynab Benabdallah")).not.toBeInTheDocument();
 
     const beyzaHeading = screen.getByText("Assoc. Prof. Dr. Dr. Beyza Karadede Ünal");
     const rowanHeading = screen.getByText("Rowan Elselmy");
-    const zaynabHeading = screen.getByText("Dr. Zaynab Benabdallah");
     const rutherfordHeading = screen.getByText("Rutherford Pascal");
     const yoshidaHeading = screen.getByText("Dr. Yoshida Gonzales Ticona");
     expect(
@@ -45,11 +45,7 @@ describe("Icpai2026 speakers and More Info popups", () => {
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
-      rowanHeading.compareDocumentPosition(zaynabHeading) &
-        Node.DOCUMENT_POSITION_FOLLOWING,
-    ).toBeTruthy();
-    expect(
-      zaynabHeading.compareDocumentPosition(rutherfordHeading) &
+      rowanHeading.compareDocumentPosition(rutherfordHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
@@ -70,13 +66,6 @@ describe("Icpai2026 speakers and More Info popups", () => {
         snippets: [
           "architect, computational designer, researcher, and Assistant Professor at De Montfort University Dubai",
           "TEDx speaker and published researcher",
-        ],
-      },
-      {
-        name: "Dr. Zaynab Benabdallah",
-        snippets: [
-          "researcher and professor at High Tech in Morocco",
-          "PhD in Economics from Mohammed V University in Rabat",
         ],
       },
       {

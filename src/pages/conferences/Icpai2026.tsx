@@ -311,19 +311,6 @@ const conferenceData = {
       ]
     },
     {
-      name: "Dr. Zaynab Benabdallah",
-      designation: "Researcher & Professor",
-      organization: "High Tech",
-      country: "Morocco 🇲🇦",
-      image: "/speakers/dr-zaynab-benabdallah.jpg",
-      category: "Keynote Speaker",
-      moreInfo: [
-        "Dr. Zaynab Benabdallah is a researcher and professor at High Tech in Morocco, where she teaches across various areas of management. She holds a PhD in Economics from Mohammed V University in Rabat, a Master's degree in Diversity and Migration Management, and a Level 7 qualification in Strategic Management and Leadership.",
-        "Her research spans economics, management, healthcare, migration, labor markets, gender issues, and organizational development—with particular focus on contemporary economic and social challenges and the organizational impact of innovation and digital transformation.",
-        "Author and co-author of several scientific publications, she has participated in numerous international conferences and brings higher education teaching experience in sociology and migration-related subjects alongside research and management expertise."
-      ]
-    },
-    {
       name: "Rutherford Pascal",
       designation: "Founder & CEO",
       organization: "Glass Walls Leadership",

@@ -199,13 +199,6 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
-        name: "Dr. Zaynab Benabdallah",
-        designation: "Researcher & Professor",
-        university: "High Tech, Morocco",
-        image: "/speakers/dr-zaynab-benabdallah.jpg",
-        category: "Keynote Speaker"
-      },
-      {
         name: "Rutherford Pascal",
         designation: "Founder & CEO",
         university: "Glass Walls Leadership, USA",
