@@ -217,14 +217,14 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Researcher & Corporate Consultant",
         university: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria, Nigeria",
         image: "/speakers/dr-amos-ozemoya.jpg",
-        category: "Keynote Speaker"
+        category: "Plenary Speaker"
       },
       {
         name: "Dr. Maigari Haruna Bello",
         designation: "Academic Scholar & Researcher",
         university: "Federal College of Education Yola, Nigeria",
         image: "/speakers/dr-maigari-haruna-bello.jpg",
-        category: "Keynote Speaker"
+        category: "Plenary Speaker"
       },
       {
         name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
@@ -273,6 +273,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "(Adjunct) Dean, Postgraduate School",
         university: "Kwararafa University Wuakri, Nigeria",
         image: "/speakers/prof-sunday-ijuo-ukpata.jpg",
+        category: "Invited Speaker"
+      },
+      {
+        name: "Vivekanand Raikar",
+        designation: "Industry Practitioner and Independent Researcher",
+        university: "Austin, Texas, USA",
+        image: "/speakers/vivekanand-raikar.jpg",
         category: "Invited Speaker"
       },
       {

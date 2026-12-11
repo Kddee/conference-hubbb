@@ -314,7 +314,7 @@ const conferenceData = {
       organization: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria",
       country: "Nigeria 🇳🇬",
       image: "/speakers/dr-amos-ozemoya.jpg",
-      category: "Keynote Speaker"
+      category: "Plenary Speaker"
     },
     {
       name: "Dr. Maigari Haruna Bello",
@@ -322,7 +322,7 @@ const conferenceData = {
       organization: "Federal College of Education Yola",
       country: "Nigeria 🇳🇬",
       image: "/speakers/dr-maigari-haruna-bello.jpg",
-      category: "Keynote Speaker"
+      category: "Plenary Speaker"
     },
     {
       name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
@@ -378,6 +378,14 @@ const conferenceData = {
       organization: "Kwararafa University Wuakri",
       country: "Nigeria 🇳🇬",
       image: "/speakers/prof-sunday-ijuo-ukpata.jpg",
+      category: "Invited Speaker"
+    },
+    {
+      name: "Vivekanand Raikar",
+      designation: "Industry Practitioner and Independent Researcher",
+      organization: "",
+      country: "Austin, Texas, USA 🇺🇸",
+      image: "/speakers/vivekanand-raikar.jpg",
       category: "Invited Speaker"
     },
     {
