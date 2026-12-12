@@ -40,8 +40,11 @@ describe("Icpai2026 speakers and More Info popups", () => {
     const rowanHeading = screen.getByText("Rowan Elselmy");
     const milanHeading = screen.getByText("Mr. Milan Rana");
     const rutherfordHeading = screen.getByText("Rutherford Pascal");
+    const jazzerHeading = screen.getByText("JAZZER ARELLANO LOTO");
     const yoshidaHeading = screen.getByText("Dr. Yoshida Gonzales Ticona");
     const umeshHeading = screen.getByText("Mr. Umesh Motwani");
+    const venkataHeading = screen.getByText("Venkata Pruthvi Teja Pandugayala");
+    const krittaganHeading = screen.getByText("Krittagan Charlie Dhoppupa");
     expect(
       beyzaHeading.compareDocumentPosition(rowanHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
@@ -55,11 +58,19 @@ describe("Icpai2026 speakers and More Info popups", () => {
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
-      rutherfordHeading.compareDocumentPosition(yoshidaHeading) &
+      rutherfordHeading.compareDocumentPosition(jazzerHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      jazzerHeading.compareDocumentPosition(yoshidaHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
       yoshidaHeading.compareDocumentPosition(umeshHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      venkataHeading.compareDocumentPosition(krittaganHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
 
@@ -91,6 +102,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         snippets: [
           "Founder & CEO of Glass Walls Leadership",
           "Genzyme/Sanofi Corporation",
+        ],
+      },
+      {
+        name: "JAZZER ARELLANO LOTO",
+        snippets: [
+          "Torrijos Poblacion School of Arts and Trades (TPSAT)",
+          "Technical Education and Skills Development Authority (TESDA), Philippines",
+          "Physical AI, and humanoid robotics",
         ],
       },
       {
@@ -174,6 +193,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         ],
       },
       {
+        name: "Venkata Pruthvi Teja Pandugayala",
+        snippets: [
+          "Master's degree in Computing from Wichita State University",
+          "Senior Data Engineer at LatentView Analytics",
+          "Power BI, Snowflake, Matillion",
+        ],
+      },
+      {
         name: "Krittagan Charlie Dhoppupa",
         snippets: [
           "over 20 years of teaching experience across primary, vocational, and higher education levels",
@@ -242,5 +269,5 @@ describe("Icpai2026 speakers and More Info popups", () => {
     fireEvent.click(screen.getByTestId("speaker-popup-backdrop"));
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
     expect(screen.queryByTestId("speaker-popup-backdrop")).not.toBeInTheDocument();
-  }, 20000);
+  }, 30000);
 });

@@ -337,6 +337,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "JAZZER ARELLANO LOTO",
+      designation: "Instructor III",
+      organization: "Technical Education and Skills Development Authority | Torrijos Poblacion School of Arts and Trades",
+      country: "Philippines 🇵🇭",
+      image: "/speakers/jazzer-arellano-loto.png",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Jazzer Arellano Loto is an Instructor III at Torrijos Poblacion School of Arts and Trades (TPSAT) under the Technical Education and Skills Development Authority (TESDA), Philippines, actively involved in technical-vocational education and training (TVET), competency-based training, curriculum and instructional materials development, digital learning, educational research, and workforce development.",
+        "He has contributed to developing and implementing TVET training programmes that integrate digital learning platforms with practical, competency-based instructional approaches to strengthen training delivery and align vocational education with evolving industry needs.",
+        "Advocating future-ready education, he explores integrating research, innovation, Physical AI, and humanoid robotics into workforce skills development—emphasizing a balance between technological innovation and human development to empower educators and learners."
+      ]
+    },
+    {
       name: "Dr. Yoshida Gonzales Ticona",
       designation: "Full Professor & Academic Researcher",
       organization: "Valley Private University (Universidad Privada del Valle)",
@@ -475,6 +488,19 @@ const conferenceData = {
         "Prof. Alesa Durgaryan is a university lecturer, international speaker, and teacher educator in Armenia, lecturing at the European University of Armenia, serving as Academic Director at the Italian Business School in Armenia, and leading ASPIRE Training and Development as President. She holds a PhD in Pedagogical Sciences from Armenian State Pedagogical University named after Khachatur Abovyan and master's degrees in Psychology and Foreign Languages.",
         "Her teaching and training span EFL/ESL, English for specific purposes, and TOEFL/IELTS preparation, including lecturing at ELTA University in the Czech Republic and teacher training with EduArmenia, the British Council in Armenia, and ITTI Armenia.",
         "She has represented Armenia in international education projects, published scholarly articles on English language teaching and digital tools in teacher development, and completed continuing professional development in TESOL, TKT modules, business English, and CLIL."
+      ]
+    },
+    {
+      name: "Venkata Pruthvi Teja Pandugayala",
+      designation: "Senior Data Engineer",
+      organization: "LatentView Analytics",
+      country: "United States 🇺🇸",
+      image: "/speakers/venkata-pruthvi-teja-pandugayala.jpg",
+      category: "Invited Speaker",
+      moreInfo: [
+        "Venkata Pruthvi Teja Pandugayala is a Data Engineering professional holding a Master's degree in Computing from Wichita State University and currently serving as a Senior Data Engineer at LatentView Analytics.",
+        "With technical expertise spanning Power BI, Snowflake, Matillion, and data pipeline development, he builds near real-time data pipelines, optimizes data models, and collaborates with backend engineering teams to enhance data integration, processing efficiency, and analytical capabilities.",
+        "His work focuses on modern data engineering, cloud-based data platforms, business intelligence, and scalable data architecture to drive data-driven decision-making."
       ]
     },
     {

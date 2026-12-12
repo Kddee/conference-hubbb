@@ -213,6 +213,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
+        name: "JAZZER ARELLANO LOTO",
+        designation: "Instructor III",
+        university: "Technical Education and Skills Development Authority | Torrijos Poblacion School of Arts and Trades, Philippines",
+        image: "/speakers/jazzer-arellano-loto.png",
+        category: "Keynote Speaker"
+      },
+      {
         name: "Dr. Yoshida Gonzales Ticona",
         designation: "Full Professor & Academic Researcher",
         university: "Valley Private University (Universidad Privada del Valle), Bolivia",
@@ -287,6 +294,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Professor, European University of Armenia | Academic Director, Italian Business School in Armenia",
         university: "President, ASPIRE Training and Development, Armenia",
         image: "/speakers/alesa-durgaryan.jpg",
+        category: "Invited Speaker"
+      },
+      {
+        name: "Venkata Pruthvi Teja Pandugayala",
+        designation: "Senior Data Engineer",
+        university: "LatentView Analytics, United States",
+        image: "/speakers/venkata-pruthvi-teja-pandugayala.jpg",
         category: "Invited Speaker"
       },
       {
