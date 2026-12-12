@@ -337,6 +337,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Mr. Umesh Motwani",
+      designation: "Technology & Engineering Leader",
+      organization: "AI, Cloud Computing & Enterprise Architecture Expert",
+      country: "USA 🇺🇸",
+      image: "/speakers/mr-umesh-motwani.png",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Mr. Umesh Motwani is a technology and engineering leader with over 15 years of experience in software engineering, artificial intelligence, cloud computing, and enterprise architecture.",
+        "His expertise spans Generative AI, Agentic AI, distributed systems, and digital transformation, with a proven track record of designing and delivering mission-critical, scalable solutions for global enterprises across diverse industries.",
+        "An IEEE member holding multiple cloud and AI certifications, he actively engages in technical research, peer reviewing, hackathon judging, and mentoring emerging technology professionals to drive innovation, engineering excellence, and meaningful business impact."
+      ]
+    },
+    {
       name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
       designation: "Researcher & Corporate Consultant",
       organization: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria",
@@ -411,6 +424,19 @@ const conferenceData = {
         "Dr. Fouad Luxor is a business development strategist, management consultant, entrepreneur, and executive serving as Founder and CEO of ThinkTank Business Development Consultancy, Co-Founder and Managing Partner of Mindset Sports Development, and Chairperson of the SMEs Consultancy Committee within the Egyptian Chambers of Commerce.",
         "He holds a PhD in Marketing from Ain Shams University, a Master's degree in Marketing from the Arab Academy for Science, Technology and Maritime Transport, and executive education in innovation and strategy at Harvard, with experience across corporate strategy, financial modeling, business valuation, restructuring, investment readiness, and international sports development.",
         "His work bridges academic insight and executive practice by integrating emerging technologies, artificial intelligence, and data-driven methodologies to drive sustainable growth, operational excellence, financial efficiency, and corporate governance."
+      ]
+    },
+    {
+      name: "Abhijith Neil Abraham",
+      designation: "ML Inference Engineer and CEO",
+      organization: "Vitalops.ai",
+      country: "USA 🇺🇸",
+      image: "/speakers/abhijith-neil-abraham.jpg",
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Abhijith Neil Abraham is an AI researcher, Machine Learning Engineer, and entrepreneur with over six years of experience building advanced AI systems, large language models, intelligent automation, and scalable software. As CEO of Vitalops.ai, he leads AI engineering, enterprise automation, LLM inference optimization, and agentic AI—and previously contributed to LLM optimization at Blackbox AI (serving 10M+ users), achieving over 2× speed improvements using vLLM and SGLang on NVIDIA Blackwell GPUs while delivering five products in ten months across supply chain and finance.",
+        "His research and open-source contributions include BioSimCSE (ACL LOUHI Workshop) in biomedical NLP, TableQA (open-source NL-to-SQL project and publication), a co-authored chapter in Springer's Advanced Deep Learning for Engineers and Scientists (2021), and projects such as Openvibe, Datatune, Opendesk, Jako, and EasyEnergy spanning agentic coding, data transformation, and distributed ML.",
+        "Having held engineering and leadership roles at Gomi.ai, Aecmaster, Autonomio, and Saama, he specializes in Generative AI, LLMs, multi-agent systems, GPU computing, NLP, and distributed systems. Holding a B.Tech in Electrical and Electronics Engineering from the College of Engineering, Trivandrum, India, he has also mentored more than 5,000 individuals."
       ]
     },
     {

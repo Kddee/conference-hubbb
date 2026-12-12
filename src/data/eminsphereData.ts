@@ -213,6 +213,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
+        name: "Mr. Umesh Motwani",
+        designation: "Technology & Engineering Leader",
+        university: "AI, Cloud Computing & Enterprise Architecture Expert, USA",
+        image: "/speakers/mr-umesh-motwani.png",
+        category: "Keynote Speaker"
+      },
+      {
         name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
         designation: "Researcher & Corporate Consultant",
         university: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria, Nigeria",
@@ -252,6 +259,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Founder & CEO – ThinkTank Consultancy | Co-Founder & Managing Partner – Mindset Sports Development",
         university: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce, Egypt",
         image: "/speakers/dr-fouad-gamal-luxor.png",
+        category: "Plenary Speaker"
+      },
+      {
+        name: "Abhijith Neil Abraham",
+        designation: "ML Inference Engineer and CEO",
+        university: "Vitalops.ai, USA",
+        image: "/speakers/abhijith-neil-abraham.jpg",
         category: "Plenary Speaker"
       },
       {

@@ -40,6 +40,7 @@ describe("Icpai2026 speakers and More Info popups", () => {
     const rowanHeading = screen.getByText("Rowan Elselmy");
     const rutherfordHeading = screen.getByText("Rutherford Pascal");
     const yoshidaHeading = screen.getByText("Dr. Yoshida Gonzales Ticona");
+    const umeshHeading = screen.getByText("Mr. Umesh Motwani");
     expect(
       beyzaHeading.compareDocumentPosition(rowanHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
@@ -50,6 +51,10 @@ describe("Icpai2026 speakers and More Info popups", () => {
     ).toBeTruthy();
     expect(
       rutherfordHeading.compareDocumentPosition(yoshidaHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      yoshidaHeading.compareDocumentPosition(umeshHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
 
@@ -80,6 +85,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         snippets: [
           "Universidad Privada del Valle / UNIVALLE",
           "emerging economies and Latin America",
+        ],
+      },
+      {
+        name: "Mr. Umesh Motwani",
+        snippets: [
+          "over 15 years of experience in software engineering",
+          "Generative AI, Agentic AI, distributed systems",
+          "IEEE member holding multiple cloud and AI certifications",
         ],
       },
       {
@@ -122,6 +135,15 @@ describe("Icpai2026 speakers and More Info popups", () => {
         snippets: [
           "ThinkTank Business Development Consultancy",
           "Ain Shams University",
+        ],
+      },
+      {
+        name: "Abhijith Neil Abraham",
+        snippets: [
+          "CEO of Vitalops.ai",
+          "Blackbox AI",
+          "BioSimCSE",
+          "College of Engineering, Trivandrum",
         ],
       },
       {
