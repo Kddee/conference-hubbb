@@ -311,6 +311,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Mr. Milan Rana",
+      designation: "Software Architecture, Cloud Architecture, AIOps & Quantum Computing Expert",
+      organization: "",
+      country: "United States 🇺🇸",
+      image: "/speakers/mr-milan-rana.jpg",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Mr. Milan Rana is a technology professional focused on programming, database management, cloud technologies, and predictive analytics, passionate about exploring everyday opportunities through technology and developing practical solutions to emerging challenges.",
+        "His technical expertise spans programming languages including Python, R, Java, C, C++, Groovy, and Node.js, alongside database and data technologies such as MySQL, Redis, and Hadoop.",
+        "He also possesses knowledge of leading cloud and virtualization platforms—including Amazon Web Services (AWS), Microsoft Azure, and VMware—with key interests in predictive analytics, software development, cloud computing, and data-driven technological innovation."
+      ]
+    },
+    {
       name: "Rutherford Pascal",
       designation: "Founder & CEO",
       organization: "Glass Walls Leadership",

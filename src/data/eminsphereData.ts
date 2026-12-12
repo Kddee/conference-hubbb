@@ -199,6 +199,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
+        name: "Mr. Milan Rana",
+        designation: "Software Architecture, Cloud Architecture, AIOps & Quantum Computing Expert",
+        university: "United States",
+        image: "/speakers/mr-milan-rana.jpg",
+        category: "Keynote Speaker"
+      },
+      {
         name: "Rutherford Pascal",
         designation: "Founder & CEO",
         university: "Glass Walls Leadership, USA",

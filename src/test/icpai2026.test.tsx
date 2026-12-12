@@ -38,6 +38,7 @@ describe("Icpai2026 speakers and More Info popups", () => {
 
     const beyzaHeading = screen.getByText("Assoc. Prof. Dr. Dr. Beyza Karadede Ünal");
     const rowanHeading = screen.getByText("Rowan Elselmy");
+    const milanHeading = screen.getByText("Mr. Milan Rana");
     const rutherfordHeading = screen.getByText("Rutherford Pascal");
     const yoshidaHeading = screen.getByText("Dr. Yoshida Gonzales Ticona");
     const umeshHeading = screen.getByText("Mr. Umesh Motwani");
@@ -46,7 +47,11 @@ describe("Icpai2026 speakers and More Info popups", () => {
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
-      rowanHeading.compareDocumentPosition(rutherfordHeading) &
+      rowanHeading.compareDocumentPosition(milanHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      milanHeading.compareDocumentPosition(rutherfordHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
@@ -71,6 +76,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         snippets: [
           "architect, computational designer, researcher, and Assistant Professor at De Montfort University Dubai",
           "TEDx speaker and published researcher",
+        ],
+      },
+      {
+        name: "Mr. Milan Rana",
+        snippets: [
+          "Python, R, Java, C, C++, Groovy, and Node.js",
+          "MySQL, Redis, and Hadoop",
+          "Amazon Web Services (AWS), Microsoft Azure, and VMware",
         ],
       },
       {
