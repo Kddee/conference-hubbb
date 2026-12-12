@@ -262,6 +262,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Plenary Speaker"
       },
       {
+        name: "Rahul Amte",
+        designation: "Cloud Architect",
+        university: "United States of America",
+        image: "/speakers/rahul-amte.jpg",
+        category: "Plenary Speaker"
+      },
+      {
         name: "Shamsa Abdullah Rashid Al Sharji, MSc",
         designation: "Directorate General of Khoula Hospital",
         university: "Ministry of Health, Muscat, Sultanate of Oman",

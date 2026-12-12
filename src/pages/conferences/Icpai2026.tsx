@@ -427,6 +427,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Rahul Amte",
+      designation: "Cloud Architect",
+      organization: "",
+      country: "United States of America 🇺🇸",
+      image: "/speakers/rahul-amte.jpg",
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Rahul Amte is a Cloud Architect at Nivid Infotech Inc., USA, holding a Master's degree in Information Systems Technologies from Wilmington University, USA, with over 13 years of experience across Cloud Computing, Cloud Architecture, Platform Engineering, DevOps, Cloud Security, and Site Reliability Engineering (SRE).",
+        "He has contributed to technology initiatives across healthcare, insurance, aviation, and government sectors—specializing in enterprise cloud transformation, infrastructure modernization, intelligent automation, and secure, scalable, resilient cloud-native solutions—with research interests spanning Artificial Intelligence, Multi-Cloud Architectures, DevSecOps, Serverless Computing, Cloud Automation, and Observability.",
+        "Active in the academic and research community through scholarly publications, peer reviewing, keynote presentations, and international conferences, he focuses on integrating AI with cloud infrastructure and bridging academic research with practical industry applications."
+      ]
+    },
+    {
       name: "Shamsa Abdullah Rashid Al Sharji, MSc",
       designation: "Directorate General of Khoula Hospital",
       organization: "Ministry of Health, Muscat, Sultanate of Oman",

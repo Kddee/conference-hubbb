@@ -45,6 +45,8 @@ describe("Icpai2026 speakers and More Info popups", () => {
     const umeshHeading = screen.getByText("Mr. Umesh Motwani");
     const venkataHeading = screen.getByText("Venkata Pruthvi Teja Pandugayala");
     const krittaganHeading = screen.getByText("Krittagan Charlie Dhoppupa");
+    const rahulHeading = screen.getByText("Rahul Amte");
+    const shamsaHeading = screen.getByText("Shamsa Abdullah Rashid Al Sharji, MSc");
     expect(
       beyzaHeading.compareDocumentPosition(rowanHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
@@ -71,6 +73,10 @@ describe("Icpai2026 speakers and More Info popups", () => {
     ).toBeTruthy();
     expect(
       venkataHeading.compareDocumentPosition(krittaganHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      rahulHeading.compareDocumentPosition(shamsaHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
 
@@ -153,6 +159,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         snippets: [
           "University College TATI (UC TATI), Malaysia",
           "deep learning-based cardiac arrhythmia detection",
+        ],
+      },
+      {
+        name: "Rahul Amte",
+        snippets: [
+          "Cloud Architect at Nivid Infotech Inc., USA",
+          "Wilmington University, USA",
+          "Multi-Cloud Architectures, DevSecOps, Serverless Computing",
         ],
       },
       {
