@@ -234,6 +234,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
+        name: "Dr Vincenzo De Masi",
+        designation: "Associate Professor",
+        university: "Guangdong University of Foreign Studies, Guangzhou, China",
+        image: "/speakers/dr-vincenzo-de-masi.jpg",
+        category: "Keynote Speaker"
+      },
+      {
         name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
         designation: "Researcher & Corporate Consultant",
         university: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria, Nigeria",
@@ -290,6 +297,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Plenary Speaker"
       },
       {
+        name: "Elizaveta Panfilova",
+        designation: "Research Fellow",
+        university: "Federal Scientific Center of Psychological and Interdisciplinary Research, Moscow, Russia",
+        image: "/speakers/elizaveta-panfilova.jpg",
+        category: "Plenary Speaker"
+      },
+      {
         name: "Prof. Daisy Mae R. Bongtiwon",
         designation: "Professor",
         university: "Eulogio Amang Rodriguez Institute of Science & Technology, Philippines",
@@ -336,6 +350,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "GCC Director",
         university: "Biotechnology Business Institute Cambridge (BBIC), Dubai, UAE",
         image: "/speakers/dr-allama-elmehdi.jpg",
+        category: "Invited Speaker"
+      },
+      {
+        name: "Dr. (Cand) Diyan Parwatiningtyas",
+        designation: "Lecturer, Department of Physics",
+        university: "Indonesia Defense University, Indonesia",
+        image: "/speakers/dr-diyan-parwatiningtyas.jpg",
         category: "Invited Speaker"
       }
     ],

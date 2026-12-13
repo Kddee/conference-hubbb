@@ -134,6 +134,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         ],
       },
       {
+        name: "Dr Vincenzo De Masi",
+        snippets: [
+          "Guangdong University of Foreign Studies in Guangzhou, China",
+          "University of Lugano, Switzerland",
+          "Symbiotic Metaverse",
+        ],
+      },
+      {
         name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
         snippets: [
           "Accounting and Finance researcher, business strategist, management consultant, and PhD researcher at Ahmadu Bello University, Nigeria",
@@ -193,6 +201,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         ],
       },
       {
+        name: "Elizaveta Panfilova",
+        snippets: [
+          "Russian National Research Medical University",
+          "Federal Scientific Center of Psychological and Interdisciplinary Research in Moscow",
+          "psychophysiological and cognitive features of elite athletes",
+        ],
+      },
+      {
         name: "Prof. Daisy Mae R. Bongtiwon",
         snippets: [
           "Associate Professor II at the Eulogio",
@@ -243,6 +259,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
           "UNU-CRIS",
         ],
       },
+      {
+        name: "Dr. (Cand) Diyan Parwatiningtyas",
+        snippets: [
+          "Indonesia Defense University, Bogor, Indonesia",
+          "applied geophysics",
+          "water desalination systems",
+        ],
+      },
     ];
 
     for (const { name, snippets } of speakerExpectations) {
@@ -283,5 +307,5 @@ describe("Icpai2026 speakers and More Info popups", () => {
     fireEvent.click(screen.getByTestId("speaker-popup-backdrop"));
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
     expect(screen.queryByTestId("speaker-popup-backdrop")).not.toBeInTheDocument();
-  }, 30000);
+  }, 45000);
 });

@@ -376,6 +376,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Dr Vincenzo De Masi",
+      designation: "Associate Professor",
+      organization: "Guangdong University of Foreign Studies",
+      country: "Guangzhou, China 🇨🇳",
+      image: "/speakers/dr-vincenzo-de-masi.jpg",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Dr Vincenzo De Masi is Associate Professor of Journalism and Communication at Guangdong University of Foreign Studies in Guangzhou, China, holding a PhD in Communication Sciences from the University of Lugano, Switzerland, where his doctoral work examined animation production and distribution in China.",
+        "His research investigates generative artificial intelligence in audiovisual production—including synthetic media, creative authorship, and the relationship between human agency and automated systems—alongside virtual environments and metaverse applications in cultural heritage preservation and communication.",
+        "Editor of Architectures, Governance, and Operational Realities in the Symbiotic Metaverse (IGI Global) and widely published on Chinese creative industries and digital media, he trained in cinematography and sound recording in Milan and directs the Italian Film Summer School in Veneto."
+      ]
+    },
+    {
       name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
       designation: "Researcher & Corporate Consultant",
       organization: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria",
@@ -479,6 +492,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Elizaveta Panfilova",
+      designation: "Research Fellow",
+      organization: "Federal Scientific Center of Psychological and Interdisciplinary Research, Moscow",
+      country: "Russia 🇷🇺",
+      image: "/speakers/elizaveta-panfilova.jpg",
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Elizaveta Panfilova obtained her degree in medical biophysics from the Russian National Research Medical University, researching localization methods for travelling EEG waves, and served as a Research Assistant (2022–2023) at the Institute of Higher Nervous Activity and Neurophysiology investigating high anxiety and performance, gaze behaviour, and physiological markers in obsessive-compulsive disorder (OCD).",
+        "As a Research Fellow at the Federal Scientific Center of Psychological and Interdisciplinary Research in Moscow, she works on sports science projects while completing her PhD thesis at Moscow State University on the psychophysiological and cognitive features of elite athletes, including psychomotor reactions, visual behaviour, and mental skills.",
+        "Throughout her research career, she has focused on applying innovative technologies—including biomedical signal acquisition and analysis, virtual reality environments, tracking systems and sensors, eye-tracking, and machine learning—to scientific investigation."
+      ]
+    },
+    {
       name: "Prof. Daisy Mae R. Bongtiwon",
       designation: "Professor",
       organization: "Eulogio Amang Rodriguez Institute of Science & Technology",
@@ -565,6 +591,19 @@ const conferenceData = {
         "Dr. Allama ELMEHDI is a Global Health Investment & Innovation Strategist and GCC Director at the Biotechnology Business Institute Cambridge (BBIC), advancing biotechnology, healthcare innovation, executive education, and strategic partnerships across the Gulf region.",
         "She is a Visiting Research Fellow and Expert at UNU-CRIS focusing on nature, climate, health, and health-system resilience, as well as a Fellow at the Center for Global Health Security & Diplomacy (CGHSD).",
         "With a medical background, an MBA in Biotechnology and International Business Administration, and postgraduate training in health economics and financing, her expertise spans healthcare robotics compliance, digital health, pharmaceutical market access, health diplomacy, and building resilient health systems across conflict zones, emerging markets, Africa, and the GCC."
+      ]
+    },
+    {
+      name: "Dr. (Cand) Diyan Parwatiningtyas",
+      designation: "Lecturer, Department of Physics",
+      organization: "Indonesia Defense University",
+      country: "Indonesia 🇮🇩",
+      image: "/speakers/dr-diyan-parwatiningtyas.jpg",
+      category: "Invited Speaker",
+      moreInfo: [
+        "Diyan Parwatiningtyas earned her bachelor's degree in Physics from Padjadjaran University (2001) and master's degree in Engineering Physics from Bandung Institute of Technology (2007), and is currently pursuing her Ph.D. in Physics (Geophysics) at Universitas Brawijaya Malang while serving as a Lecturer in the Department of Physics at Indonesia Defense University, Bogor, Indonesia.",
+        "Her applied geophysics research investigates structural geology across plate-tectonics sequences alongside developing numerical models for fault movement, identifying slip planes in landslide-prone areas, and characterizing subsurface aquifers and mineral deposits.",
+        "She has further extended her research into manufacturing—developing water desalination systems utilizing mineral rock formulations—as well as renewable energy and waste recycling technologies."
       ]
     }
   ],
