@@ -311,16 +311,16 @@ const conferenceData = {
       ]
     },
     {
-      name: "Mr. Milan Rana",
-      designation: "Software Architecture, Cloud Architecture, AIOps & Quantum Computing Expert",
-      organization: "",
-      country: "United States 🇺🇸",
-      image: "/speakers/mr-milan-rana.jpg",
+      name: "Dr Vincenzo De Masi",
+      designation: "Associate Professor",
+      organization: "Guangdong University of Foreign Studies",
+      country: "Guangzhou, China 🇨🇳",
+      image: "/speakers/dr-vincenzo-de-masi.jpg",
       category: "Keynote Speaker",
       moreInfo: [
-        "Mr. Milan Rana is a technology professional focused on programming, database management, cloud technologies, and predictive analytics, passionate about exploring everyday opportunities through technology and developing practical solutions to emerging challenges.",
-        "His technical expertise spans programming languages including Python, R, Java, C, C++, Groovy, and Node.js, alongside database and data technologies such as MySQL, Redis, and Hadoop.",
-        "He also possesses knowledge of leading cloud and virtualization platforms—including Amazon Web Services (AWS), Microsoft Azure, and VMware—with key interests in predictive analytics, software development, cloud computing, and data-driven technological innovation."
+        "Dr Vincenzo De Masi is Associate Professor of Journalism and Communication at Guangdong University of Foreign Studies in Guangzhou, China, holding a PhD in Communication Sciences from the University of Lugano, Switzerland, where his doctoral work examined animation production and distribution in China.",
+        "His research investigates generative artificial intelligence in audiovisual production—including synthetic media, creative authorship, and the relationship between human agency and automated systems—alongside virtual environments and metaverse applications in cultural heritage preservation and communication.",
+        "Editor of Architectures, Governance, and Operational Realities in the Symbiotic Metaverse (IGI Global) and widely published on Chinese creative industries and digital media, he trained in cinematography and sound recording in Milan and directs the Italian Film Summer School in Veneto."
       ]
     },
     {
@@ -363,6 +363,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Mr. Milan Rana",
+      designation: "Software Architecture, Cloud Architecture, AIOps & Quantum Computing Expert",
+      organization: "",
+      country: "United States 🇺🇸",
+      image: "/speakers/mr-milan-rana.jpg",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Mr. Milan Rana is a technology professional focused on programming, database management, cloud technologies, and predictive analytics, passionate about exploring everyday opportunities through technology and developing practical solutions to emerging challenges.",
+        "His technical expertise spans programming languages including Python, R, Java, C, C++, Groovy, and Node.js, alongside database and data technologies such as MySQL, Redis, and Hadoop.",
+        "He also possesses knowledge of leading cloud and virtualization platforms—including Amazon Web Services (AWS), Microsoft Azure, and VMware—with key interests in predictive analytics, software development, cloud computing, and data-driven technological innovation."
+      ]
+    },
+    {
       name: "Mr. Umesh Motwani",
       designation: "Technology & Engineering Leader",
       organization: "AI, Cloud Computing & Enterprise Architecture Expert",
@@ -373,19 +386,6 @@ const conferenceData = {
         "Mr. Umesh Motwani is a technology and engineering leader with over 15 years of experience in software engineering, artificial intelligence, cloud computing, and enterprise architecture.",
         "His expertise spans Generative AI, Agentic AI, distributed systems, and digital transformation, with a proven track record of designing and delivering mission-critical, scalable solutions for global enterprises across diverse industries.",
         "An IEEE member holding multiple cloud and AI certifications, he actively engages in technical research, peer reviewing, hackathon judging, and mentoring emerging technology professionals to drive innovation, engineering excellence, and meaningful business impact."
-      ]
-    },
-    {
-      name: "Dr Vincenzo De Masi",
-      designation: "Associate Professor",
-      organization: "Guangdong University of Foreign Studies",
-      country: "Guangzhou, China 🇨🇳",
-      image: "/speakers/dr-vincenzo-de-masi.jpg",
-      category: "Keynote Speaker",
-      moreInfo: [
-        "Dr Vincenzo De Masi is Associate Professor of Journalism and Communication at Guangdong University of Foreign Studies in Guangzhou, China, holding a PhD in Communication Sciences from the University of Lugano, Switzerland, where his doctoral work examined animation production and distribution in China.",
-        "His research investigates generative artificial intelligence in audiovisual production—including synthetic media, creative authorship, and the relationship between human agency and automated systems—alongside virtual environments and metaverse applications in cultural heritage preservation and communication.",
-        "Editor of Architectures, Governance, and Operational Realities in the Symbiotic Metaverse (IGI Global) and widely published on Chinese creative industries and digital media, he trained in cinematography and sound recording in Milan and directs the Italian Film Summer School in Veneto."
       ]
     },
     {

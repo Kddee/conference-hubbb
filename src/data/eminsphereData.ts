@@ -199,10 +199,10 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
-        name: "Mr. Milan Rana",
-        designation: "Software Architecture, Cloud Architecture, AIOps & Quantum Computing Expert",
-        university: "United States",
-        image: "/speakers/mr-milan-rana.jpg",
+        name: "Dr Vincenzo De Masi",
+        designation: "Associate Professor",
+        university: "Guangdong University of Foreign Studies, Guangzhou, China",
+        image: "/speakers/dr-vincenzo-de-masi.jpg",
         category: "Keynote Speaker"
       },
       {
@@ -227,17 +227,17 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
+        name: "Mr. Milan Rana",
+        designation: "Software Architecture, Cloud Architecture, AIOps & Quantum Computing Expert",
+        university: "United States",
+        image: "/speakers/mr-milan-rana.jpg",
+        category: "Keynote Speaker"
+      },
+      {
         name: "Mr. Umesh Motwani",
         designation: "Technology & Engineering Leader",
         university: "AI, Cloud Computing & Enterprise Architecture Expert, USA",
         image: "/speakers/mr-umesh-motwani.png",
-        category: "Keynote Speaker"
-      },
-      {
-        name: "Dr Vincenzo De Masi",
-        designation: "Associate Professor",
-        university: "Guangdong University of Foreign Studies, Guangzhou, China",
-        image: "/speakers/dr-vincenzo-de-masi.jpg",
         category: "Keynote Speaker"
       },
       {

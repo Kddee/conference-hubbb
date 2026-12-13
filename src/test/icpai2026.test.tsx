@@ -38,6 +38,7 @@ describe("Icpai2026 speakers and More Info popups", () => {
 
     const beyzaHeading = screen.getByText("Assoc. Prof. Dr. Dr. Beyza Karadede Ünal");
     const rowanHeading = screen.getByText("Rowan Elselmy");
+    const vincenzoHeading = screen.getByText("Dr Vincenzo De Masi");
     const milanHeading = screen.getByText("Mr. Milan Rana");
     const rutherfordHeading = screen.getByText("Rutherford Pascal");
     const jazzerHeading = screen.getByText("JAZZER ARELLANO LOTO");
@@ -52,11 +53,11 @@ describe("Icpai2026 speakers and More Info popups", () => {
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
-      rowanHeading.compareDocumentPosition(milanHeading) &
+      rowanHeading.compareDocumentPosition(vincenzoHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
-      milanHeading.compareDocumentPosition(rutherfordHeading) &
+      vincenzoHeading.compareDocumentPosition(rutherfordHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
@@ -68,7 +69,11 @@ describe("Icpai2026 speakers and More Info popups", () => {
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
-      yoshidaHeading.compareDocumentPosition(umeshHeading) &
+      yoshidaHeading.compareDocumentPosition(milanHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      milanHeading.compareDocumentPosition(umeshHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
@@ -96,11 +101,11 @@ describe("Icpai2026 speakers and More Info popups", () => {
         ],
       },
       {
-        name: "Mr. Milan Rana",
+        name: "Dr Vincenzo De Masi",
         snippets: [
-          "Python, R, Java, C, C++, Groovy, and Node.js",
-          "MySQL, Redis, and Hadoop",
-          "Amazon Web Services (AWS), Microsoft Azure, and VMware",
+          "Guangdong University of Foreign Studies in Guangzhou, China",
+          "University of Lugano, Switzerland",
+          "Symbiotic Metaverse",
         ],
       },
       {
@@ -126,19 +131,19 @@ describe("Icpai2026 speakers and More Info popups", () => {
         ],
       },
       {
+        name: "Mr. Milan Rana",
+        snippets: [
+          "Python, R, Java, C, C++, Groovy, and Node.js",
+          "MySQL, Redis, and Hadoop",
+          "Amazon Web Services (AWS), Microsoft Azure, and VMware",
+        ],
+      },
+      {
         name: "Mr. Umesh Motwani",
         snippets: [
           "over 15 years of experience in software engineering",
           "Generative AI, Agentic AI, distributed systems",
           "IEEE member holding multiple cloud and AI certifications",
-        ],
-      },
-      {
-        name: "Dr Vincenzo De Masi",
-        snippets: [
-          "Guangdong University of Foreign Studies in Guangzhou, China",
-          "University of Lugano, Switzerland",
-          "Symbiotic Metaverse",
         ],
       },
       {
