@@ -241,6 +241,20 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
+        name: "Dr. Mariam Ahmed Abu Alim",
+        designation: "Associate Professor of Kinesiology and Sports Biomechanics",
+        university: "Yarmouk University, Jordan",
+        image: "/speakers/dr-mariam-ahmed-abu-alim.jpg",
+        category: "Keynote Speaker"
+      },
+      {
+        name: "Prof. Dr. Aftab Yusuf Raj",
+        designation: "Senior Consultant, Pediatrics & Neonatology",
+        university: "Dhaka, Bangladesh",
+        image: "/speakers/prof-dr-aftab-yusuf-raj.png",
+        category: "Keynote Speaker"
+      },
+      {
         name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
         designation: "Researcher & Corporate Consultant",
         university: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria, Nigeria",
@@ -304,6 +318,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Plenary Speaker"
       },
       {
+        name: "Ganesh Harke",
+        designation: "AI Governance Expert, Financial Engineering, Financial Technology, Scalable & Distributed Systems",
+        university: "USA",
+        image: "/speakers/ganesh-harke.png",
+        category: "Plenary Speaker"
+      },
+      {
         name: "Prof. Daisy Mae R. Bongtiwon",
         designation: "Professor",
         university: "Eulogio Amang Rodriguez Institute of Science & Technology, Philippines",
@@ -357,6 +378,20 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Lecturer, Department of Physics",
         university: "Indonesia Defense University, Indonesia",
         image: "/speakers/dr-diyan-parwatiningtyas.jpg",
+        category: "Invited Speaker"
+      },
+      {
+        name: "Sulaiman Kafeero",
+        designation: "Chief Executive Officer & Monitoring, Evaluation and Learning (MEL) Specialist",
+        university: "Muslim Centre for Justice and Law (MCJL), Uganda",
+        image: "/speakers/sulaiman-kafeero.png",
+        category: "Invited Speaker"
+      },
+      {
+        name: "Praneetha Kotla",
+        designation: "Lead RPA Developer & Solutions Architect",
+        university: "IEEE Senior Member | IEEE Charlotte Section Vice Chair, United States of America",
+        image: "/speakers/praneetha-kotla.jpg",
         category: "Invited Speaker"
       }
     ],

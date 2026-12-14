@@ -389,6 +389,31 @@ const conferenceData = {
       ]
     },
     {
+      name: "Dr. Mariam Ahmed Abu Alim",
+      designation: "Associate Professor of Kinesiology and Sports Biomechanics",
+      organization: "Yarmouk University",
+      country: "Jordan 🇯🇴",
+      image: "/speakers/dr-mariam-ahmed-abu-alim.jpg",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Dr. Mariam Ahmed Abu Alim is an Associate Professor of Kinesiology and Sports Biomechanics at Yarmouk University, Jordan, holding a Ph.D. in Biomechanics and Sport Science from Auburn University, USA, with expertise spanning human movement science, biomechanics, motor learning, perceptual-cognitive performance, and AI in sport science.",
+        "Vice President of the Arab Society for Biomechanics and Motor Behavior and former Assistant Dean for Quality Assurance and E-Learning, she has published research in international peer-reviewed journals and received multiple academic and research excellence awards.",
+        "Her current research bridges human movement science with artificial intelligence, exploring how biomechanical principles and motor learning mechanisms can inform humanoid robotics, embodied intelligence, and adaptive human–machine interaction."
+      ]
+    },
+    {
+      name: "Prof. Dr. Aftab Yusuf Raj",
+      designation: "Senior Consultant, Pediatrics & Neonatology",
+      organization: "",
+      country: "Dhaka, Bangladesh 🇧🇩",
+      image: "/speakers/prof-dr-aftab-yusuf-raj.png",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Prof. Dr. Aftab Yusuf Raj graduated from Sher-E-Bangla Medical College and trained in Pediatrics & Neonatology, serving across medical colleges and hospitals including several years as Associate Professor of Pediatrics and Neonatology.",
+        "He completed specialized training in his field at the All India Institute of Medical Sciences (AIIMS), Calgary Medical University (Neonatology), and Alberta Children's Hospital, Canada, and has served as a Consultant at United Hospital in Dhaka, Bangladesh."
+      ]
+    },
+    {
       name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
       designation: "Researcher & Corporate Consultant",
       organization: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria",
@@ -505,6 +530,18 @@ const conferenceData = {
       ]
     },
     {
+      name: "Ganesh Harke",
+      designation: "AI Governance Expert, Financial Engineering, Financial Technology, Scalable & Distributed Systems",
+      organization: "",
+      country: "USA 🇺🇸",
+      image: "/speakers/ganesh-harke.png",
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Ganesh Harke is a technology executive with over 18 years of experience driving transformation across financial services and technology through AI, scalable distributed systems, and innovation.",
+        "An IEEE Senior Member holding a Master of Science degree in Financial Engineering, his expertise spans AI governance, financial engineering, financial services technology, and scalable systems—bringing a strong perspective on responsible innovation across complex, large-scale enterprise systems."
+      ]
+    },
+    {
       name: "Prof. Daisy Mae R. Bongtiwon",
       designation: "Professor",
       organization: "Eulogio Amang Rodriguez Institute of Science & Technology",
@@ -604,6 +641,31 @@ const conferenceData = {
         "Diyan Parwatiningtyas earned her bachelor's degree in Physics from Padjadjaran University (2001) and master's degree in Engineering Physics from Bandung Institute of Technology (2007), and is currently pursuing her Ph.D. in Physics (Geophysics) at Universitas Brawijaya Malang while serving as a Lecturer in the Department of Physics at Indonesia Defense University, Bogor, Indonesia.",
         "Her applied geophysics research investigates structural geology across plate-tectonics sequences alongside developing numerical models for fault movement, identifying slip planes in landslide-prone areas, and characterizing subsurface aquifers and mineral deposits.",
         "She has further extended her research into manufacturing—developing water desalination systems utilizing mineral rock formulations—as well as renewable energy and waste recycling technologies."
+      ]
+    },
+    {
+      name: "Sulaiman Kafeero",
+      designation: "Chief Executive Officer & Monitoring, Evaluation and Learning (MEL) Specialist",
+      organization: "Muslim Centre for Justice and Law (MCJL)",
+      country: "Uganda 🇺🇬",
+      image: "/speakers/sulaiman-kafeero.png",
+      category: "Invited Speaker",
+      moreInfo: [
+        "Sulaiman Kafeero is a Ugandan Monitoring, Evaluation and Learning (MEL) specialist, action researcher, author of 12 books on research and evaluation, and Chief Executive Officer of the Muslim Centre for Justice and Law (MCJL) with over 20 years of social development experience across civil society, public institutions, and international partners.",
+        "His expertise spans programme design, results-based management, outcome harvesting, data analysis, participatory learning, and knowledge management—advancing access to justice, disability inclusion, religious minority rights, youth development, peacebuilding, and preventing violent extremism.",
+        "From 2023 to 2025 he chaired the Uganda Knowledge Management, Monitoring, Evaluation and Learning Technical Working Group of the Joint Initiative for Strategic Religious Action, and since 2016 has mentored 14 learners in partnership with Jönköping University (Sweden) and the Mwanza Cotton Project (Tanzania)."
+      ]
+    },
+    {
+      name: "Praneetha Kotla",
+      designation: "Lead RPA Developer & Solutions Architect",
+      organization: "IEEE Senior Member | IEEE Charlotte Section Vice Chair",
+      country: "United States of America 🇺🇸",
+      image: "/speakers/praneetha-kotla.jpg",
+      category: "Invited Speaker",
+      moreInfo: [
+        "Praneetha Kotla is a Lead RPA Developer and Solutions Architect with over 12 years of IT experience specializing in intelligent automation, artificial intelligence, enterprise digital transformation, robotic process automation, generative AI, intelligent document processing, and cloud automation architecture.",
+        "Leading cross-functional teams to drive operational efficiency, modernization, and cost optimization, she also contributes actively through IEEE (Senior Member & Charlotte Section Vice Chair), Carolina Women in Tech, and Women In Product—championing responsible AI adoption, mentorship, and diversity in technology."
       ]
     }
   ],

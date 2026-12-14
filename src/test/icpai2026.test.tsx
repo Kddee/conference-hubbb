@@ -85,6 +85,13 @@ describe("Icpai2026 speakers and More Info popups", () => {
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
 
+    const plenarySection = document.getElementById("plenary-speakers");
+    const invitedSection = document.getElementById("invited-speakers");
+    expect(plenarySection).not.toBeNull();
+    expect(invitedSection).not.toBeNull();
+    expect(within(plenarySection as HTMLElement).queryByText("Praneetha Kotla")).not.toBeInTheDocument();
+    expect(within(invitedSection as HTMLElement).getByText("Praneetha Kotla")).toBeInTheDocument();
+
     const speakerExpectations = [
       {
         name: "Assoc. Prof. Dr. Dr. Beyza Karadede Ünal",
@@ -144,6 +151,22 @@ describe("Icpai2026 speakers and More Info popups", () => {
           "over 15 years of experience in software engineering",
           "Generative AI, Agentic AI, distributed systems",
           "IEEE member holding multiple cloud and AI certifications",
+        ],
+      },
+      {
+        name: "Dr. Mariam Ahmed Abu Alim",
+        snippets: [
+          "Yarmouk University, Jordan",
+          "Auburn University, USA",
+          "humanoid robotics, embodied intelligence",
+        ],
+      },
+      {
+        name: "Prof. Dr. Aftab Yusuf Raj",
+        snippets: [
+          "Sher-E-Bangla Medical College",
+          "Alberta Children's Hospital, Canada",
+          "United Hospital in Dhaka, Bangladesh",
         ],
       },
       {
@@ -214,6 +237,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         ],
       },
       {
+        name: "Ganesh Harke",
+        snippets: [
+          "over 18 years of experience",
+          "IEEE Senior Member holding a Master of Science degree in Financial Engineering",
+          "AI governance",
+        ],
+      },
+      {
         name: "Prof. Daisy Mae R. Bongtiwon",
         snippets: [
           "Associate Professor II at the Eulogio",
@@ -272,6 +303,22 @@ describe("Icpai2026 speakers and More Info popups", () => {
           "water desalination systems",
         ],
       },
+      {
+        name: "Sulaiman Kafeero",
+        snippets: [
+          "Muslim Centre for Justice and Law (MCJL)",
+          "12 books on research and evaluation",
+          "Jönköping University (Sweden)",
+        ],
+      },
+      {
+        name: "Praneetha Kotla",
+        snippets: [
+          "Lead RPA Developer and Solutions Architect",
+          "Charlotte Section Vice Chair",
+          "Carolina Women in Tech",
+        ],
+      },
     ];
 
     for (const { name, snippets } of speakerExpectations) {
@@ -312,5 +359,5 @@ describe("Icpai2026 speakers and More Info popups", () => {
     fireEvent.click(screen.getByTestId("speaker-popup-backdrop"));
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
     expect(screen.queryByTestId("speaker-popup-backdrop")).not.toBeInTheDocument();
-  }, 45000);
+  }, 60000);
 });
