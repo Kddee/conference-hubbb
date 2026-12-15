@@ -491,6 +491,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Kishore Bandela",
+      designation: "Civil & Construction Engineer",
+      organization: "Western New England University",
+      country: "United States of America 🇺🇸",
+      image: "/speakers/kishore-bandela.jpg",
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Kishore Bandela (Western New England University) is a civil and construction engineer with 5+ years of onsite field and office experience across oil & gas, underground reservoir, commercial, and residential building projects with national and international firms. He holds a master's degree in construction management, a bachelor's degree in construction/civil engineering, and a diploma in civil engineering.",
+        "Specializing in pre- and post-construction works, bridge maintenance, traffic safety, construction inspection, and contract compliance for state and federal infrastructure projects, he ensures structural integrity, material compliance, quality estimating aligned with MassDOT standards, and contract adherence for large-scale bridge maintenance.",
+        "Proficient in advanced project management systems such as RMS-360, he recommends repair strategies based on field conditions and drives timely, efficient delivery of infrastructure projects to enhance public safety and transportation reliability."
+      ]
+    },
+    {
       name: "Dr. Fouad Gamal Luxor",
       designation: "Founder & CEO – ThinkTank Consultancy | Co-Founder & Managing Partner – Mindset Sports Development",
       organization: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce",

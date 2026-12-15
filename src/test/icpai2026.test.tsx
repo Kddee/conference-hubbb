@@ -48,6 +48,8 @@ describe("Icpai2026 speakers and More Info popups", () => {
     const krittaganHeading = screen.getByText("Krittagan Charlie Dhoppupa");
     const rahulHeading = screen.getByText("Rahul Amte");
     const shamsaHeading = screen.getByText("Shamsa Abdullah Rashid Al Sharji, MSc");
+    const kishoreHeading = screen.getByText("Kishore Bandela");
+    const fouadHeading = screen.getByText("Dr. Fouad Gamal Luxor");
     expect(
       beyzaHeading.compareDocumentPosition(rowanHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
@@ -84,11 +86,20 @@ describe("Icpai2026 speakers and More Info popups", () => {
       rahulHeading.compareDocumentPosition(shamsaHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
+    expect(
+      shamsaHeading.compareDocumentPosition(kishoreHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      kishoreHeading.compareDocumentPosition(fouadHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
 
     const plenarySection = document.getElementById("plenary-speakers");
     const invitedSection = document.getElementById("invited-speakers");
     expect(plenarySection).not.toBeNull();
     expect(invitedSection).not.toBeNull();
+    expect(within(plenarySection as HTMLElement).getByText("Kishore Bandela")).toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).queryByText("Praneetha Kotla")).not.toBeInTheDocument();
     expect(within(invitedSection as HTMLElement).getByText("Praneetha Kotla")).toBeInTheDocument();
 
@@ -210,6 +221,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         snippets: [
           "Senior Nurse at Khoula Hospital, Oman",
           "42.1% to 25.9% across 165 cases",
+        ],
+      },
+      {
+        name: "Kishore Bandela",
+        snippets: [
+          "Western New England University",
+          "MassDOT standards",
+          "RMS-360",
         ],
       },
       {

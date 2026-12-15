@@ -297,6 +297,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Plenary Speaker"
       },
       {
+        name: "Kishore Bandela",
+        designation: "Civil & Construction Engineer",
+        university: "Western New England University, United States of America",
+        image: "/speakers/kishore-bandela.jpg",
+        category: "Plenary Speaker"
+      },
+      {
         name: "Dr. Fouad Gamal Luxor",
         designation: "Founder & CEO – ThinkTank Consultancy | Co-Founder & Managing Partner – Mindset Sports Development",
         university: "Chairperson – SMEs Consultancy Committee, Egyptian Chambers of Commerce, Egypt",
