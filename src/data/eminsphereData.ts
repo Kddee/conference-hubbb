@@ -360,6 +360,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Invited Speaker"
       },
       {
+        name: "Anish Baheti",
+        designation: "Human Performance & Wellbeing Speaker, Certified Ikigai Coach, author and 4x TEDx Speaker",
+        university: "Australia",
+        image: "/speakers/anish-baheti.jpg",
+        category: "Invited Speaker"
+      },
+      {
         name: "Professor Sunday Ijuo Ukpata",
         designation: "(Adjunct) Dean, Postgraduate School",
         university: "Kwararafa University Wuakri, Nigeria",

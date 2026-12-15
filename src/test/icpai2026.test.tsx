@@ -46,6 +46,8 @@ describe("Icpai2026 speakers and More Info popups", () => {
     const umeshHeading = screen.getByText("Mr. Umesh Motwani");
     const venkataHeading = screen.getByText("Venkata Pruthvi Teja Pandugayala");
     const krittaganHeading = screen.getByText("Krittagan Charlie Dhoppupa");
+    const anishHeading = screen.getByText("Anish Baheti");
+    const sundayHeading = screen.getByText("Professor Sunday Ijuo Ukpata");
     const rahulHeading = screen.getByText("Rahul Amte");
     const shamsaHeading = screen.getByText("Shamsa Abdullah Rashid Al Sharji, MSc");
     const kishoreHeading = screen.getByText("Kishore Bandela");
@@ -94,6 +96,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
       kishoreHeading.compareDocumentPosition(fouadHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
+    expect(
+      krittaganHeading.compareDocumentPosition(anishHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      anishHeading.compareDocumentPosition(sundayHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
 
     const plenarySection = document.getElementById("plenary-speakers");
     const invitedSection = document.getElementById("invited-speakers");
@@ -102,6 +112,7 @@ describe("Icpai2026 speakers and More Info popups", () => {
     expect(within(plenarySection as HTMLElement).getByText("Kishore Bandela")).toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).queryByText("Praneetha Kotla")).not.toBeInTheDocument();
     expect(within(invitedSection as HTMLElement).getByText("Praneetha Kotla")).toBeInTheDocument();
+    expect(within(invitedSection as HTMLElement).getByText("Anish Baheti")).toBeInTheDocument();
 
     const speakerExpectations = [
       {
@@ -290,6 +301,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
         snippets: [
           "over 20 years of teaching experience across primary, vocational, and higher education levels",
           "Kru-Rak-Tin project",
+        ],
+      },
+      {
+        name: "Anish Baheti",
+        snippets: [
+          "Founder of Train My Brain",
+          "University of Technology Sydney",
+          "Brain Mapping",
         ],
       },
       {

@@ -605,6 +605,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Anish Baheti",
+      designation: "Human Performance & Wellbeing Speaker, Certified Ikigai Coach, author and 4x TEDx Speaker",
+      organization: "",
+      country: "Australia 🇦🇺",
+      image: "/speakers/anish-baheti.jpg",
+      category: "Invited Speaker",
+      moreInfo: [
+        "Anish Baheti is a Human Performance & Wellbeing Speaker, Certified Ikigai Coach, Award Winning Author, and Founder of Train My Brain®, working at the intersection of human performance, wellbeing, self-awareness, and purpose.",
+        "A Chartered Accountant holding an MBA in Accounting & Finance from the University of Technology Sydney, he brings nearly two decades of experience across education, professional development, human behaviour, and experiential learning—exploring resilience, emotional wellbeing, Ikigai, and meaningful performance through proprietary experiences including Brain Mapping, The Life Deck®, and 3 6 9 12™ Meditation.",
+        "Through Train My Brain®, he creates and delivers high-impact learning experiences across corporate leadership, education, entrepreneurship, TEDx stages, conferences, and universities in India and internationally."
+      ]
+    },
+    {
       name: "Professor Sunday Ijuo Ukpata",
       designation: "(Adjunct) Dean, Postgraduate School",
       organization: "Kwararafa University Wuakri",
