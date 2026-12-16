@@ -49,9 +49,10 @@ describe("Icpai2026 speakers and More Info popups", () => {
     const anishHeading = screen.getByText("Anish Baheti");
     const sundayHeading = screen.getByText("Professor Sunday Ijuo Ukpata");
     const rahulHeading = screen.getByText("Rahul Amte");
-    const shamsaHeading = screen.getByText("Shamsa Abdullah Rashid Al Sharji, MSc");
     const kishoreHeading = screen.getByText("Kishore Bandela");
     const fouadHeading = screen.getByText("Dr. Fouad Gamal Luxor");
+    const ajayHeading = screen.getByText("Ajay Vutukuri");
+    const sulaimanHeading = screen.getByText("Sulaiman Kafeero");
     expect(
       beyzaHeading.compareDocumentPosition(rowanHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
@@ -85,11 +86,7 @@ describe("Icpai2026 speakers and More Info popups", () => {
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
-      rahulHeading.compareDocumentPosition(shamsaHeading) &
-        Node.DOCUMENT_POSITION_FOLLOWING,
-    ).toBeTruthy();
-    expect(
-      shamsaHeading.compareDocumentPosition(kishoreHeading) &
+      rahulHeading.compareDocumentPosition(kishoreHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
@@ -104,15 +101,24 @@ describe("Icpai2026 speakers and More Info popups", () => {
       anishHeading.compareDocumentPosition(sundayHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
+    expect(
+      ajayHeading.compareDocumentPosition(sulaimanHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
 
+    const keynoteSection = document.getElementById("keynote-speakers");
     const plenarySection = document.getElementById("plenary-speakers");
     const invitedSection = document.getElementById("invited-speakers");
+    expect(keynoteSection).not.toBeNull();
     expect(plenarySection).not.toBeNull();
     expect(invitedSection).not.toBeNull();
+    expect(within(keynoteSection as HTMLElement).getByText("Shamsa Abdullah Rashid Al Sharji, MSc")).toBeInTheDocument();
+    expect(within(plenarySection as HTMLElement).queryByText("Shamsa Abdullah Rashid Al Sharji, MSc")).not.toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).getByText("Kishore Bandela")).toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).queryByText("Praneetha Kotla")).not.toBeInTheDocument();
     expect(within(invitedSection as HTMLElement).getByText("Praneetha Kotla")).toBeInTheDocument();
     expect(within(invitedSection as HTMLElement).getByText("Anish Baheti")).toBeInTheDocument();
+    expect(within(invitedSection as HTMLElement).getByText("Ajay Vutukuri")).toBeInTheDocument();
 
     const speakerExpectations = [
       {
@@ -192,6 +198,13 @@ describe("Icpai2026 speakers and More Info popups", () => {
         ],
       },
       {
+        name: "Shamsa Abdullah Rashid Al Sharji, MSc",
+        snippets: [
+          "Senior Nurse at Khoula Hospital, Oman",
+          "42.1% to 25.9% across 165 cases",
+        ],
+      },
+      {
         name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
         snippets: [
           "Accounting and Finance researcher, business strategist, management consultant, and PhD researcher at Ahmadu Bello University, Nigeria",
@@ -225,13 +238,6 @@ describe("Icpai2026 speakers and More Info popups", () => {
           "Cloud Architect at Nivid Infotech Inc., USA",
           "Wilmington University, USA",
           "Multi-Cloud Architectures, DevSecOps, Serverless Computing",
-        ],
-      },
-      {
-        name: "Shamsa Abdullah Rashid Al Sharji, MSc",
-        snippets: [
-          "Senior Nurse at Khoula Hospital, Oman",
-          "42.1% to 25.9% across 165 cases",
         ],
       },
       {
@@ -339,6 +345,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
           "Indonesia Defense University, Bogor, Indonesia",
           "applied geophysics",
           "water desalination systems",
+        ],
+      },
+      {
+        name: "Ajay Vutukuri",
+        snippets: [
+          "Amazon in Seattle",
+          "Amazon Bedrock",
+          "NIH Human Reference Atlas",
         ],
       },
       {

@@ -255,6 +255,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
+        name: "Shamsa Abdullah Rashid Al Sharji, MSc",
+        designation: "Directorate General of Khoula Hospital",
+        university: "Ministry of Health, Muscat, Sultanate of Oman",
+        image: "/speakers/shamsa-al-sharji.jpg",
+        category: "Keynote Speaker"
+      },
+      {
         name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
         designation: "Researcher & Corporate Consultant",
         university: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria, Nigeria",
@@ -287,13 +294,6 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Cloud Architect",
         university: "United States of America",
         image: "/speakers/rahul-amte.jpg",
-        category: "Plenary Speaker"
-      },
-      {
-        name: "Shamsa Abdullah Rashid Al Sharji, MSc",
-        designation: "Directorate General of Khoula Hospital",
-        university: "Ministry of Health, Muscat, Sultanate of Oman",
-        image: "/speakers/shamsa-al-sharji.jpg",
         category: "Plenary Speaker"
       },
       {
@@ -392,6 +392,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         designation: "Lecturer, Department of Physics",
         university: "Indonesia Defense University, Indonesia",
         image: "/speakers/dr-diyan-parwatiningtyas.jpg",
+        category: "Invited Speaker"
+      },
+      {
+        name: "Ajay Vutukuri",
+        designation: "Software Engineering, AI & Cloud Architect",
+        university: "United States",
+        image: "/speakers/ajay-vutukuri.jpg",
         category: "Invited Speaker"
       },
       {

@@ -414,6 +414,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Shamsa Abdullah Rashid Al Sharji, MSc",
+      designation: "Directorate General of Khoula Hospital",
+      organization: "Ministry of Health, Muscat, Sultanate of Oman",
+      country: "Muscat, Oman 🇴🇲",
+      image: "/speakers/shamsa-al-sharji.jpg",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Shamsa Abdullah Rashid Al Sharji is a Senior Nurse at Khoula Hospital, Oman, where she leads projects applying the seven pillars of clinical governance to preoperative and postoperative care, co-founded the ICU clinical governance framework, and previously served as Director of Nursing Affairs on secondment.",
+        "Her quality-improvement work includes building the Neuro-Spine ERAS outcomes dashboard—where recorded complications fell from 42.1% to 25.9% across 165 cases—achieving fewer complications and shorter stays in elective craniotomy ERAS, and leading ICU pressure ulcer prevention as Acting Chair of the Pressure Ulcer Task Force to reach zero-case months.",
+        "A national Lean Six Sigma Black Belt coach with clinical governance certification, she earned her BSc (Hons) and MSc in Advanced Practice at Cardiff University alongside postgraduate diplomas from the University of South Wales and Oman Specialized Nursing Institute, and won the Paper Presentation Award at the 2024 World Nursing Care Congress in Canada and third place for best abstract at MEAPEN 2025 in Dubai."
+      ]
+    },
+    {
       name: "Amos Osikpemhi Onoshoze Ozemoya (PhD)",
       designation: "Researcher & Corporate Consultant",
       organization: "YASFAB GLOBAL EMPIRE LIMITED / Ahmadu Bello University, Zaria",
@@ -475,19 +488,6 @@ const conferenceData = {
         "Rahul Amte is a Cloud Architect at Nivid Infotech Inc., USA, holding a Master's degree in Information Systems Technologies from Wilmington University, USA, with over 13 years of experience across Cloud Computing, Cloud Architecture, Platform Engineering, DevOps, Cloud Security, and Site Reliability Engineering (SRE).",
         "He has contributed to technology initiatives across healthcare, insurance, aviation, and government sectors—specializing in enterprise cloud transformation, infrastructure modernization, intelligent automation, and secure, scalable, resilient cloud-native solutions—with research interests spanning Artificial Intelligence, Multi-Cloud Architectures, DevSecOps, Serverless Computing, Cloud Automation, and Observability.",
         "Active in the academic and research community through scholarly publications, peer reviewing, keynote presentations, and international conferences, he focuses on integrating AI with cloud infrastructure and bridging academic research with practical industry applications."
-      ]
-    },
-    {
-      name: "Shamsa Abdullah Rashid Al Sharji, MSc",
-      designation: "Directorate General of Khoula Hospital",
-      organization: "Ministry of Health, Muscat, Sultanate of Oman",
-      country: "Muscat, Oman 🇴🇲",
-      image: "/speakers/shamsa-al-sharji.jpg",
-      category: "Plenary Speaker",
-      moreInfo: [
-        "Shamsa Abdullah Rashid Al Sharji is a Senior Nurse at Khoula Hospital, Oman, where she leads projects applying the seven pillars of clinical governance to preoperative and postoperative care, co-founded the ICU clinical governance framework, and previously served as Director of Nursing Affairs on secondment.",
-        "Her quality-improvement work includes building the Neuro-Spine ERAS outcomes dashboard—where recorded complications fell from 42.1% to 25.9% across 165 cases—achieving fewer complications and shorter stays in elective craniotomy ERAS, and leading ICU pressure ulcer prevention as Acting Chair of the Pressure Ulcer Task Force to reach zero-case months.",
-        "A national Lean Six Sigma Black Belt coach with clinical governance certification, she earned her BSc (Hons) and MSc in Advanced Practice at Cardiff University alongside postgraduate diplomas from the University of South Wales and Oman Specialized Nursing Institute, and won the Paper Presentation Award at the 2024 World Nursing Care Congress in Canada and third place for best abstract at MEAPEN 2025 in Dubai."
       ]
     },
     {
@@ -667,6 +667,19 @@ const conferenceData = {
         "Diyan Parwatiningtyas earned her bachelor's degree in Physics from Padjadjaran University (2001) and master's degree in Engineering Physics from Bandung Institute of Technology (2007), and is currently pursuing her Ph.D. in Physics (Geophysics) at Universitas Brawijaya Malang while serving as a Lecturer in the Department of Physics at Indonesia Defense University, Bogor, Indonesia.",
         "Her applied geophysics research investigates structural geology across plate-tectonics sequences alongside developing numerical models for fault movement, identifying slip planes in landslide-prone areas, and characterizing subsurface aquifers and mineral deposits.",
         "She has further extended her research into manufacturing—developing water desalination systems utilizing mineral rock formulations—as well as renewable energy and waste recycling technologies."
+      ]
+    },
+    {
+      name: "Ajay Vutukuri",
+      designation: "Software Engineering, AI & Cloud Architect",
+      organization: "",
+      country: "United States 🇺🇸",
+      image: "/speakers/ajay-vutukuri.jpg",
+      category: "Invited Speaker",
+      moreInfo: [
+        "Ajay Vutukuri is a Software Engineering, AI & Cloud Architect at Amazon in Seattle working on large-scale data infrastructure, specializing in cloud capacity automation and AI-driven operations to provision, scale, and run cloud storage safely—including automation at Amazon S3 and serving as technical lead on an Amazon Bedrock generative AI operational assistant.",
+        "Previously, at Indiana University's Cyberinfrastructure for Network Science Center, he built data-quality and visualization tools for the NIH Human Reference Atlas, and at Tata Consultancy Services worked on an IoT system processing device data through machine learning models and a cloud data pipeline.",
+        "Focused on making data and AI infrastructure dependable at scale, he brings this perspective to physical AI, supporting cloud systems where robots store sensor data, train models, and deploy updates safely."
       ]
     },
     {
