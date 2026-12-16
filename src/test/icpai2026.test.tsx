@@ -115,6 +115,7 @@ describe("Icpai2026 speakers and More Info popups", () => {
     expect(within(keynoteSection as HTMLElement).getByText("Shamsa Abdullah Rashid Al Sharji, MSc")).toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).queryByText("Shamsa Abdullah Rashid Al Sharji, MSc")).not.toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).getByText("Kishore Bandela")).toBeInTheDocument();
+    expect(within(plenarySection as HTMLElement).getByText("Rajnish Singh")).toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).queryByText("Praneetha Kotla")).not.toBeInTheDocument();
     expect(within(invitedSection as HTMLElement).getByText("Praneetha Kotla")).toBeInTheDocument();
     expect(within(invitedSection as HTMLElement).getByText("Anish Baheti")).toBeInTheDocument();
@@ -278,6 +279,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
           "over 18 years of experience",
           "IEEE Senior Member holding a Master of Science degree in Financial Engineering",
           "AI governance",
+        ],
+      },
+      {
+        name: "Rajnish Singh",
+        snippets: [
+          "Senior Technical Program Manager",
+          "patient-facing AI solutions, AI-driven clinical trials, digital humans",
+          "reimagining clinical trials through AI-powered digital humans and embodied intelligence",
         ],
       },
       {

@@ -332,6 +332,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Plenary Speaker"
       },
       {
+        name: "Rajnish Singh",
+        designation: "Senior Technical Program Manager",
+        university: "United States",
+        image: "/speakers/rajnish-singh.jpg",
+        category: "Plenary Speaker"
+      },
+      {
         name: "Prof. Daisy Mae R. Bongtiwon",
         designation: "Professor",
         university: "Eulogio Amang Rodriguez Institute of Science & Technology, Philippines",

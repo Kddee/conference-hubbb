@@ -555,6 +555,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Rajnish Singh",
+      designation: "Senior Technical Program Manager",
+      organization: "",
+      country: "United States 🇺🇸",
+      image: "/speakers/rajnish-singh.jpg",
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Rajnish Singh is an AI & Digital Transformation Leader and Senior Technical Program Manager with over 15 years of experience driving technology innovation and enterprise transformation for Fortune 100 organizations across healthcare, life sciences, pharmaceuticals, banking, and financial services—specializing in patient-facing AI solutions, AI-driven clinical trials, digital humans, Generative AI, LLMs, RAG, conversational AI, and agentic AI.",
+        "In healthcare and life sciences, he advances clinical trial innovation through AI-powered patient engagement, personalized therapy education, and digital-human experiences that simplify complex clinical information and improve accessibility, alongside enterprise-scale cloud, automation, and customer experience modernization.",
+        "Committed to responsible, human-centered AI grounded in privacy, informed consent, transparency, ethical AI governance, and human oversight, he speaks at ICPAI-2026 on reimagining clinical trials through AI-powered digital humans and embodied intelligence."
+      ]
+    },
+    {
       name: "Prof. Daisy Mae R. Bongtiwon",
       designation: "Professor",
       organization: "Eulogio Amang Rodriguez Institute of Science & Technology",
