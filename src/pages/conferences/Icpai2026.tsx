@@ -568,6 +568,18 @@ const conferenceData = {
       ]
     },
     {
+      name: "Chayma HOUMAMI",
+      designation: "PhD Researcher in Management Sciences | Administrator at the General Directorate of Taxation (DGI) | APJI Regional Coordinator",
+      organization: "",
+      country: "Morocco 🇲🇦",
+      image: "/speakers/chayma-houmami.jpg",
+      category: "Plenary Speaker",
+      moreInfo: [
+        "Chayma HOUMAMI is a PhD Researcher in Management Sciences at Cadi Ayyad University, Marrakech, Morocco, serving as Administrator at the General Directorate of Taxation (DGI) and APJI Regional Coordinator for Morocco.",
+        "Bringing nine years of experience in the banking sector alongside public administration experience, her research focuses on digital transformation, omnichannel banking, technology adoption, customer experience, and artificial intelligence."
+      ]
+    },
+    {
       name: "Rajnish Singh",
       designation: "Senior Technical Program Manager",
       organization: "",

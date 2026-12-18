@@ -54,6 +54,8 @@ describe("Icpai2026 speakers and More Info popups", () => {
     const fouadHeading = screen.getByText("Dr. Fouad Gamal Luxor");
     const ajayHeading = screen.getByText("Ajay Vutukuri");
     const sulaimanHeading = screen.getByText("Sulaiman Kafeero");
+    const chaymaHeading = screen.getByText("Chayma HOUMAMI");
+    const rajnishHeading = screen.getByText("Rajnish Singh");
     expect(
       beyzaHeading.compareDocumentPosition(rowanHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
@@ -110,6 +112,10 @@ describe("Icpai2026 speakers and More Info popups", () => {
       ajayHeading.compareDocumentPosition(sulaimanHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
+    expect(
+      chaymaHeading.compareDocumentPosition(rajnishHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
 
     const keynoteSection = document.getElementById("keynote-speakers");
     const plenarySection = document.getElementById("plenary-speakers");
@@ -120,6 +126,8 @@ describe("Icpai2026 speakers and More Info popups", () => {
     expect(within(keynoteSection as HTMLElement).getByText("Shamsa Abdullah Rashid Al Sharji, MSc")).toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).queryByText("Shamsa Abdullah Rashid Al Sharji, MSc")).not.toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).getByText("Kishore Bandela")).toBeInTheDocument();
+    expect(within(plenarySection as HTMLElement).getByText("Chayma HOUMAMI")).toBeInTheDocument();
+    expect(within(plenarySection as HTMLElement).queryByText("Cadi Ayyad University")).not.toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).getByText("Rajnish Singh")).toBeInTheDocument();
     expect(within(plenarySection as HTMLElement).queryByText("Praneetha Kotla")).not.toBeInTheDocument();
     expect(within(invitedSection as HTMLElement).getByText("Praneetha Kotla")).toBeInTheDocument();
@@ -292,6 +300,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
           "over 18 years of experience",
           "IEEE Senior Member holding a Master of Science degree in Financial Engineering",
           "AI governance",
+        ],
+      },
+      {
+        name: "Chayma HOUMAMI",
+        snippets: [
+          "Cadi Ayyad University, Marrakech, Morocco",
+          "General Directorate of Taxation (DGI)",
+          "omnichannel banking",
         ],
       },
       {

@@ -339,6 +339,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Plenary Speaker"
       },
       {
+        name: "Chayma HOUMAMI",
+        designation: "PhD Researcher in Management Sciences | Administrator at the General Directorate of Taxation (DGI) | APJI Regional Coordinator",
+        university: "Morocco",
+        image: "/speakers/chayma-houmami.jpg",
+        category: "Plenary Speaker"
+      },
+      {
         name: "Rajnish Singh",
         designation: "Senior Technical Program Manager",
         university: "United States",
