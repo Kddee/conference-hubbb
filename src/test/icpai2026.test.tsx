@@ -43,6 +43,7 @@ describe("Icpai2026 speakers and More Info popups", () => {
     const rutherfordHeading = screen.getByText("Rutherford Pascal");
     const jazzerHeading = screen.getByText("JAZZER ARELLANO LOTO");
     const yoshidaHeading = screen.getByText("Dr. Yoshida Gonzales Ticona");
+    const rachaelHeading = screen.getByText("Amb. Chief Dr. Rachael O. Iliemena-Ifeanyi.");
     const umeshHeading = screen.getByText("Mr. Umesh Motwani");
     const venkataHeading = screen.getByText("Venkata Pruthvi Teja Pandugayala");
     const krittaganHeading = screen.getByText("Krittagan Charlie Dhoppupa");
@@ -78,7 +79,11 @@ describe("Icpai2026 speakers and More Info popups", () => {
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
-      milanHeading.compareDocumentPosition(umeshHeading) &
+      milanHeading.compareDocumentPosition(rachaelHeading) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      rachaelHeading.compareDocumentPosition(umeshHeading) &
         Node.DOCUMENT_POSITION_FOLLOWING,
     ).toBeTruthy();
     expect(
@@ -172,6 +177,14 @@ describe("Icpai2026 speakers and More Info popups", () => {
           "Python, R, Java, C, C++, Groovy, and Node.js",
           "MySQL, Redis, and Hadoop",
           "Amazon Web Services (AWS), Microsoft Azure, and VMware",
+        ],
+      },
+      {
+        name: "Amb. Chief Dr. Rachael O. Iliemena-Ifeanyi.",
+        snippets: [
+          "Department of Accountancy, Faculty of Management Sciences at Nnamdi Azikiwe University, Awka, Nigeria",
+          "Auditing and Forensic Accounting",
+          "Institute of Chartered Accountants of Nigeria (ICAN)",
         ],
       },
       {

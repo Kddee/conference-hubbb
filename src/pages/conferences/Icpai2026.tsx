@@ -376,6 +376,19 @@ const conferenceData = {
       ]
     },
     {
+      name: "Amb. Chief Dr. Rachael O. Iliemena-Ifeanyi.",
+      designation: "ACA, ACTI, MAMSSRN | Associate Professor of Accounting",
+      organization: "Nnamdi Azikiwe University",
+      country: "Nigeria 🇳🇬",
+      image: "/speakers/dr-rachael-o-iliemena-ifeanyi.jpg",
+      category: "Keynote Speaker",
+      moreInfo: [
+        "Dr. Rachael Okwudili Iliemena-Ifeanyi is in the Department of Accountancy, Faculty of Management Sciences at Nnamdi Azikiwe University, Awka, Nigeria, holding a Ph.D. in Accounting, a Master's degree with Distinction, and a Bachelor's degree in Accountancy with First Class Honours.",
+        "Her academic and research interests span Auditing and Forensic Accounting, Corporate Reporting, Management Accounting, Human Resource Management, and Firm and Environmental Sustainability, with numerous research articles, book contributions, and national and international conference presentations.",
+        "Actively involved in academic leadership, research supervision, and editorial activities, she is an Associate Member of the Institute of Chartered Accountants of Nigeria (ICAN) and a member of the Association of Management and Social Sciences Researchers of Nigeria, dedicated to advancing accounting education and sustainable business practices."
+      ]
+    },
+    {
       name: "Mr. Umesh Motwani",
       designation: "Technology & Engineering Leader",
       organization: "AI, Cloud Computing & Enterprise Architecture Expert",

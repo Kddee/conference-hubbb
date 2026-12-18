@@ -234,6 +234,13 @@ export const upcomingConferences: Record<string, ConferenceData> = {
         category: "Keynote Speaker"
       },
       {
+        name: "Amb. Chief Dr. Rachael O. Iliemena-Ifeanyi.",
+        designation: "ACA, ACTI, MAMSSRN | Associate Professor of Accounting",
+        university: "Nnamdi Azikiwe University, Nigeria",
+        image: "/speakers/dr-rachael-o-iliemena-ifeanyi.jpg",
+        category: "Keynote Speaker"
+      },
+      {
         name: "Mr. Umesh Motwani",
         designation: "Technology & Engineering Leader",
         university: "AI, Cloud Computing & Enterprise Architecture Expert, USA",
