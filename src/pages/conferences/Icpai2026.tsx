@@ -110,7 +110,7 @@ const conferenceData = {
     {
       icon: Award,
       title: "Prestigious Global Honors & Citations",
-      desc: "Recognizing outstanding research with the Best Research Paper Gold Award, Best Student Presenter Citation, and the Physical AI Innovation Trophy."
+      desc: "Recognizing excellence through five global honors: Global Innovation Excellence, Industry Leadership, Research Impact, Emerging Professional, and Outstanding Presentation Awards."
     }
   ],
 
@@ -247,19 +247,29 @@ const conferenceData = {
 
   awards: [
     {
-      title: "Best Research Paper Gold Award",
-      desc: "Conferred upon the manuscript demonstrating outstanding scientific innovation, theoretical depth, and experimental rigor in Physical AI and Robotics.",
-      badge: "Gold Award"
+      title: "Global Innovation Excellence Award",
+      desc: "Recognizes outstanding innovation and visionary solutions.",
+      badge: "Visionary Innovation"
     },
     {
-      title: "Best Student Presenter Award",
-      desc: "Recognizes exceptional clarity, technical competence, and presentation mastery by student researchers.",
-      badge: "Excellence"
+      title: "Industry Leadership Award",
+      desc: "Honors excellence in demonstrating significant industry impact and leadership.",
+      badge: "Executive Leadership"
     },
     {
-      title: "Physical AI Innovation Trophy",
-      desc: "Honors groundbreaking research with demonstrable practical impact in humanoid robotics, automation, and real-world autonomy.",
-      badge: "Deep-Tech Honor"
+      title: "Research Impact Award",
+      desc: "Awarded for exceptional contributions to research and technological advancement.",
+      badge: "Scientific Advancement"
+    },
+    {
+      title: "Emerging Professional Award",
+      desc: "Celebrates promising talent and emerging leaders in the field.",
+      badge: "Rising Talent"
+    },
+    {
+      title: "Outstanding Presentation Award",
+      desc: "Recognizes the most compelling, clear, and impactful presentation.",
+      badge: "Delivery Excellence"
     }
   ],
 
@@ -1336,9 +1346,9 @@ const Icpai2026 = () => {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="flex flex-wrap justify-center gap-6">
             {conferenceData.awards.map((award, idx) => (
-              <Card key={idx} className="glass-strong border-white/10 p-6 rounded-2xl flex flex-col justify-between hover:border-primary/40 transition-colors">
+              <Card key={idx} className="glass-strong border-white/10 p-6 rounded-2xl w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] flex flex-col justify-between hover:border-primary/40 transition-colors">
                 <div>
                   <div className="inline-block px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase mb-4">
                     {award.badge}
