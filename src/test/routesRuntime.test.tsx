@@ -6,6 +6,7 @@ const ROUTES_TO_TEST = [
   "/",
   "/upcoming-conferences",
   "/recent-conferences",
+  "/recent-conferences/icpai-2026",
   "/recent-conferences/icgen-2026",
   "/recent-conferences/aiforge-26",
   "/recent-conferences/icqadts-2026",

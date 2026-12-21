@@ -18,10 +18,15 @@ import Iceiis2024 from "./conferences/Iceiis2024";
 import Icaids2024 from "./conferences/Icaids2024";
 import Aiforge26 from "./conferences/Aiforge26";
 import Icgen2026 from "./conferences/Icgen2026";
+import Icpai2026 from "./conferences/Icpai2026";
 
 const RecentConferenceDetail = () => {
   const { id } = useParams();
   
+  if (id === "icpai-2026" || id === "icpai" || id === "icpai2026") {
+    return <Icpai2026 />;
+  }
+
   if (id === "icgen-2026" || id === "icgen" || id === "icgen2026") {
     return <Icgen2026 />;
   }
