@@ -7,15 +7,34 @@ import { Card } from "@/components/ui/card";
 import { Globe, Sparkles, Mic, Presentation, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import { icpai2026Speakers, type SpeakerProfile } from "@/data/icpai2026Speakers";
 
 interface Speaker {
   name: string;
   role: string;
   location: string;
   image: string;
+  objectPosition?: string;
 }
 
-const speakers: Speaker[] = [
+const formatPastSpeakerRole = (designation: string, organization: string) => {
+  if (!organization) return designation;
+  const separator =
+    designation.includes(" | ") || organization.includes(" | ") ? " | " : ", ";
+  return `${designation}${separator}${organization}`;
+};
+
+const stripFlagEmoji = (country: string) =>
+  country.replace(/\s*[\u{1F1E6}-\u{1F1FF}]{2}$/gu, "").trim();
+
+const toPastSpeaker = (speaker: SpeakerProfile): Speaker => ({
+  name: speaker.name,
+  role: formatPastSpeakerRole(speaker.designation, speaker.organization),
+  location: stripFlagEmoji(speaker.country),
+  image: speaker.image,
+});
+
+const previousPastSpeakers: Speaker[] = [
   { name: "Dr. Blerat Cenaj", role: "General Practitioner, PRIME CLINIC", location: "Kosovo", image: "/speakers/dr-blerat-cenaj.jpg" },
   { name: "Prof. Dr. Alexander Bull", role: "IU International University", location: "Germany", image: "https://static.wixstatic.com/media/30814e_add55fc0895a4b0b9aebdd381f822484~mv2.jpeg", objectPosition: "center 20%" },
   { name: "Dr. Madeleine Pickles", role: "Associate Professor, Liverpool John Moores University", location: "United Kingdom", image: "/icaits26/dr.madeline-pickles.jpeg" },
@@ -136,8 +155,12 @@ const speakers: Speaker[] = [
   { name: "Sam Lawe", role: "Navico Group", location: "New Zealand", image: "https://static.wixstatic.com/media/30814e_485133b243e34681b345c2286ad708b2~mv2.jpeg" },
   { name: "Taleb Hammad", role: "DBA / Executive Director", location: "USA", image: talebHammadImg },
   { name: "Dr. Tintin Flores", role: "Advisory Board Member, Biomedical & Healthcare Technology, Valenzuela", location: "Philippines", image: "/speakers/dr-tintin-flores.jpg" },
-  { name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman", role: "Dean, Research & Postgraduate Management (JPPS), University College TATI (UC TATI)", location: "Malaysia", image: "/speakers/dr-noor-suhana.jpg" },
   { name: "Wiktoria Gromowa-Cieślik", role: "CEO & Chief Metrics Officer, Human-Tech Fusion (HTFusion)", location: "Poland", image: "/speakers/wiktoria-gromowa-cieslik.jpg" },
+];
+
+const speakers: Speaker[] = [
+  ...icpai2026Speakers.map(toPastSpeaker),
+  ...previousPastSpeakers,
 ];
 
 const PastSpeakers = () => {
