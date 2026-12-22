@@ -84,6 +84,26 @@ const servicesData = [
 
 const recentConferencesData = [
   {
+    title: "ICPAI-2026",
+    date: "20 Dec 2026",
+    images: [
+      "/conferences/icpai-glimpse-1.jpg",
+      "/conferences/icpai-glimpse-2.jpg",
+      "/conferences/icpai-glimpse-3.jpg",
+      "/conferences/icpai-glimpse-4.jpg",
+      "/conferences/icpai-glimpse-5.jpg",
+      "/conferences/icpai-glimpse-6.jpg",
+      "/conferences/icpai-glimpse-7.jpg",
+      "/conferences/icpai-glimpse-8.jpg",
+      "/conferences/icpai-glimpse-9.jpg",
+      "/conferences/icpai-glimpse-10.jpg",
+      "/conferences/icpai-glimpse-11.jpg",
+      "/conferences/icpai-glimpse-12.jpg",
+      "/conferences/icpai-glimpse-13.jpg",
+      "/conferences/icpai-glimpse-14.jpg"
+    ]
+  },
+  {
     title: "ICGEN-2026",
     date: "25 October 2026",
     images: [
@@ -883,13 +903,14 @@ const Index = () => {
           </div>
 
           {/* Staggered Polaroid Photo Grid */}
-          <div key={animKey} className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-6">
+          <div key={animKey} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 sm:gap-7">
             {recentConferencesData[activeConf].images.map((img, idx) => {
               const rot = rotations[idx % rotations.length];
+              const isIcpai = recentConferencesData[activeConf].title === "ICPAI-2026";
               return (
                 <div
                   key={`${animKey}-${idx}`}
-                  className="group cursor-zoom-in"
+                  className="group cursor-zoom-in relative"
                   style={{
                     opacity: 0,
                     animation: `polaroidIn 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) forwards`,
@@ -898,15 +919,32 @@ const Index = () => {
                   }}
                 >
                   <div
-                    className="bg-white p-1.5 sm:p-2 pb-5 sm:pb-8 shadow-[0_8px_30px_rgba(0,0,0,0.5)] group-hover:rotate-0 transition-transform duration-400"
+                    className={`relative bg-gradient-to-b from-white via-white to-slate-100 rounded-md p-2 sm:p-2.5 pb-4 sm:pb-5 border-2 transition-all duration-300 ease-out group-hover:!rotate-0 group-hover:-translate-y-2 group-hover:scale-[1.03] group-hover:z-20 ${
+                      isIcpai
+                        ? "border-primary/40 shadow-[0_12px_35px_rgba(0,0,0,0.6),0_0_22px_rgba(16,185,129,0.2)] group-hover:border-primary group-hover:shadow-[0_20px_45px_rgba(0,0,0,0.7),0_0_32px_rgba(16,185,129,0.45)]"
+                        : "border-white/90 shadow-[0_8px_30px_rgba(0,0,0,0.5)] group-hover:shadow-[0_18px_40px_rgba(0,0,0,0.65)]"
+                    }`}
                     style={{ transform: `rotate(${rot}deg)` }}
                   >
-                    <img
-                      src={img}
-                      alt={`${recentConferencesData[activeConf].title} moment ${idx + 1}`}
-                      className="w-full aspect-video object-cover block"
-                      loading="lazy"
-                    />
+                    <div className={`relative overflow-hidden rounded-sm ring-1 ${isIcpai ? "ring-slate-900/15" : "ring-black/10"}`}>
+                      <img
+                        src={img}
+                        alt={`${recentConferencesData[activeConf].title} moment ${idx + 1}`}
+                        className="w-full aspect-video object-cover block transition-transform duration-500 group-hover:scale-105"
+                        loading="lazy"
+                      />
+                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                    </div>
+                    <div className="mt-2.5 sm:mt-3 flex items-center justify-between px-0.5">
+                      <span className="text-[10px] sm:text-[11px] font-bold tracking-wider uppercase text-slate-700">
+                        {recentConferencesData[activeConf].title}
+                      </span>
+                      <span className={`text-[9px] sm:text-[10px] font-semibold px-2 py-0.5 rounded-full ${
+                        isIcpai ? "bg-primary/10 text-emerald-700" : "bg-slate-200/80 text-slate-500"
+                      }`}>
+                        {recentConferencesData[activeConf].date}
+                      </span>
+                    </div>
                   </div>
                 </div>
               );
