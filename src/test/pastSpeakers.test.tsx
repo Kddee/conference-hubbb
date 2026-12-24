@@ -19,36 +19,17 @@ describe("PastSpeakers Featured Past Speakers list", () => {
     const speakersSection = sectionHeading.closest("section");
     expect(speakersSection).not.toBeNull();
 
-    const firstPreviousSpeaker = within(
-      speakersSection as HTMLElement,
-    ).getByRole("heading", { name: "Dr. Blerat Cenaj" });
+    const speakerNames = within(speakersSection as HTMLElement)
+      .getAllByRole("heading", { level: 3 })
+      .map((el) => el.textContent?.trim());
 
-    let previousSpeakerHeading: HTMLElement | null = null;
-    for (const icpaiSpeaker of icpai2026Speakers) {
-      const heading = within(speakersSection as HTMLElement).getByRole(
-        "heading",
-        { name: icpaiSpeaker.name },
-      );
-
-      expect(
-        heading.compareDocumentPosition(firstPreviousSpeaker) &
-          Node.DOCUMENT_POSITION_FOLLOWING,
-      ).toBeTruthy();
-
-      if (previousSpeakerHeading) {
-        expect(
-          previousSpeakerHeading.compareDocumentPosition(heading) &
-            Node.DOCUMENT_POSITION_FOLLOWING,
-        ).toBeTruthy();
-      }
-
-      previousSpeakerHeading = heading;
-    }
-
+    const expectedPrefix = icpai2026Speakers.map((s) => s.name);
+    expect(speakerNames.slice(0, expectedPrefix.length)).toEqual(expectedPrefix);
+    expect(speakerNames[expectedPrefix.length]).toBe("Dr. Blerat Cenaj");
     expect(
-      within(speakersSection as HTMLElement).getAllByRole("heading", {
-        name: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
-      }),
+      speakerNames.filter(
+        (name) => name === "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman",
+      ),
     ).toHaveLength(1);
   });
 });

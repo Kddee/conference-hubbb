@@ -24,6 +24,7 @@ const ROUTES_TO_TEST = [
   "/recent-conferences/icaids-2024",
   "/recent-conferences/unknown-conference",
   "/recent-proceedings",
+  "/recent-proceedings/icpai-2026",
   "/recent-proceedings/icgen-2026",
   "/recent-proceedings/unknown-proceeding",
   "/past-speakers",

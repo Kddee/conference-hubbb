@@ -64,7 +64,12 @@ const ProceedingDetail = () => {
   const pathId = location.pathname.split('/').pop() || "";
   const finalId = id || pathId;
   const normalizedId = finalId ? finalId.toLowerCase().trim() : "";
-  const lookupKey = (normalizedId === "icgen" || normalizedId === "icgen2026") ? "icgen-2026" : normalizedId;
+  const lookupKey =
+    normalizedId === "icgen" || normalizedId === "icgen2026"
+      ? "icgen-2026"
+      : normalizedId === "icpai" || normalizedId === "icpai2026"
+        ? "icpai-2026"
+        : normalizedId;
 
 const data = (lookupKey && proceedings[lookupKey]) 
     || (finalId && proceedings[finalId])
@@ -125,7 +130,7 @@ const data = (lookupKey && proceedings[lookupKey])
           </p>
 
           {/* AT A GLANCE INFO */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 pt-6 sm:pt-8 border-t border-border/50">
+          <div className={`grid grid-cols-2 ${data.hidePapersAndIndexingStats && !data.award ? "md:grid-cols-3" : "md:grid-cols-4"} gap-4 sm:gap-6 pt-6 sm:pt-8 border-t border-border/50`}>
             <div>
               <div className="text-muted-foreground text-xs sm:text-sm font-bold uppercase tracking-wider mb-1 sm:mb-2 flex items-center gap-2"><Calendar className="h-4 w-4" /> Year</div>
               <div className="text-primary font-serif text-lg sm:text-xl">{data.date}</div>
@@ -397,20 +402,20 @@ const data = (lookupKey && proceedings[lookupKey])
             <div className="rounded-3xl p-6 sm:p-10 bg-gradient-to-r from-primary/15 via-card/80 to-accent/15 border border-primary/30 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
               <div className="max-w-2xl text-center md:text-left">
                 <h3 className="text-xl sm:text-2xl font-serif font-bold text-white mb-2">
-                  Participate in ICGEN-2026 Proceedings
+                  {data.detailedContent.ctaTitle || "Participate in ICGEN-2026 Proceedings"}
                 </h3>
                 <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                  Submissions are reviewed continuously under our double-blind academic standard. Connect with Silicon Valley engineers, NRI tech executives, and academic chairs.
+                  {data.detailedContent.ctaDescription || "Submissions are reviewed continuously under our double-blind academic standard. Connect with Silicon Valley engineers, NRI tech executives, and academic chairs."}
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-3 shrink-0">
                 <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold rounded-full px-6">
-                  <Link to="/icgen-2026">
+                  <Link to={data.detailedContent.portalLink || "/icgen-2026"}>
                     Conference Portal <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
                 <Button asChild variant="outline" size="lg" className="border-white/20 text-white hover:bg-white/10 rounded-full px-6">
-                  <a href="https://cmt3.research.microsoft.com/ICGEN2026" target="_blank" rel="noopener noreferrer">
+                  <a href={data.detailedContent.cmtLink || "https://cmt3.research.microsoft.com/ICGEN2026"} target="_blank" rel="noopener noreferrer">
                     Submit via CMT <ExternalLink className="ml-2 h-4 w-4" />
                   </a>
                 </Button>

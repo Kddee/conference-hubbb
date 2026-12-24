@@ -46,6 +46,10 @@ export interface ProceedingDetailedContent {
   overview?: string[];
   thematicTracks?: ProceedingThematicTrack[];
   editorialHighlights?: string[];
+  ctaTitle?: string;
+  ctaDescription?: string;
+  portalLink?: string;
+  cmtLink?: string;
 }
 
 export interface ProceedingData {
@@ -568,6 +572,87 @@ export const upcomingConferences: Record<string, ConferenceData> = {
 upcomingConferences["wsgen-2026"] = upcomingConferences["icgen-2026"];
 
 export const proceedings: Record<string, ProceedingData> = {
+  "icpai-2026": {
+    id: "icpai-2026",
+    title: "Proceeding ICPAI-2026",
+    date: "2026",
+    location: "Hybrid Mode / Worldwide Virtual",
+    isbn: "978-81-183524-5-7",
+    description: "Official proceedings of the International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence (ICPAI-2026). Presenting peer-reviewed research in Embodied AI, Vision-Language-Action (VLA) architectures, Humanoid Robotics, Spatial Intelligence, Autonomous Vehicles, Edge Neuromorphic Hardware, and Sim-to-Real Safety Certification.",
+    hidePapersAndIndexingStats: true,
+    detailedContent: {
+      overview: [
+        "The International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence (ICPAI-2026) is an international scientific forum dedicated to bridging digital foundation models with real-world physical execution across Embodied AI, Humanoid Robotics, Spatial Computing, and Autonomous Cyber-Physical Systems.",
+        "Held in Hybrid Mode on 20 December 2026, ICPAI-2026 convened keynote, plenary, and invited speakers alongside researchers, engineers, and university faculty from international institutions, examining sensorimotor learning, whole-body dynamics, 3D world models, and physical autonomy.",
+        "All accepted and registered manuscripts undergo rigorous double-blind peer review, are published in official Conference Proceedings with assigned ISBN 978-81-183524-5-7, and are submitted for discoverability in Google Scholar, with select high-caliber contributions considered for partner Scopus and Web of Science (WoS) special issues."
+      ],
+      thematicTracks: [
+        {
+          title: "Embodied AI & Vision-Language-Action (VLA) Architectures",
+          description: "Multimodal sensorimotor policies & action tokenization, VLA models for cross-embodiment generalization, RLHF-R for robotic teleoperation & self-supervised learning, and multimodal spatial reasoning & affordance prediction."
+        },
+        {
+          title: "Humanoid Robotics, Dexterous Manipulation & Locomotion",
+          description: "Bipedal locomotion, terrain adaptation & recovery, multi-fingered dexterous manipulation & tactile sensing, whole-body control (WBC) & MPC frameworks, and high-torque actuators & human-robot collaboration."
+        },
+        {
+          title: "Spatial Intelligence, World Models & 3D Neural Representations",
+          description: "Generative 3D world models & physics simulators, NeRFs & 3D Gaussian Splatting for real-time SLAM, geometric deep learning & semantic mapping, and dynamic scene graphs & LiDAR-inertial sensor fusion."
+        },
+        {
+          title: "Autonomous Vehicles, Aerial Drones & Multi-Robot Swarm Intelligence",
+          description: "Autonomous driving foundation models & corner cases, decentralized multi-agent swarms & task allocation, UAVs for autonomous inspection, rescue & logistics, and V2X protocols, collaborative sensing & fleet orchestration."
+        },
+        {
+          title: "Edge Neuromorphic Hardware & Real-Time Sensorimotor Actuation",
+          description: "Event-based neuromorphic cameras & SNNs, ultra-low latency edge TPUs for loop control, energy-efficient edge computing for mobile robots, and embedded co-design, thermal & power budgets."
+        },
+        {
+          title: "Sim-to-Real Transfer, Industrial Twins & Safety Certification",
+          description: "Domain randomization & high-fidelity physics sims, industrial digital twins for manufacturing lines, formal verification & fail-safe safety guarantees, and adversarial robustness, ISO compliance & ethics."
+        }
+      ],
+      editorialHighlights: [
+        "Official ISBN Registration: Assigned ISBN 978-81-183524-5-7 ensuring permanent library cataloging and international bibliographic reference.",
+        "Rigorous Double-Blind Peer Review: Every submission is evaluated by an international technical committee of domain experts in Physical AI and Robotics.",
+        "Google Scholar Discoverability & DOIs: Official archival preparation for Google Scholar indexing alongside eligible DOI registration.",
+        "Partner Journal Recommendations: Select high-impact contributions recommended for Scopus and Web of Science (WoS) indexed special issues."
+      ],
+      ctaTitle: "Participate in ICPAI-2026 Proceedings",
+      ctaDescription: "Explore the official ICPAI-2026 conference portal, review the six frontier Physical AI technical tracks, or access submission workflows via Microsoft CMT.",
+      portalLink: "/icpai-2026",
+      cmtLink: "https://cmt3.research.microsoft.com/ICPAI2026"
+    },
+    videos: [
+      { url: "https://youtu.be/vUn0_S-IV_c", speaker: "Rajnish Singh", title: "Plenary Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/LBCU7wz1DhQ", speaker: "Vivekanand Raikar", title: "Invited Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/BtuVnYpnRz4", speaker: "Jazzer Arellano Loto", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/vS4_5A4q3gg", speaker: "Assoc. Prof. Ts. Dr. Noor Suhana Binti Sulaiman", title: "Plenary Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/4Yy30HDY2kQ", speaker: "Assoc. Prof. Krittagan Charlie Dhoppupa", title: "Invited Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/Y0ewstpAjPs", speaker: "Dr. (Cand) Diyan Parwatiningtyas", title: "Invited Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/JBhXgMI_BX8", speaker: "Prof. Dr. Aftab Yusuf Raj", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/VsJvnCzGkdU", speaker: "Rowan Elselmy", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/oojYB49TUrE", speaker: "Shamsa Abdullah Rashid Al Sharji, MSc", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/yoKYqpX6ajE", speaker: "Prof. Daisy Mae R. Bongtiwon", title: "Invited Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/i-EdAaEgwCg", speaker: "Assoc. Prof. Dr. Dr. Beyza Karadede Ünal", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/UaWloKHtPVU", speaker: "Dr. Mariam Ahmed Abu Alim", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/DRU5Z18SD1Y", speaker: "Ajay Vutukuri", title: "Invited Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/kPAinP6dS7U", speaker: "Elizaveta Panfilova", title: "Plenary Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/h8BYaQJaL98", speaker: "Amos Osikpemhi Onoshoze Ozemoya (PhD)", title: "Plenary Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/M5ZjqIbHmU8", speaker: "Dr. Yoshida Gonzales Ticona", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/gZ6YIJRGlh4", speaker: "Rutherford Pascal", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/K93lU5WXnXU", speaker: "Dr. Maigari Haruna Bello", title: "Plenary Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/SEb2IeRK584", speaker: "Kishore Bandela", title: "Plenary Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/-yYrQ5hOm8w", speaker: "Mr. Umesh Motwani", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/CdaZKLitk1U", speaker: "Praneetha Kotla", title: "Invited Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/agJoMS9VQEE", speaker: "Mr. Milan Rana", title: "Keynote Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/34cD8ismlQM", speaker: "Venkata Pruthvi Teja Pandugayala", title: "Invited Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/65_U1aEVLF0", speaker: "Rahul Amte", title: "Plenary Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/lSdzR9Q_6Hk", speaker: "Abhijith Neil Abraham", title: "Plenary Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/fOMn-hciYQU", speaker: "Ganesh Harke", title: "Plenary Presentation | ICPAI-2026" },
+      { url: "https://youtu.be/RBRrdNHkUj4", speaker: "Prof. Alesa Durgaryan", title: "Invited Presentation | ICPAI-2026" }
+    ]
+  },
   "icgen-2026": {
     id: "icgen-2026",
     title: "Proceeding ICGEN-2026",
