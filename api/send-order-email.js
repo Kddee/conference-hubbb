@@ -22,6 +22,7 @@ const BOOK_PDF_MAP = {
   "mechai-nexus-convergence-of-ai-robotics": "mechai-nexus-convergence-of-ai-robotics.pdf",
   "enterprise-generative-ai-and-autonomous-agents": "enterprise-generative-ai-and-autonomous-agents.pdf",
   "artificial-intelligence-and-computer-vision-concepts-and-applications": "artificial-intelligence-and-computer-vision-concepts-and-applications.pdf",
+  "application-of-artificial-intelligence-in-finance": "application-of-artificial-intelligence-in-finance.pdf",
 };
 
 async function parseBody(req) {

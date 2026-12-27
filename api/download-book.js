@@ -83,6 +83,10 @@ const BOOK_PDF_MAP = {
     file: "artificial-intelligence-and-computer-vision-concepts-and-applications.pdf",
     title: "Artificial-Intelligence-and-Computer-Vision-Concepts-and-Applications.pdf",
   },
+  "application-of-artificial-intelligence-in-finance": {
+    file: "application-of-artificial-intelligence-in-finance.pdf",
+    title: "Application-of-Artificial-Intelligence-in-Finance.pdf",
+  },
 };
 
 // Rate limiting state: max 15 downloads per 5 minutes per token / IP

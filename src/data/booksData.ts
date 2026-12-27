@@ -35,6 +35,23 @@ export function getBookPrice(book: { pricePaperbackINR?: number; priceEbookINR?:
 
 export const publishedBooks: Book[] = [
   {
+    id: "application-of-artificial-intelligence-in-finance",
+    title: "Application of Artificial Intelligence in Finance",
+    subtitle: "",
+    authors: "Dr. Anita Kumari, Dr. Kailash Nath Tripathi",
+    isbn: "978-8199631083",
+    date: "December 2026",
+    link: "https://www.amazon.com/dp/8199631082?th=1",
+    image: "/books/application-of-artificial-intelligence-in-finance.jpg",
+    wrapImage: "/books/application-of-artificial-intelligence-in-finance-wrap.jpg",
+    description:
+      "Publisher: Eminsphere™\nISBN: 978-8199631083 (ISBN-10: 8199631082)\nCertifications: ISO 9001:2015 Certified\n\nAbout the Authors:\n\nDr. Anita Kumari, is working as an Assistant Professor at the School of Business, Dr. Vishwanath Karad MIT World Peace University, Pune. Dr. Anita specializes in Finance and Behavioural Finance, with strong expertise in Research Methodology. She is highly proficient in advanced analytical and statistical tools including Artificial Intelligence applications in research, SEM-PLS (Structural Equation Modeling – Partial Least Squares), and SPSS. Her academic and research interests focus on integrating financial theories with data-driven decision-making approaches. She actively contributes to research in emerging interdisciplinary areas, combining finance with modern analytical techniques and AI-based methodologies. Dr. Anita’s dedication to research excellence and methodological rigor makes her a valuable academician and mentor in the field of business and finance.\n\nDr. Kailash Nath Tripathi, is working as an Associate Professor at the School of Technology and Research, Dnyaan Prasad Global University, Pimpri, Pune. He specializes in Brain Computation and Artificial Intelligence, with a keen research interest in intelligent systems and computational modeling. His academic leadership and research contributions continue to inspire students and scholars alike.\n\nAbout the Book:\nApplication of Artificial Intelligence in Finance presents a comprehensive exploration of how artificial intelligence, machine learning, and data-driven technologies are transforming modern financial systems across 10 structured chapters—covering conceptual foundations, financial data infrastructure, machine learning algorithms, algorithmic trading, credit risk assessment, fraud detection, banking operations, financial market forecasting, ethical and regulatory governance, and future directions in intelligent financial ecosystems.\n\nKey chapters covered:\n• Chapter 1: Foundations of Artificial Intelligence in Finance\n• Chapter 2: Data Infrastructure for Artificial Intelligence in Finance\n• Chapter 3: Machine Learning Techniques in Financial Applications\n• Chapter 4: Artificial Intelligence in Algorithmic Trading and Investment Strategies\n• Chapter 5: Artificial Intelligence in Credit Risk Assessment\n• Chapter 6: Artificial Intelligence in Fraud Detection and Financial Security\n• Chapter 7: Artificial Intelligence in Banking Operations\n• Chapter 8: Artificial Intelligence in Financial Market Forecasting\n• Chapter 9: Ethical, Legal, and Regulatory Issues of Artificial Intelligence in Finance\n• Chapter 10: Future of Artificial Intelligence in Finance",
+    pricePaperbackINR: 1199,
+    priceEbookINR: 149,
+    priceINR: 1199,
+    pdfFileName: "Application of Artificial Intelligence in Finance.pdf",
+  },
+  {
     id: "artificial-intelligence-and-computer-vision-concepts-and-applications",
     title: "Artificial Intelligence and Computer Vision: Concepts and Applications",
     subtitle: "",
