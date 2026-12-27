@@ -87,6 +87,18 @@ const BOOK_PDF_MAP = {
     file: "application-of-artificial-intelligence-in-finance.pdf",
     title: "Application-of-Artificial-Intelligence-in-Finance.pdf",
   },
+  "advanced-solution-to-power-system-ai-based-facts-device": {
+    file: "advanced-solution-to-power-system-ai-based-facts-device.pdf",
+    title: "Advanced-Solution-to-Power-System-AI-Based-FACTS-Device.pdf",
+  },
+  "artificial-intelligence-in-finance-concepts-technologies-and-applications": {
+    file: "artificial-intelligence-in-finance-concepts-technologies-and-applications.pdf",
+    title: "Artificial-Intelligence-in-Finance-Concepts-Technologies-and-Applications.pdf",
+  },
+  "enterprise-software-architecture-and-big-data-engineering": {
+    file: "enterprise-software-architecture-and-big-data-engineering.pdf",
+    title: "Enterprise-Software-Architecture-and-Big-Data-Engineering.pdf",
+  },
 };
 
 // Rate limiting state: max 15 downloads per 5 minutes per token / IP

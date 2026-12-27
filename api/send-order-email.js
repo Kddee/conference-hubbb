@@ -23,6 +23,9 @@ const BOOK_PDF_MAP = {
   "enterprise-generative-ai-and-autonomous-agents": "enterprise-generative-ai-and-autonomous-agents.pdf",
   "artificial-intelligence-and-computer-vision-concepts-and-applications": "artificial-intelligence-and-computer-vision-concepts-and-applications.pdf",
   "application-of-artificial-intelligence-in-finance": "application-of-artificial-intelligence-in-finance.pdf",
+  "advanced-solution-to-power-system-ai-based-facts-device": "advanced-solution-to-power-system-ai-based-facts-device.pdf",
+  "artificial-intelligence-in-finance-concepts-technologies-and-applications": "artificial-intelligence-in-finance-concepts-technologies-and-applications.pdf",
+  "enterprise-software-architecture-and-big-data-engineering": "enterprise-software-architecture-and-big-data-engineering.pdf",
 };
 
 async function parseBody(req) {
