@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import { PageHero } from "@/components/layout/PageHero";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -5,16 +6,61 @@ import SEOHead from "@/components/SEOHead";
 import { Calendar, Globe2, ArrowRight, BookOpen, Users, Award, ShieldCheck, MapPin, Clock, Globe } from "lucide-react";
 import { Link } from "react-router-dom";
 
+const calcCountdown = (targetIso: string) => {
+  const diff = new Date(targetIso).getTime() - Date.now();
+  if (diff <= 0) return { days: 0, hours: 0, minutes: 0, seconds: 0 };
+  return {
+    days: Math.floor(diff / (1000 * 60 * 60 * 24)),
+    hours: Math.floor((diff / (1000 * 60 * 60)) % 24),
+    minutes: Math.floor((diff / 1000 / 60) % 60),
+    seconds: Math.floor((diff / 1000) % 60),
+  };
+};
+
+const CardCountdown = ({ targetIso }: { targetIso: string }) => {
+  const [countdown, setCountdown] = useState(() => calcCountdown(targetIso));
+  useEffect(() => {
+    const timer = setInterval(() => setCountdown(calcCountdown(targetIso)), 1000);
+    return () => clearInterval(timer);
+  }, [targetIso]);
+
+  return (
+    <div className="mb-5 sm:mb-6 p-3 rounded-xl bg-black/50 border border-white/15 backdrop-blur-md">
+      <div className="text-[10px] uppercase tracking-widest text-white/70 mb-2 font-semibold flex items-center gap-1.5">
+        <Clock className="h-3 w-3 text-accent" /> Countdown to Conference
+      </div>
+      <div className="grid grid-cols-4 gap-1.5 sm:gap-2 text-center">
+        {[
+          { value: countdown.days, label: "Days", accent: false },
+          { value: countdown.hours, label: "Hours", accent: false },
+          { value: countdown.minutes, label: "Mins", accent: false },
+          { value: countdown.seconds, label: "Secs", accent: true },
+        ].map((item) => (
+          <div key={item.label} className="bg-white/5 rounded-lg py-1.5 px-1 border border-white/10">
+            <div className={`text-base sm:text-xl font-black font-mono leading-tight ${item.accent ? "text-accent" : "text-primary"}`}>
+              {String(item.value).padStart(2, "0")}
+            </div>
+            <div className="text-[9px] sm:text-[10px] text-white/60 uppercase font-medium">
+              {item.label}
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
 const conferences = [
   {
-    title: "ICMEDAI-2026: International Conference on Generative AI in Healthcare, Precision Medicine & Digital Biology",
+    title: "International Conference on Computing, Technology, Research, and Emerging Innovations (ICCTERI 2027)",
     city: "Hybrid Mode",
     country: "Worldwide Virtual",
-    date: "03 Jan 2027",
-    deadline: "1 Jan 2027",
-    topic: "Bio-AI & Precision Medicine",
-    link: "/icmedai-2026",
-    image: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=1200&auto=format&fit=crop"
+    date: "21 Jan 2027",
+    deadline: "19 Jan 2027",
+    countdownTarget: "2027-01-21T09:00:00+08:00",
+    topic: "Computing & Emerging Innovations",
+    link: "/iccteri-2027",
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
   },
   {
     title: "Eminsphere Manila Nexus 2027 (EMN 2027): Intelligent Computing & Digital Futures",
@@ -79,7 +125,7 @@ const UpcomingConferences = () => (
     <section className="container py-16 sm:py-24 relative z-10">
       <div className={conferences.length === 1 ? "max-w-4xl mx-auto" : "grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"}>
         {conferences.map((c) => (
-          <Card key={c.title} className="group relative overflow-hidden rounded-2xl sm:rounded-[2rem] border-0 bg-card min-h-[480px] sm:h-[450px] flex flex-col justify-end">
+          <Card key={c.title} className="group relative overflow-hidden rounded-2xl sm:rounded-[2rem] border-0 bg-card min-h-[520px] flex flex-col justify-end">
             <img src={c.image} alt={c.title} className="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:opacity-60 group-hover:scale-110 transition-all duration-700" />
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent" />
             
@@ -100,6 +146,8 @@ const UpcomingConferences = () => (
                 )}
               </div>
               
+              {c.countdownTarget && <CardCountdown targetIso={c.countdownTarget} />}
+
               <Button asChild className="w-full sm:w-auto bg-white/10 backdrop-blur-md hover:bg-primary hover:text-primary-foreground border border-white/20 text-white font-bold h-12 sm:h-14 px-6 sm:px-8 rounded-xl transition-all duration-300 text-sm sm:text-base">
                 <Link to={c.link}>
                   View Full Details & Register <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5" />

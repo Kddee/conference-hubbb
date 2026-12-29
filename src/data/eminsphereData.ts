@@ -448,27 +448,26 @@ export const upcomingConferences: Record<string, ConferenceData> = {
       { name: "Main Conference Sessions", date: "20 December 2026" }
     ]
   },
-  "icmedai-2026": {
-    id: "icmedai-2026",
-    title: "International Conference on Generative AI in Healthcare, Precision Medicine & Digital Biology (ICMEDAI-2026)",
-    date: "20 December 2026",
+  "iccteri-2027": {
+    id: "iccteri-2027",
+    title: "International Conference on Computing, Technology, Research, and Emerging Innovations (ICCTERI 2027)",
+    date: "21 Jan 2027",
     location: "Hybrid Mode | Worldwide Virtual",
     registrationLink: "https://forms.gle/M6GiaTdkpqH8DWWe6",
     cmtLink: "https://cmt3.research.microsoft.com",
-    description: "ICMEDAI-2026 (International Conference on Generative AI in Healthcare, Precision Medicine & Digital Biology) is a premier international congress exploring transformative advancements at the intersection of Generative AI, Bioinformatics, Clinical LLMs, and Precision Therapeutics. Gathering biomedical researchers, clinicians, computational biologists, and AI healthcare leaders, all accepted papers undergo double-blind peer review and are published in official Conference Proceedings with assigned ISBN Numbers and indexing across Google Scholar, with select papers recommended for Scopus/WoS partner journals.",
+    description: "The International Conference on Computing, Technology, Research, and Emerging Innovations (ICCTERI 2027) is a premier global forum exploring groundbreaking advancements across computer science, artificial intelligence, cloud computing, data science, cybersecurity, IoT, and emerging digital technologies. Held on 21 Jan 2027 (Registration closes 19 Jan 2027), all accepted papers undergo double-blind peer review and are published in official Conference Proceedings with assigned ISBN Numbers and indexing across Google Scholar, with select papers recommended for Scopus/WoS partner journals.",
     thematicTracks: [
-      "Generative AI for Molecular Design & De Novo Drug Discovery (Target validation, chemical language models, lead optimization)",
-      "Clinical Foundation Models & Medical LLMs (Diagnostic reasoning, EHR intelligence, clinical documentation copilots)",
-      "Genomic AI, Protein Structure Prediction & Computational Biology (AlphaFold architectures, genomic sequence transformers)",
-      "Digital Twins in Healthcare & Patient Simulation Ecosystems (In-silico clinical trials, physiological simulations)",
-      "Autonomous Surgical Robotics & Computer-Assisted Intervention (Computer vision in surgery, real-time image guidance)",
-      "Medical Data Privacy, Federated Learning & Ethical Bio-Governance (HIPAA/GDPR compliance, algorithmic fairness, safety bounds)"
+      "Artificial Intelligence, Machine Learning & Intelligent Systems (Deep learning, foundation models, XAI, autonomous reasoning)",
+      "Cloud Computing, Distributed Systems & Edge Intelligence (Serverless, microservices, edge-to-cloud, green computing)",
+      "Data Science, Big Data Analytics & Predictive Modeling (Stream processing, forecasting, knowledge graphs, data governance)",
+      "Cybersecurity, Blockchain & Resilient Network Architectures (Zero-trust, post-quantum cryptography, smart contracts, 5G/6G)",
+      "Software Engineering, IoT & Autonomous Cyber-Physical Systems (Modern architectures, AI-assisted development, smart sensors, robotics)",
+      "Emerging Technologies, Quantum Computing & Sustainable Innovation (Quantum ML, AR/VR/MR, digital twins, EdTech, green tech)"
     ],
     milestones: [
-      { name: "Paper / Abstract Submission Deadline", date: "13 December 2026" },
-      { name: "Acceptance Notification", date: "16 December 2026" },
-      { name: "Final Registration & Camera-Ready", date: "18 December 2026" },
-      { name: "Main Conference Sessions", date: "20 December 2026" }
+      { name: "Paper / Abstract Submission Deadline", date: "15 Jan 2027" },
+      { name: "Final Registration & Camera-Ready", date: "19 Jan 2027" },
+      { name: "Main Conference Sessions", date: "21 Jan 2027" }
     ]
   },
   "icaits-26": {

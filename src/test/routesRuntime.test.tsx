@@ -73,6 +73,8 @@ const ROUTES_TO_TEST = [
   "/icgen-2026",
   "/icpai-2026",
   "/icpai",
+  "/iccteri-2027",
+  "/iccteri",
   "/icmedai-2026",
   "/icmedai",
 ];

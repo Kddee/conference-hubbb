@@ -75,7 +75,7 @@ describe("Upcoming and Recent Conferences archiving", () => {
       screen.queryByText(/ICPAI-2026: International Conference on Physical AI/i),
     ).not.toBeInTheDocument();
     expect(
-      screen.getByText(/ICMEDAI-2026: International Conference on Generative AI/i),
+      screen.getByText(/International Conference on Computing, Technology, Research, and Emerging Innovations \(ICCTERI 2027\)/i),
     ).toBeInTheDocument();
     expect(
       screen.getByText(/Eminsphere Manila Nexus 2027/i),
