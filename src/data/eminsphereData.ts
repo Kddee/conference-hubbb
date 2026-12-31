@@ -65,6 +65,7 @@ export interface ProceedingData {
   downloadLink?: string;
   abstractLink?: string;
   videos?: (string | { url: string; speaker?: string; title?: string })[];
+  conclusion?: string[];
   papers?: { title: string; authors: string; pdfLink: string; }[];
 }
 
@@ -632,7 +633,6 @@ export const proceedings: Record<string, ProceedingData> = {
       { url: "https://youtu.be/JBhXgMI_BX8", speaker: "Prof. Dr. Aftab Yusuf Raj", title: "Keynote Presentation | ICPAI-2026" },
       { url: "https://youtu.be/VsJvnCzGkdU", speaker: "Rowan Elselmy", title: "Keynote Presentation | ICPAI-2026" },
       { url: "https://youtu.be/oojYB49TUrE", speaker: "Shamsa Abdullah Rashid Al Sharji, MSc", title: "Keynote Presentation | ICPAI-2026" },
-      { url: "https://youtu.be/yoKYqpX6ajE", speaker: "Prof. Daisy Mae R. Bongtiwon", title: "Invited Presentation | ICPAI-2026" },
       { url: "https://youtu.be/i-EdAaEgwCg", speaker: "Assoc. Prof. Dr. Dr. Beyza Karadede Ünal", title: "Keynote Presentation | ICPAI-2026" },
       { url: "https://youtu.be/UaWloKHtPVU", speaker: "Dr. Mariam Ahmed Abu Alim", title: "Keynote Presentation | ICPAI-2026" },
       { url: "https://youtu.be/DRU5Z18SD1Y", speaker: "Ajay Vutukuri", title: "Invited Presentation | ICPAI-2026" },
@@ -650,6 +650,11 @@ export const proceedings: Record<string, ProceedingData> = {
       { url: "https://youtu.be/lSdzR9Q_6Hk", speaker: "Abhijith Neil Abraham", title: "Plenary Presentation | ICPAI-2026" },
       { url: "https://youtu.be/fOMn-hciYQU", speaker: "Ganesh Harke", title: "Plenary Presentation | ICPAI-2026" },
       { url: "https://youtu.be/RBRrdNHkUj4", speaker: "Prof. Alesa Durgaryan", title: "Invited Presentation | ICPAI-2026" }
+    ],
+    conclusion: [
+      "The International Conference on Physical AI, Humanoid Robotics & Embodied Intelligence (ICPAI-2026) serves as an international platform for researchers, academicians, engineers, and innovators to share knowledge, present research, and explore emerging advancements in Physical AI and robotics. The conference covers six major research areas, including Embodied AI, Humanoid Robotics, Spatial Intelligence, Autonomous Systems, Neuromorphic Hardware, and Sim-to-Real Technologies.",
+      "Through keynote speeches, plenary sessions, invited presentations, and peer-reviewed research contributions, ICPAI-2026 encourages innovation, interdisciplinary collaboration, and the practical application of advanced technologies. Its official proceedings with ISBN 978-81-183524-5-7 provide an academic reference for the presented research.",
+      "Overall, ICPAI-2026 represents an important initiative towards connecting research with real-world technological applications and promoting the future development of intelligent, autonomous, and human-centred systems on a global platform."
     ]
   },
   "icgen-2026": {

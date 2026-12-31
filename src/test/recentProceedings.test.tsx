@@ -14,7 +14,6 @@ const EXPECTED_ICPAI_VIDEO_SEQUENCE = [
   { speaker: "Prof. Dr. Aftab Yusuf Raj", videoId: "JBhXgMI_BX8" },
   { speaker: "Rowan Elselmy", videoId: "VsJvnCzGkdU" },
   { speaker: "Shamsa Abdullah Rashid Al Sharji, MSc", videoId: "oojYB49TUrE" },
-  { speaker: "Prof. Daisy Mae R. Bongtiwon", videoId: "yoKYqpX6ajE" },
   { speaker: "Assoc. Prof. Dr. Dr. Beyza Karadede Ünal", videoId: "i-EdAaEgwCg" },
   { speaker: "Dr. Mariam Ahmed Abu Alim", videoId: "UaWloKHtPVU" },
   { speaker: "Ajay Vutukuri", videoId: "DRU5Z18SD1Y" },
@@ -55,13 +54,13 @@ describe("RecentProceedings and ICPAI-2026 Digital Library", () => {
 
     const icpaiLink = icpaiTitle.closest("a");
     expect(icpaiLink).toHaveAttribute("href", "/recent-proceedings/icpai-2026");
-    expect(within(icpaiLink as HTMLElement).getByText("27 Videos")).toBeInTheDocument();
+    expect(within(icpaiLink as HTMLElement).getByText("26 Videos")).toBeInTheDocument();
     expect(
       within(icpaiLink as HTMLElement).getByText("ISBN: 978-81-183524-5-7"),
     ).toBeInTheDocument();
   });
 
-  it("renders Proceeding ICPAI-2026 without awards, with 6 Physical AI tracks, and all 27 ordered speaker videos", () => {
+  it("renders Proceeding ICPAI-2026 without awards, with 6 Physical AI tracks, 26 ordered speaker videos, and conclusion after Prof. Alesa Durgaryan", () => {
     render(
       <MemoryRouter initialEntries={["/recent-proceedings/icpai-2026"]}>
         <Routes>
@@ -105,8 +104,10 @@ describe("RecentProceedings and ICPAI-2026 Digital Library", () => {
       "/icpai-2026",
     );
 
+    expect(screen.queryByText("Prof. Daisy Mae R. Bongtiwon")).not.toBeInTheDocument();
+
     const iframes = document.querySelectorAll("iframe");
-    expect(iframes).toHaveLength(27);
+    expect(iframes).toHaveLength(26);
 
     let prevSpeakerEl: HTMLElement | null = null;
     EXPECTED_ICPAI_VIDEO_SEQUENCE.forEach((entry, idx) => {
@@ -124,6 +125,21 @@ describe("RecentProceedings and ICPAI-2026 Digital Library", () => {
       }
       prevSpeakerEl = speakerEl;
     });
+
+    expect(
+      screen.queryByRole("heading", { name: "Conclusion" }),
+    ).not.toBeInTheDocument();
+    const conclusionPara = screen.getByText(
+      /serves as an international platform for researchers, academicians, engineers, and innovators/i,
+    );
+    expect(conclusionPara).toBeInTheDocument();
+    expect(
+      (prevSpeakerEl as unknown as HTMLElement).compareDocumentPosition(conclusionPara) &
+        Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(
+      screen.getByText(/Overall, ICPAI-2026 represents an important initiative towards connecting research/i),
+    ).toBeInTheDocument();
   });
 
   it("keeps Proceeding ICGEN-2026 format and award section intact", () => {

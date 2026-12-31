@@ -500,6 +500,17 @@ const data = (lookupKey && proceedings[lookupKey])
           </div>
         )}
 
+        {/* CONCLUSION SECTION */}
+        {data.conclusion && data.conclusion.length > 0 && (
+          <div className="w-full mb-12 sm:mb-20 bg-card/60 border border-border/50 rounded-2xl sm:rounded-3xl p-6 sm:p-10 backdrop-blur-sm shadow-sm">
+            <div className="space-y-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
+              {data.conclusion.map((para, idx) => (
+                <p key={idx}>{para}</p>
+              ))}
+            </div>
+          </div>
+        )}
+
         {/* PAPERS SECTION */}
         {data.papers && data.papers.length > 0 && (
           <div className="w-full flex flex-col gap-6">
@@ -538,7 +549,7 @@ const data = (lookupKey && proceedings[lookupKey])
         )}
         
         {/* Placeholder ONLY if nothing else is available */}
-        {(!data.videos || data.videos.length === 0) && (!data.papers || data.papers.length === 0) && !data.award && !data.detailedContent && (
+        {(!data.videos || data.videos.length === 0) && (!data.conclusion || data.conclusion.length === 0) && (!data.papers || data.papers.length === 0) && !data.award && !data.detailedContent && (
           <div className="py-16 mt-8 text-center border-2 border-dashed border-border/50 bg-muted/30 rounded-2xl w-full max-w-3xl mx-auto flex flex-col items-center justify-center gap-4">
             <FileText className="h-10 w-10 text-muted-foreground/50" />
             <h3 className="text-xl font-serif text-primary">Content Updating</h3>
