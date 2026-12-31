@@ -199,19 +199,19 @@ const conferenceData = {
     {
       step: "02",
       title: "Paper / Abstract Submission Deadline",
-      date: "15 Jan 2027",
+      date: "15 Feb 2027",
       desc: "Final deadline to submit papers for double-blind peer review."
     },
     {
       step: "03",
       title: "Final Registration & Camera-Ready",
-      date: "19 Jan 2027",
+      date: "19 Feb 2027",
       desc: "Deadline for author registration and final publication-ready manuscript upload."
     },
     {
       step: "04",
       title: "International Conference Sessions",
-      date: "21 Jan 2027",
+      date: "21 Feb 2027",
       desc: "Keynote addresses, technical presentation tracks, research sessions & global awards."
     }
   ],
