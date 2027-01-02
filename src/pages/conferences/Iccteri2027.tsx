@@ -26,8 +26,8 @@ import {
   Building2
 } from "lucide-react";
 
-const REGISTRATION_DEADLINE_DATE = new Date("2027-01-19T23:59:59+08:00");
-const CONFERENCE_TARGET_DATE = new Date("2027-01-21T09:00:00+08:00");
+const REGISTRATION_DEADLINE_DATE = new Date("2027-02-19T23:59:59+08:00");
+const CONFERENCE_TARGET_DATE = new Date("2027-02-21T09:00:00+08:00");
 
 const calcCountdown = (target: Date) => {
   const diff = target.getTime() - Date.now();
@@ -56,22 +56,22 @@ const conferenceData = {
   fullForm: "International Conference on Computing, Technology, Research, and Emerging Innovations (ICCTERI 2027)",
   theme: "Advancing Intelligent Computing, Next-Generation Technologies & Multidisciplinary Research Innovations",
   tagline: "The Premier Global Forum Uniting Computing Scientists, Technology Architects, Academic Researchers & Industry Innovators",
-  date: "21 Jan 2027",
-  registrationDeadline: "19 Jan 2027",
+  date: "21 Feb 2027",
+  registrationDeadline: "19 Feb 2027",
   mode: "Hybrid Mode • Worldwide Virtual",
   registrationLink: "https://forms.gle/M6GiaTdkpqH8DWWe6",
   cmtLink: "https://cmt3.research.microsoft.com",
 
   about: [
     "The International Conference on Computing, Technology, Research, and Emerging Innovations (ICCTERI 2027) is a premier global summit dedicated to groundbreaking advancements across computer science, intelligent systems, software engineering, and emerging digital technologies.",
-    "Held in Hybrid Mode on 21 January 2027, ICCTERI 2027 brings together researchers, engineers, educators, and technology leaders from 50+ countries. The conference provides a double-blind peer-reviewed platform covering artificial intelligence, cloud and edge computing, big data analytics, cybersecurity, IoT, and next-generation computing paradigms.",
+    "Held in Hybrid Mode on 21 February 2027, ICCTERI 2027 brings together researchers, engineers, educators, and technology leaders from 50+ countries. The conference provides a double-blind peer-reviewed platform covering artificial intelligence, cloud and edge computing, big data analytics, cybersecurity, IoT, and next-generation computing paradigms.",
     "All accepted and registered papers will be published in official Conference Proceedings with assigned ISBN registration, submitted for global indexing across Google Scholar, with top-tier research fast-tracked for publication in partner Scopus and Web of Science (WoS) indexed special issues."
   ],
 
   highlights: [
     { stat: "50+", label: "Nations Represented", desc: "Global computing & tech delegates" },
     { stat: "6", label: "Specialized Tracks", desc: "AI, Cloud, Data, Security & IoT" },
-    { stat: "21 Jan", label: "Conference Date", desc: "High-impact global summit" },
+    { stat: "21 Feb", label: "Conference Date", desc: "High-impact global summit" },
     { stat: "ISBN", label: "Official Proceedings", desc: "Global Cataloging & DOI assigned" }
   ],
 
@@ -272,7 +272,7 @@ const conferenceData = {
     },
     {
       q: "What is the registration deadline and review turnaround time?",
-      a: "Registration closes on 19 Jan 2027 ahead of the conference on 21 Jan 2027. Our double-blind review process is expedited yet rigorous, providing constructive feedback within 3 to 5 business days."
+      a: "Registration closes on 19 Feb 2027 ahead of the conference on 21 Feb 2027. Our double-blind review process is expedited yet rigorous, providing constructive feedback within 3 to 5 business days."
     }
   ]
 };
@@ -286,15 +286,15 @@ const Iccteri2027 = () => {
     <main className="min-h-screen bg-[#050B14] text-foreground selection:bg-primary selection:text-primary-foreground font-sans relative overflow-hidden">
       <SEOHead
         title="ICCTERI 2027 | International Conference on Computing, Technology, Research, and Emerging Innovations"
-        description="Join ICCTERI 2027 on 21 Jan 2027 (Registration closes 19 Jan 2027). A premier global conference exploring AI, cloud computing, data science, cybersecurity, IoT & emerging innovations. ISBN Proceedings & Scopus Fast-Track."
+        description="Join ICCTERI 2027 on 21 Feb 2027 (Registration closes 19 Feb 2027). A premier global conference exploring AI, cloud computing, data science, cybersecurity, IoT & emerging innovations. ISBN Proceedings & Scopus Fast-Track."
         canonical="https://www.eminsphere.com/iccteri-2027"
         schema={{
           "@context": "https://schema.org",
           "@type": "Event",
           name: conferenceData.fullTitle,
           description: conferenceData.theme,
-          startDate: "2027-01-21T09:00:00+08:00",
-          endDate: "2027-01-21T19:00:00+08:00",
+          startDate: "2027-02-21T09:00:00+08:00",
+          endDate: "2027-02-21T19:00:00+08:00",
           eventAttendanceMode: "https://schema.org/MixedEventAttendanceMode",
           eventStatus: "https://schema.org/EventScheduled",
           organizer: {
@@ -386,7 +386,7 @@ const Iccteri2027 = () => {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-2xl mx-auto">
             <Button asChild size="lg" className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-primary-foreground font-black h-12 sm:h-14 px-8 rounded-full shadow-gold hover:-translate-y-0.5 transition-all text-sm sm:text-base">
               <a href={conferenceData.registrationLink} target="_blank" rel="noopener noreferrer">
-                Register Online (Before 19 Jan) <ArrowRight className="ml-2 h-4 w-4" />
+                Register Online (Before 19 Feb) <ArrowRight className="ml-2 h-4 w-4" />
               </a>
             </Button>
             <Button asChild size="lg" variant="outline" className="w-full sm:w-auto bg-accent/15 hover:bg-accent/25 border-accent/40 text-accent font-bold h-12 sm:h-14 px-8 rounded-full shadow-md hover:-translate-y-0.5 transition-all text-sm sm:text-base">
@@ -680,7 +680,7 @@ const Iccteri2027 = () => {
             Ready to Share Your Computing & Tech Innovations?
           </h2>
           <p className="text-muted-foreground text-sm sm:text-base max-w-2xl mx-auto mb-8">
-            Connect with researchers, engineers, and technology pioneers on 21 Jan 2027. Registration closes 19 Jan 2027.
+            Connect with researchers, engineers, and technology pioneers on 21 Feb 2027. Registration closes 19 Feb 2027.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button asChild size="lg" className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-primary-foreground font-black px-8 h-12 sm:h-14 rounded-full shadow-gold hover:-translate-y-0.5 transition-all">

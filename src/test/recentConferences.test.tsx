@@ -77,6 +77,8 @@ describe("Upcoming and Recent Conferences archiving", () => {
     expect(
       screen.getByText(/International Conference on Computing, Technology, Research, and Emerging Innovations \(ICCTERI 2027\)/i),
     ).toBeInTheDocument();
+    expect(screen.getByText("21 Feb 2027")).toBeInTheDocument();
+    expect(screen.getByText(/Reg Closes: 19 Feb 2027/i)).toBeInTheDocument();
     expect(
       screen.getByText(/Eminsphere Manila Nexus 2027/i),
     ).toBeInTheDocument();

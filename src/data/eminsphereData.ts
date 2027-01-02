@@ -452,11 +452,11 @@ export const upcomingConferences: Record<string, ConferenceData> = {
   "iccteri-2027": {
     id: "iccteri-2027",
     title: "International Conference on Computing, Technology, Research, and Emerging Innovations (ICCTERI 2027)",
-    date: "21 Jan 2027",
+    date: "21 Feb 2027",
     location: "Hybrid Mode | Worldwide Virtual",
     registrationLink: "https://forms.gle/M6GiaTdkpqH8DWWe6",
     cmtLink: "https://cmt3.research.microsoft.com",
-    description: "The International Conference on Computing, Technology, Research, and Emerging Innovations (ICCTERI 2027) is a premier global forum exploring groundbreaking advancements across computer science, artificial intelligence, cloud computing, data science, cybersecurity, IoT, and emerging digital technologies. Held on 21 Jan 2027 (Registration closes 19 Jan 2027), all accepted papers undergo double-blind peer review and are published in official Conference Proceedings with assigned ISBN Numbers and indexing across Google Scholar, with select papers recommended for Scopus/WoS partner journals.",
+    description: "The International Conference on Computing, Technology, Research, and Emerging Innovations (ICCTERI 2027) is a premier global forum exploring groundbreaking advancements across computer science, artificial intelligence, cloud computing, data science, cybersecurity, IoT, and emerging digital technologies. Held on 21 Feb 2027 (Registration closes 19 Feb 2027), all accepted papers undergo double-blind peer review and are published in official Conference Proceedings with assigned ISBN Numbers and indexing across Google Scholar, with select papers recommended for Scopus/WoS partner journals.",
     thematicTracks: [
       "Artificial Intelligence, Machine Learning & Intelligent Systems (Deep learning, foundation models, XAI, autonomous reasoning)",
       "Cloud Computing, Distributed Systems & Edge Intelligence (Serverless, microservices, edge-to-cloud, green computing)",
@@ -467,8 +467,8 @@ export const upcomingConferences: Record<string, ConferenceData> = {
     ],
     milestones: [
       { name: "Paper / Abstract Submission Deadline", date: "15 Jan 2027" },
-      { name: "Final Registration & Camera-Ready", date: "19 Jan 2027" },
-      { name: "Main Conference Sessions", date: "21 Jan 2027" }
+      { name: "Final Registration & Camera-Ready", date: "19 Feb 2027" },
+      { name: "Main Conference Sessions", date: "21 Feb 2027" }
     ]
   },
   "icaits-26": {

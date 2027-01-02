@@ -55,9 +55,9 @@ const conferences = [
     title: "International Conference on Computing, Technology, Research, and Emerging Innovations (ICCTERI 2027)",
     city: "Hybrid Mode",
     country: "Worldwide Virtual",
-    date: "21 Jan 2027",
-    deadline: "19 Jan 2027",
-    countdownTarget: "2027-01-21T09:00:00+08:00",
+    date: "21 Feb 2027",
+    deadline: "19 Feb 2027",
+    countdownTarget: "2027-02-21T09:00:00+08:00",
     topic: "Computing & Emerging Innovations",
     link: "/iccteri-2027",
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
